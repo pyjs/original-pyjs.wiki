@@ -31,3 +31,8 @@ You'll probably write a subclass of Panel or HTML in order to implement your vie
 ## Conclusion
 
 I hope this helps you get started writing an MVC application, using pyjamas.
+
+
+Comment by cornelis.bos,  Aug 10, 2009
+
+PureMVC is now usable in pyjamas.
