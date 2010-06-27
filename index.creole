@@ -2,6 +2,10 @@ Welcome to [[Pyjamas]] Wiki.
 
 For test edits, please use the [[SandBox]].
 
+List of Pages:
+
+[[!map pages="<TMPL_VAR PAGE>/* and ! <TMPL_VAR PAGE>/*/*"]]
+
 ----
 
 This wiki is powered by [[ikiwiki]].
