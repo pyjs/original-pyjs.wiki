@@ -1,0 +1,5 @@
+# Notes on resources for connecting Pyjamas to txJSONRPC
+
+To be expanded later - library is here:
+
+https://wiki.ubuntu.com/txJSON-RPC
