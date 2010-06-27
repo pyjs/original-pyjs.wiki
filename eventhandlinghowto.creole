@@ -1,19 +1,20 @@
-# Quick how-to about event handling
+= Quick how-to about event handling
 
-## Introduction
+= Introduction =
 
 Events in pyjamas are handled by add an event listener.  In pyjamas, an event listener is either a function or an object with a specially-named method, like "onClick".
 
 To register an event handler, call the appropriate method:
 
+{{{
+myButton = Button()
+myButton.addClickListener(handler)
+}}}
 
-    myButton = Button()
-    myButton.addClickListener(handler)
+It's important to realize that pyjamas doesn't create bound methods automatically the way that python does, so you can't just pass self.myOnClick to addClickListener().  However, if you use getattr() to get the method address, pyjamas *does* create the equivalent of a bound method, so you can get this effect like this:
 
-
-It's important to realize that pyjamas doesn't create bound methods automatically the way that python does, if you use the -O option, so you can't just pass self.myOnClick to addClickListener(), unless you use --strict.  However, if you use getattr() to get the method address, pyjamas *does* create the equivalent of a bound method, so you can get this effect like this:
-
-    myButton.addClickListener(getattr(handler, "myOnClick"))
-
+{{{
+myButton.addClickListener(getattr(handler, "myOnClick"))
+}}}
 
 This useful tip should help you make your event listeners easily and painlessly - enjoy!
