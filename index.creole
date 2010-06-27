@@ -1,6 +1,6 @@
 Welcome to [[Pyjamas]] Wiki.
 
-All wikis are supposed to have a [[SandBox]], so this one does too.
+For test edits, please use the [[SandBox]].
 
 ----
 
