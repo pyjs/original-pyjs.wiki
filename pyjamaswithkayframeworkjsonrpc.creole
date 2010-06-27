@@ -1,0 +1,7 @@
+= Pyjamas JSONRPC with the Kay Framework =
+
+Takashi Matsuo has posted how to use Pyjamas with the Kay python framework:
+
+http://takashi-matsuo.blogspot.com/2009/08/using-pyjamas-on-kay.html
+
+http://code.google.com/p/kay-framework/
