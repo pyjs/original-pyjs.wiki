@@ -1,0 +1,268 @@
+# Installing Pyjamas on Ubuntu 9.10
+
+= Introduction =
+
+This page explanis how to install and run Pyjamas on Ubuntu 9.10.
+
+= Getting And Building Pyjamas =
+
+{{{
+$ svn co https://pyjamas.svn.sourceforge.net/svnroot/pyjamas/trunk pyjamas
+}}}
+
+This should create a directory `pyjamas/` containing the current development source code.
+
+{{{
+$ cd pyjamas
+pyjamas$ python bootstrap.py 
+}}}
+
+This should create a directory `bin/` which contains two wrapper programs:
+
+{{{
+pyjamas$ ls bin/
+pyjsbuild  pyjscompile
+}}}
+
+It also creates the file `pyjd/__init__.py` for pyjamas-desktop integration.
+
+The programs in `bin/` can be executed from anywhere and will locate the pyjamas program files automatically.  You can add this directory to your `PATH` variable, for example:
+
+{{{
+pyjamas$ export PATH=`pwd`/bin:$PATH
+}}}
+
+The `pyjsbuild` program builds a web application, while `pyjscompile` invokes the pyjampiler stand alone compiler (seems to be broken in rev2225).
+
+
+= Testing Pyjamas =
+
+A first test can be done now:
+
+{{{
+pyjamas$ cd examples/helloworld/
+pyjamas/examples/helloworld$ ../../bin/pyjsbuild Hello.py
+}}}
+
+This generates a directory `output/` which contains a `Hello.html` file and a lot of other files and directories:
+
+{{{
+pyjamas/examples/helloworld$ ls output/
+bootstrap.js                   disclosurePanelOpen.png   Hello.ie6.cache.html
+Hello.opera.cache.html         tree_closed.gif           bootstrap_progress.js
+gchart.gif                     Hello.mozilla.cache.html  Hello.safari.cache.html
+tree_open.gif                  disclosurePanelClosed.png Hello.css
+Hello.nocache.html             history.html              tree_white.gif
+disclosurePanelClosed_rtl.png  Hello.html                Hello.oldmoz.cache.html
+lib/
+}}}
+
+Now point your browser to `file:///.../pyjamas/examples/helloworld/output/Hello.html` to see if this works:
+
+{{{
+pyjamas/examples/helloworld$ firefox output/Hello.html
+}}}
+
+Go back to the `pyjamas/` root directory for the next step.
+
+{{{
+pyjamas/examples/helloworld$ cd ../..
+}}}
+
+
+= Setting Up Pyjamas-Desktop =
+
+To run pyjamas-desktop, we have to set the python path to the pyjamas library, so pyjd can find it:
+
+{{{
+pyjamas$ export PYTHONPATH=`pwd`
+}}}
+
+Otherwise you get an error:
+{{{
+pyjamas/examples/helloworld$ python Hello.py 
+Traceback (most recent call last):
+  File "Hello.py", line 1, in <module>
+    import pyjd # this is dummy in pyjs.
+ImportError: No module named pyjd
+}}}
+
+== Installing Hulahop ==
+
+Now you can in principle run pyjamas applications the normal way, but it will fail:
+
+{{{
+pyjamas/examples/helloworld$ python Hello.py
+Traceback (most recent call last):
+  File "Hello.py", line 1, in <module>
+    import pyjd # this is dummy in pyjs.
+  File "/home/marcus/projects/pyjamas/pyjamas/pyjd/__init__.py", line 36, in <module>
+    from hula import *
+  File "/home/marcus/projects/pyjamas/pyjamas/pyjd/hula.py", line 22, in <module>
+    import hulahop
+ImportError: No module named hulahop
+}}}
+
+So, to make this work, you need to install the necessary prerquisites.
+
+The following should work, but doesn't in current Ubuntu (2009-11-08)
+{{{
+$ sudo apt-get install python-hulahop
+}}}
+
+You probably still get an error:
+
+{{{
+pyjamas/examples/helloworld$ python Hello.py 
+Traceback (most recent call last):
+  File "Hello.py", line 1, in <module>
+    import pyjd # this is dummy in pyjs.
+  File "/home/marcus/projects/pyjamas/pyjamas/pyjd/__init__.py", line 36, in <module>
+    from hula import *
+  File "/home/marcus/projects/pyjamas/pyjamas/pyjd/hula.py", line 22, in <module>
+    import hulahop
+  File "/usr/lib/python2.6/dist-packages/hulahop/__init__.py", line 29, in <module>
+    from hulahop._hulahop import shutdown
+ImportError: libxul.so: cannot open shared object file: No such file or directory
+}}}
+
+Unfortunately, the Ubuntu package of python-hulahop is a failure, so you need to rebuild it instead (you need to repeat this whenever you update your browser).
+
+{{{
+$ mkdir ~/build-hulahop
+$ cd ~/build-hulahop
+$ sudo apt-get build-dep hulahop
+$ sudo apt-get -b source hulahop
+$ sudo dpkg -i python-hulahop_0.4.9-1ubuntu2_amd64.deb 
+}}}
+
+But it still fails:
+
+{{{
+$ python Hello.py 
+Traceback (most recent call last):
+  File "Hello.py", line 1, in <module>
+    import pyjd # this is dummy in pyjs.
+  File "/home/marcus/projects/pyjamas/pyjamas/pyjd/__init__.py", line 36, in <module>
+    from hula import *
+  File "/home/marcus/projects/pyjamas/pyjamas/pyjd/hula.py", line 26, in <module>
+    hulahop.startup(gecko_path)
+  File "/usr/lib/python2.6/dist-packages/hulahop/__init__.py", line 56, in startup
+    from xpcom import components
+ImportError: No module named xpcom
+}}}
+
+
+== Installing xpcom ==
+
+Ubuntu dropped the ball on this one.  Due to a bug in epiphany, Ubuntu removed even the option to install and use python-xpcom (really lame, no style points for this one, Buh!).
+
+You can try the xpcom build from the following package: http://pyjamas-dev.googlegroups.com/web/xpcom-ubuntu-9.10.tar.gz
+
+Alternatively, you have to build it yourself.  Unfortunately this means building xulrunner, which takes a lot of time and disk space (3 GB!).  Here is a quick way to utilize a quad-core processor in the build process:
+
+{{{
+$ apt-get source xulrunner-1.9.1
+$ cd xulrunner-1.9.1-1.9.1.4+nobinonly/
+$ sudo apt-get build-dep xulrunner-1.9.1
+$ dpkg-buildpackage -rfakeroot -b -uc -j4
+}}}
+
+The `4` in the `-j4` specifies the number of processors to use.  This command builds a couple of packages, but we don't need them, they are identical to the ones in the Ubuntu archive.  What we want is in the build tree that is left behind.  You can install the xpcom package anywhere where python can find it.  If you set the `$PYTHONPATH` as above, the following installs it inside the pyjamas directory:
+
+{{{
+$ cp -rL  debian/tmp/usr/lib/xulrunner-1.9.1.4/python/xpcom $PYTHONPATH
+}}}
+
+That's it!  Now the `python Hello.py` command from above should work.
+
+Other examples use the UI libraries.  For these, you also need to add the `library/` directory in the pyjamas directory to `PYTHONPATH`.
+
+{{{
+export PYTHONPATH=$PYTHONPATH/library:$PYTHONPATH
+}}}
+
+
+= The Test Suite =
+
+Continuing the saga with setting up everything that is needed for the test suite.  If you tried this yourself, you are probably very frustrated by now.  I feel you!  Repeat after me: This sucks wet goat farts!  Now back to business.
+
+== Getting boost::python ==
+
+Ha, it could be as simple as
+
+{{{
+$ sudo apt-get install libboost-python1.38-dev
+}}}
+
+But if you followed the above you know what's coming.  If you build V8 and PyV8 eventually this breaks with:
+
+{{{
+AttributeError: 'Boost.Python.StaticProperty' object attribute '__doc__' is read-only
+}}}
+
+See for details: https://bugs.launchpad.net/ubuntu/+source/boost1.38/+bug/457688
+
+So instead we need to use a fixed boost package.  Instead of building your own (even 1.40 is not good enough), just install it from ajmitch's PPA repository.
+
+https://launchpad.net/~ajmitch/+archive/ppa
+
+For this, add this to apt sources.list:
+
+{{{
+deb http://ppa.launchpad.net/ajmitch/ppa/ubuntu karmic main 
+deb-src http://ppa.launchpad.net/ajmitch/ppa/ubuntu karmic main 
+}}}
+
+And then do a apt-get update/upgrade cycle (make sure libboost-python1.38-dev is installed).
+
+== Getting V8 ==
+
+"Instructions" (haha) are hidden at:
+
+http://code.google.com/p/v8/wiki/Source?tm=4
+
+But don't bother, it's not this simple.  G++ 4.4 (the Ubuntu) default doesn't work, the latest SVN repository of V8 is too new for current PyV8, you need special flags for x64 architecture and so on and so forth.  Just do this (for x64, for another architecture you are on your own):
+
+{{{
+$ mkdir v8
+$ cd v8
+v8$ svn checkout http://v8.googlecode.com/svn/trunk/ -r 3167 v8
+v8$ cd v8
+v8/v8$ CC=gcc-4.3 CXX=g++-4.3 CCFLAGS=-fPIC scons arch=x64
+v8/v8$ export V8_HOME=`pwd`
+v8/v8$ cd ..
+}}}
+
+== Getting PyV8 ==
+
+{{{
+v8$ svn checkout http://pyv8.googlecode.com/svn/trunk/ pyv8
+v8$ cd pyv8
+v8/pyv8$ CXX=g++-4.3 CC=gcc-4.3 python setup.py build
+v8/pyv8$ CXX=g++-4.3 CC=gcc-4.3 python setup.py install --prefix `pwd`/../pyv8-install
+v8/pyv8$ cd ..
+v8$ PYTHONPATH=$PYTHONPATH:`pwd`/pyv8-install/lib/python2.6/site-packages
+}}}
+
+Based on information at: http://code.google.com/p/pyv8/wiki/HowToBuild
+
+== Running the test suite ==
+
+In pyjamas/examples/libtest, follow the README.
+
+For me, this fails, with various issues, but none related to actually finding PyV8.
+
+By now you have lost your hair, your humour, and probably your interest.  In a couple of month though all these problems will be replaced by new ones!  Have fun.
+
+
+
+
+
+
+
+
+
+
+
+
