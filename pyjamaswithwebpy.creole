@@ -1,0 +1,3 @@
+http://amundblog.blogspot.com/2008/12/ajax-with-python-combining-pyjs-and.html
+
+atveit includes two methods for combining pyjamas with server infrastructure: the first is GAE, and the second is webpy, towards the end of his post. 
