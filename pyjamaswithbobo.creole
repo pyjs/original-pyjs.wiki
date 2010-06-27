@@ -1,0 +1,5 @@
+= Pyjamas and Bobo =
+
+Michael Haubenwallner has written a tutorial about using Pyjamas with bobo:
+
+http://blog.d2m.at/2009/08/16/using-pyjamas-with-bobo/
