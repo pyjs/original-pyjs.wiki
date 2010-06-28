@@ -1,3 +1,7 @@
-List of Pyjamas developers and users with blogs:
+= Pyjamas developers and user blogs =
+
+To create a blog, see [[developerbloghowto]].
+
+== List of developers and users ==
 
 [[!map pages="blog/* and ! blog/*/*"]]
