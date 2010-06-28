@@ -1,7 +1,1 @@
-[[!map pages="<TMPL_VAR PAGE>/* and ! <TMPL_VAR PAGE>/*/*"]]
-
-page:
-
-[[!map pages="* and ! */*"]]
-
-<TMPL_VAR page>
+[[!map pages="./* and ! ./*/*"]]
