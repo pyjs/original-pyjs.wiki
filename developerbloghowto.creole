@@ -2,6 +2,6 @@
 
 Edit a page blog/{yourname} and add the following (or anything else you choose):
 
-	= {yourname}'s pyjamas diary =
+	\= {yourname}'s pyjamas diary =
 
 	\[[!inline  pages="blog/{yourname}/* and !*/Discussion" show="10" rootpage="blog/{yourname}"]]
