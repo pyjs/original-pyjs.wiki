@@ -1,1 +1,3 @@
+List of Pyjamas developers and users with blogs:
+
 [[!map pages="blog/* and ! blog/*/*"]]
