@@ -1,0 +1,3 @@
+= lkcl's pyjamas diary =
+
+[[!inline  pages="blog/lkcl/* and !*/Discussion" show="10" rootpage="blog/lkcl/"]]
