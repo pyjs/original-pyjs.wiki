@@ -2,4 +2,6 @@
 
 page:
 
-<TMPL_VAR PAGE>
+[[!map pages="*/* and ! */*/*"]]
+
+<TMPL_VAR page>
