@@ -1,3 +1,2 @@
 [[!map pages="<TMPL_VAR PAGE>/* and ! <TMPL_VAR PAGE>/*/*"]]
-<TMPL_VAR page>
 
