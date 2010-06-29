@@ -29,6 +29,8 @@ Bulleted list
 * *item*
 * item
 
+word
+
 <www.spam.org/spammyspammy.html>
 
 [[ikiwiki/WikiLink]]
