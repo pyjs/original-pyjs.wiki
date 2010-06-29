@@ -31,6 +31,6 @@ Bulleted list
 
 word
 
-<www.spam.org/spammyspammy.html>
+[DON'T SPAM](www.spam.org/spammyspammy.html)
 
 [[ikiwiki/WikiLink]]
