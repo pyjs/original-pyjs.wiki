@@ -1,6 +1,6 @@
 = How to reset CSS to sensible values =
 
-A conversation took place on the pyjamas-dev list in which Anthony advised the best practices for "resetting" CSS "standard" attributes back to sane and consistent values.  There is a discussion underway as to the best way to create default stylesheets (dynamically) for pyjamas apps, which may help out here.  In the meantime, CSS is here to mess up your life.
+A conversation took place on the pyjamas-dev list in which Anthony advised the best practices for "resetting" CSS "standard" attributes back to sane and consistent cross-browser values.  There is a discussion underway as to the best way to create default stylesheets (dynamically) for pyjamas apps, which may help out here.  In the meantime, CSS is here to mess up your life.  It's worth noting that this doesn't actually have anything specifically to do with pyjamas: you should really be using these CSS "reset" tricks for every single web application, and the fact that pyjamas uses web browsers and web browser engines makes it no different in that regard.
 
 {{{
 On Mon, Jun 28, 2010 at 5:37 PM, Giil wrote:
