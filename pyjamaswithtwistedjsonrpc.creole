@@ -1,5 +1,11 @@
-# Notes on resources for connecting Pyjamas to txJSONRPC
+= Notes on resources for connecting Pyjamas to txJSONRPC =
 
 To be expanded later - library is here:
 
 https://wiki.ubuntu.com/txJSON-RPC
+
+= Twisted Matrix Examples =
+
+pyjamas lib jsonrpc for twisted matrix web with examples has been
+updated to manage cancelled connections properly
+take it at: http://www.twsengine.com/files 
