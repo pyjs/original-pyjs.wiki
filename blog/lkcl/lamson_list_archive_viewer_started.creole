@@ -1,0 +1,14 @@
+== Eating Dogfood, one Web app at a time: Pyjamas List Archive ==
+
+well, i took the Mail example and finally did something with it that i've been meaning to do for a while: actually got it to really read real email messages.  the other application which does that is http://beammail.org which thomas did, a year ago, and i must update it.  thomas actually did send, login and even read contacts and TODO information, so it's a worthwhile exercise to update it.
+
+but the List Archive reader is slightly different.  firstly, i decided to read the pre-processed json data, not the Maildir stuff.  this will reduce the load on my happy server.  if lamson has already gone to the trouble of splitting out the headers, splitting out the attachments and so on, why do it again?!
+
+http://pyjs.org/lists
+
+and the code is at:
+
+{{{
+    git clone gitolite@pyjs.org:pyjamaslamson
+}}}
+
