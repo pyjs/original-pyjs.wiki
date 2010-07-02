@@ -1,11 +1,7 @@
-Welcome to the [[Pyjamas]] Wiki.
-
-For test edits, please use the [[SandBox]].
-
-List of Pages:
+Welcome to the Pyjamas Wiki:
 
 [[!map pages="./* and ! ./*/* and ! style.css and ! smileys and ! favicon.ico and ! local.css and ! sandbox and ! shortcuts and ! templates"]]
 
 ----
 
-This wiki is powered by [[ikiwiki]].
+For test edits, please use the [[SandBox]].
