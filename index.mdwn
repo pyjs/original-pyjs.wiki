@@ -1,6 +1,6 @@
 Welcome to the Pyjamas Wiki:
 
-[[!map pages="./* and ! ./*/* and ! style.css and ! smileys and ! favicon.ico and ! local.css and ! sandbox and ! shortcuts and ! templates and ! recentchanges"]]
+[[!map pages="./* and ! ./*/* and ! style.css and ! smileys and ! favicon.ico and ! local.css and ! sandbox and ! shortcuts and ! templates and ! recentchanges and ! index"]]
 
 ----
 
