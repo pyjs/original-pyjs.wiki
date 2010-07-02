@@ -6,4 +6,4 @@ if pyjamas was not a web/desktop development platform, this would be a non-issue
 
 the purpose of pyjamas is to make life easier for both web and desktop development.  i get a number of people telling me "but it would be great if you used {insert javascript toolkit}!" to which i have to again gently remind them that that toolkit is javascript, not python, and so won't work for "eat dogfood" reasons nor work with pyjamas-desktop (not interactively at the python level, anyway).
 
-so in short, anything that's not using pyjamas is effectively a showcase for that other web technology, not for pyjamas.
+so in short: anything that's not using pyjamas is effectively a showcase for that other web technology, not for pyjamas.  therefore, simple: to promote pyjamas, use it for everything!
