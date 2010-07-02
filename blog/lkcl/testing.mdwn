@@ -1,3 +1,1 @@
-== This is a test ==
-
-I appear to have write access to lkcl's blog. Hmm.
+Permissions are not set restrictively for the blog section of the wiki; Luke did not write this.
