@@ -1,1 +1,1 @@
-Permissions are not set restrictively for the blog section of the wiki; Luke did not write this.
+Permissions are not set restrictively for the blog section of the wiki; Luke did not write this.  Thank you for sharing, dave :)  ikiwiki, we love you, we do.  TODO: replace ikiwiki front-end with a pyjamas one and write some authentication in the process.
