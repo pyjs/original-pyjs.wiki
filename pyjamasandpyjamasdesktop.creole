@@ -20,7 +20,7 @@ can be used UNMODIFIED to run on both a web browser and also on the desktop.
          |                      |                              |
          ^          ------------+------------                  ^
          |          |           |           |                  |
-         |       Views        Images   Static HTML &lt;----- Pyjamas Compiler
+         |       Views        Images   Static HTML <----- Pyjamas Compiler
          |       Forms        SWF      Static JS           pyjs.py
          |       JSONRPC etc. etc.                         build.py
          |                                                     |
