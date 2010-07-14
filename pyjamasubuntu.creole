@@ -7,7 +7,7 @@ This page explains how to install and run Pyjamas on Ubuntu 9.10.
 = Getting And Building Pyjamas =
 
 {{{
-$ svn co https://pyjamas.svn.sourceforge.net/svnroot/pyjamas/trunk pyjamas
+$ git clone git://pyjs.org/git/pyjamas.git
 }}}
 
 This should create a directory `pyjamas/` containing the current development source code.
