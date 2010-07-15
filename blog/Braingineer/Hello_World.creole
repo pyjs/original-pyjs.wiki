@@ -1,0 +1,9 @@
+==Hello World==
+
+The first of my pyjamas blog posts.  What shall I write about?  Maybe I'll start with a little bit about who I am.
+
+My name is Brian McMahan and I am a senior from Minnesota State University, Mankato. I am getting my B.S. in Cognitive Science with a focus on Computer Science and a minor in Mathematics and Psychology.  I hope to go into Artificial Intelligence development and am presenting this August at UC, Berkeley on an automatic dialog system for supplementing student advising techniques.  
+
+I one day hope to work for DARPA or do some prodigious research on AI techniques, mostly NLP (natural language processing), knowledge representation, or some collaboration of both. I also wish to take a look at neurons and neural patterns, with specifically concentrating on how they interconnect from inception to the process of rewiring upon gathering experience.  Investigating this problem would be my dream job.
+
+In side news: [[http://www.networkworld.com/community/node/63697|DARPA] wants YOU! (haha) 
