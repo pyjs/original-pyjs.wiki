@@ -1,7 +1,7 @@
-= Pyjamas developers and user blogs =
+<center>Braingineer Blog</center>
 
-To create a blog, see [[developerbloghowto]].
 
-== List of developers and users ==
+[[!inline pages="blog/Braingineer/* and !*/Discussion" show="10" rootpage="blog/Braingineer"]]
 
-[[!map pages="blog/* and ! blog/*/*"]]
+
+This is my blog test =)
