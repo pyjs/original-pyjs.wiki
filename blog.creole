@@ -1,7 +1,5 @@
-<center style='color: #f76503;'>Braingineer Blog</center>
-
-
-[[!inline pages="blog/Braingineer/* and !*/Discussion" show="10" rootpage="blog/Braingineer"]]
-
-
-The pyjamas blog of Brian C. McMahan
+To create a blog, see [[developerbloghowto]].
+ 
+== List of developers and users ==
+ 
+[[!map pages="blog/* and ! blog/*/*"]]
