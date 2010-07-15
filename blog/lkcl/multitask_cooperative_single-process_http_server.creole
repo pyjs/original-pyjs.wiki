@@ -12,3 +12,5 @@ http://lists.gnu.org/archive/html/gnumed-devel/2010-07/msg00326.html
 one of the problems with creating such a proxy is that you can't do it with a threaded or a forking architecture: you need to analyse the HTTP stream (check a session cookie and insert one if there isn't one) BEFORE you pass it on to the proxy, but most HTTP proxies are designed to fork first, think later.
 
 the design also has several other uses, one of which is that it solves the issue that pyjamas-web faces.  pyjamas-web is the version of pyjamas that actually executes a pyjamas app server-side and translates it into HTML.  immediately you can see the problem, there, if you know that HTTP is stateless: how do you re-associate the actual in-memory running python application with the correct browser, when the application is sufficiently large that it is impractical to serialise it to disk?
+
+git clone git://pyjs.org/git/multitaskhttpd.git
