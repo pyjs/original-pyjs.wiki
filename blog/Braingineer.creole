@@ -1,0 +1,1 @@
+[[!map pages="blog/Braingineer/* and ! blog/Braingineer/*/*"]]
