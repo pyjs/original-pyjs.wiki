@@ -1,7 +1,7 @@
-<center>Braingineer Blog</center>
+<center style='color:#f76503'>Braingineer Blog</center>
 
 
 [[!inline pages="blog/Braingineer/* and !*/Discussion" show="10" rootpage="blog/Braingineer"]]
 
 
-This is my blog test =)
+The pyjamas blog of Brian C. McMahan
