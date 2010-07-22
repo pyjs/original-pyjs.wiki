@@ -135,3 +135,17 @@ interior scrolling.
 
 C Anthony 
 }}}
+
+= IE7 tricks =
+{{{
+i havent tried it w/pyjamas [yet], but i've have success with it in the past:
+
+http://code.google.com/p/ie7-js/
+http://ie7-js.googlecode.com/svn/test/index.html
+
+it makes IE* more W3C compliant via javascript... since pyjamas
+depends on JS anyway it should be a nice fit.  it enables you to use
+position: fixed, along with many other improvements.
+
+let me know how it goes if you try it out.
+}}}
