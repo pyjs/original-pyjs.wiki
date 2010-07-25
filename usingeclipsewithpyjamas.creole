@@ -25,7 +25,7 @@ Once you have the ECLIPSE Python development environment setup and ready it’s 
 5.	Press New Folder and add "c:\pyjamas-folder\library" and press ok, and ok once more
 
 6.	Restart ECLIPSE and you’re done. Now try any import statement such as 
-      a.	From Pyjamas.ui."ctrl-space" and ECLIPSE will give you the access to all of the Pyjamas modules
+      \\From Pyjamas.ui."ctrl-space"\\and ECLIPSE will give you the access to all of the Pyjamas modules
 
 7.	Optionally add the "c:\pyjamas-folder\Addons" folder to use modules contributed by developers
 
