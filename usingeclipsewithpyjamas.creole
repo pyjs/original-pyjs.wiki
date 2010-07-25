@@ -12,7 +12,7 @@ Once you have the ECLIPSE Python development environment setup and ready it’s 
 
 
 
-**Caution: Do not try to add Pyjamas to your Systems. PYTHONPATH, as this might cause undesired results. Only add it to ECLIPSE PYTHONPATH. This way you can experiment with PYJAMAS command-line tools, which is important if you are just begining to explore PYJAMAS. This is also a recommended way of using the PYJS compiler by the Pyjamas team.**
+**Caution: Do not try to add Pyjamas to your Systems. PYTHONPATH, as this might cause undesired results. Only add it to ECLIPSE PYTHONPATH. This way you can experiment with Pyjamas command-line tools, which is important if you are just begining to explore Pyjamas. This is also a recommended way of using the PYJS compiler by the Pyjamas team.**
 
 1.	First Download Pyjamas from http://sourceforge.net/projects/pyjamas/
 
@@ -22,7 +22,7 @@ Once you have the ECLIPSE Python development environment setup and ready it’s 
 
 4.	Navigate to pydev->Interpreter-Python
 
-5.	Press New Folder and add "c:\pyjamas-folder\library" and press ok, and ok once more
+5.	Press New Folder and add "c:\\pyjamas-folder\\library" and press ok, and ok once more
 
 6.	Restart ECLIPSE and you’re done. Now try any import statement such as 
       a.	From Pyjamas.ui."ctrl-space" and ECLIPSE will give you the access to all of the Pyjamas modules
