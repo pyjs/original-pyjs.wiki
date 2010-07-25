@@ -1,4 +1,4 @@
-#h1 Using ECLIPSE + PyDEV and Pyjamas
+# Using ECLIPSE + PyDEV and Pyjamas
 
 This document provides instructions to setup Pyjamas with ECLIPSE and PYDEV on a windows PC. However the principles can be employed to configure ECLIPSE to support Pyjamas code-completion etc on any platform
 
