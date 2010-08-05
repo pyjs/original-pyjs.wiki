@@ -299,6 +299,8 @@ class JSONService(object):
 
 Instead of using "views.py" in the app, I create a file service.py:
 
+*BUG AM 2010-08-05 It has been pointed out that the login() method is recursive and unlikely to work.  Patches welcome to pyjamasdev@pyjs.org*
+
 {{{
 from habitsoft.login.models import Invitation
 from habitsoft.login.models import EmailChange
