@@ -1,6 +1,6 @@
 = Git + Pyjamas (use/contribute/develop) =
 
-Git has a reputation for being cumbersome and/or difficult to learn/use.  While this may have been true in the beginning, it has come a long way since then.  Git is now just as easy to use as any other DVCS, and the underlying data model is actually much *simpler* than other systems.  This article will attempt to define a workflow for the three basic use cases:
+Git has a reputation for being cumbersome and/or difficult to learn/use.  While this may have been true in the beginning, it has come a long way since then.  Git is now just as easy to use as any other DVCS, and the underlying data model is actually much //simpler// than other systems.  This article will attempt to define a workflow for the three basic use cases:
 
  * Using and updating Pyjamas
  * Contributing one-off patches to Pyjamas
