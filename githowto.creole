@@ -1,33 +1,40 @@
-= Git + Pyjamas (use/contribute/develop) =
+= Git + Pyjamas (get/use/contribute/develop) =
 
-Git has a reputation for being cumbersome and/or difficult to learn/use.  While this may have been true in the beginning, it has come a long way since then.  Git is now just as easy to use as any other DVCS, and the underlying data model is actually much //simpler// than other systems.  This article will attempt to define a workflow for the three basic use cases:
+This article will implement git workflows for the following use cases:
 
- * Using and updating Pyjamas
- * Contributing one-off patches to Pyjamas
- * Developing/hacking on Pyjamas
+*Consume Pyjamas
+**Get
+**Update
+**Test
+*Produce Pyjamas
+**Contributing >=1 patches
+**Hacking
+**Developing
 
-The author assumes, at the minimum, some prior exposure to git and it's concepts.  If you have never used git, and/or dont know how to get it, check out the following:
+The author assumes some prior exposure to git and it's concepts.  If you have never used git, and/or dont know how to get it, check out the following:
 
  * [ProGit Book](http://progit.org/book/)
 
-or any one of the hundreds of git tutorials on the web.  Now, onward!
 
-== Common initial tasks ==
 
-TODO
+== Get Pyjamas ==
 
-== Using and updating Pyjamas  ==
+{{{
+# git clone 
+}}}
 
-TODO
-
-== Contributing one-off patches to Pyjamas  ==
+== Update Pyjamas  ==
 
 TODO
 
-== Developing/hacking on Pyjamas  ==
+== Test Pyjamas  ==
 
 TODO
 
-== Useful misc commands/suggestions ==
+== Contribute >=1 Patches to Pyjamas  ==
+
+TODO
+
+== Develop Pyjamas ==
 
 TODO
