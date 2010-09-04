@@ -1,4 +1,4 @@
-= Git + Pyjamas (get/use/contribute/develop) =
+= Git + Pyjamas (get/update/test/hack/contrib/devel) =
 
 This article will implement git workflows for the following use cases:
 
@@ -13,14 +13,15 @@ This article will implement git workflows for the following use cases:
 
 The author assumes some prior exposure to git and it's concepts.  If you have never used git, and/or dont know what/how to get it, check out the following:
 
-*"Official" http://git-scm.com/
-*"Everyday Git" http://www.kernel.org/pub/software/scm/git/docs/everyday.html
-*"ProGit Book" http://progit.org/book/
+*//Official// http://git-scm.com/
+*//Everyday Git// http://www.kernel.org/pub/software/scm/git/docs/everyday.html
+*//ProGit Book// http://progit.org/book/
 
 == Get Pyjamas ==
 
 {{{
 DIR = <target directory; if any>
+
 # git clone git://pyjamas.git.sourceforge.net/gitroot/pyjamas/pyjamas ${DIR}
 # cd pyjamas
 }}}
