@@ -3,24 +3,26 @@
 This article will implement git workflows for the following use cases:
 
 *Consume Pyjamas
-**Get
-**Update
-**Test
+**Getting
+**Updating
+**Testing
 *Produce Pyjamas
-**Contributing >=1 patches
 **Hacking
+**Contributing
 **Developing
 
-The author assumes some prior exposure to git and it's concepts.  If you have never used git, and/or dont know how to get it, check out the following:
+The author assumes some prior exposure to git and it's concepts.  If you have never used git, and/or dont know what/how to get it, check out the following:
 
- * [ProGit Book](http://progit.org/book/)
-
-
+*"Official" http://git-scm.com/
+*"Everyday Git" http://www.kernel.org/pub/software/scm/git/docs/everyday.html
+*"ProGit Book" http://progit.org/book/
 
 == Get Pyjamas ==
 
 {{{
-# git clone 
+DIR = <target directory; if any>
+# git clone git://pyjamas.git.sourceforge.net/gitroot/pyjamas/pyjamas ${DIR}
+# cd pyjamas
 }}}
 
 == Update Pyjamas  ==
@@ -31,7 +33,7 @@ TODO
 
 TODO
 
-== Contribute >=1 Patches to Pyjamas  ==
+== Contribute to Pyjamas  ==
 
 TODO
 
