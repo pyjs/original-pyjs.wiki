@@ -13,7 +13,10 @@ This article will implement git workflows for the following use cases:
 
 The article assumes some prior exposure to git and it's concepts.  If you have never used git, and/or dont know what/how to get it, check out the following:
 
-;//Official//: {{{http://git-scm.com/}}}
+[[http://git-scm.com/ | Official]]
+
+;//Official//
+: [[http://git-scm.com/]]
 ;//Everyday Git//: {{{http://www.kernel.org/pub/software/scm/git/docs/everyday.html}}}
 ;//ProGit Book//: {{{http://progit.org/book/}}}
 
