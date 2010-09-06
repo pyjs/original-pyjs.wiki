@@ -31,13 +31,14 @@ Commands lacking an <alt> letter are general and apply to all methods; else the 
 {{{
 [1  ]# git clone git://pyjamas.git.sourceforge.net/gitroot/pyjamas/pyjamas
 [2  ]# cd pyjamas
-
 [3a ]# git branch -d master
 }}}
 
 # clone the codebase into a folder called "pyjamas"
 # move to the the working directory
-# (alternative)
+#
+; (alternative)
+: a) testing
 
 == Update Pyjamas  ==
 
@@ -60,5 +61,3 @@ TODO
 == Develop Pyjamas ==
 
 TODO
-
-<< toc 2 3 Table of Contents >>
