@@ -2,20 +2,20 @@
 
 This article will implement git workflows for the following use cases:
 
-*Consume Pyjamas
-**Getting
-**Updating
-**Testing
-*Produce Pyjamas
-**Hacking
-**Contributing
-**Developing
+;**Consume Pyjamas**
+:Get
+:Update
+:Test
+;**Produce Pyjamas**
+:Hack
+:Contribute
+:Develop
 
 The article assumes some prior exposure to git and it's concepts.  If you have never used git, and/or dont know what/how to get it, check out the following:
 
-*//Official// http://git-scm.com/
-*//Everyday Git// http://www.kernel.org/pub/software/scm/git/docs/everyday.html
-*//ProGit Book// http://progit.org/book/
+;//Official//: {{{http://git-scm.com/}}}
+;//Everyday Git//: {{{http://www.kernel.org/pub/software/scm/git/docs/everyday.html}}}
+;//ProGit Book//: {{{http://progit.org/book/}}}
 
 Instructions will adhere to the following format:
 
