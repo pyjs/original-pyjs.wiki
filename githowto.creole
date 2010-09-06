@@ -64,6 +64,10 @@ Commands lacking an //alt// letter are general and apply to all methods; else th
 
 TODO
 
+== Hack on Pyjamas  ==
+
+TODO
+
 == Contribute to Pyjamas  ==
 
 TODO
