@@ -31,23 +31,32 @@ Commands lacking an <alt> letter are general and apply to all methods; else the 
 {{{
 [1  ]# git clone git://pyjamas.git.sourceforge.net/gitroot/pyjamas/pyjamas
 [2  ]# cd pyjamas
-[3a ]# git branch -d master
+[3b ]# git checkout --track -b foo origin/master
+[4b ]# git branch -d master
 }}}
 
-# clone the codebase into a folder called "pyjamas"
-# move to the the working directory
-# (alternative)
-: a) testing
+# Clone the codebase into a folder called "pyjamas"
+# Move to the the working directory
+# (alternates only)
+** b) Create a new branch called foo, tracking ##//origin// master##, and check it out.  --track allows ##git pull## to be used without arguments (by default, --track is implied for remote branches; included for completeness)
+# (alternates only)
+** b) Remove the default ##//local// master## branch.  This branch adds unnecessary steps to your workflow when used, and exists only by convention; best to learn how to use git explicitly, learning both **why** you're running command X, and **how** it's working.
 
 == Update Pyjamas  ==
 
 {{{
-[1]# cd pyjamas
-[2]# git remote update origin
+[1  ]# cd pyjamas
+[2a ]# git pull
+[2b ]# git remote update origin
+[3b ]# git merge origin/master
 }}}
 
-# clone the codebase into a folder called "pyjamas"
-# move to the the working directory
+# Move to the the working directory
+# Fetch and update all remote branches (refs/remotes/origin/*) for ##//origin//##
+** a) and automatically merge into ##//local// master##, or the current branch 
+** b) N/A
+# (alternates only)
+** b) Merge the updated ##//origin// master## into the current branch (foo)
 
 == Test Pyjamas  ==
 
