@@ -1,6 +1,6 @@
 = Git + Pyjamas (get/update/test/hack/contrib/devel) =
 
-This article will implement git workflows for the following use cases:
+This article will implement workflows for the following use cases:
 
 ;**Consume Pyjamas**
 :Get
@@ -22,8 +22,8 @@ Instructions will adhere to the following format:
 {{{
 [<num>     ]# <general command>
 [<num><alt>]# <alternate command>
-  <num> .     <explanation>
-    <alt> )   <explanation>
+  <num> .     <general explanation>
+    <alt> )   <alternate explanation>
 }}}
 
 Commands lacking an //alt// letter are general and apply to all methods; else the command is specific to an alternative workflow.  Follow the same //alt// letter (or none) throughout the document.  The author recommends, and uses, //alt// b.
@@ -39,9 +39,9 @@ Commands lacking an //alt// letter are general and apply to all methods; else th
 
 # Clone the codebase into a folder called ##pyjamas##
 # Move to the the working directory
-# [ alternates only ] \\
+# ... \\
   b) Create a new branch called foo, tracking ##origin///master//##, and check it out.  ##--track## allows ##git pull## to be used without arguments (by default, ##--track## is implied for remote branches; included for completeness)
-# [ alternates only ] \\
+# ... \\
   b) Remove the default ##local///master//## branch.  This branch adds unnecessary steps to your workflow, and exists only by convention; best to learn how to use git explicitly, learning both **why** you must execute command X, and **how** it works.
 
 == Update Pyjamas  ==
@@ -54,10 +54,10 @@ Commands lacking an //alt// letter are general and apply to all methods; else th
 }}}
 
 # Move to the the working directory
-# Fetch and update all remote branches (refs/remotes/origin) for ##origin##, and... \\
+# Fetch and update all remote branches (refs/remotes/origin) for ##origin##, and ... \\
   a) ... automatically merge into ##local///master//##, or the current branch (if current branch is tracking another branch) \\
   b) ... do nothing further
-# (alternates only) \\
+# ... \\
   b) Merge updated ##origin///master//## into the current branch ##foo##
 
 == Test Pyjamas  ==
