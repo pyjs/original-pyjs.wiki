@@ -1,6 +1,12 @@
 Welcome to the Pyjamas Wiki:
 
 [[!map pages="./* and ! ./*/* and ! style.css and ! smileys and ! favicon.ico and ! local.css and ! sandbox and ! shortcuts and ! templates and ! recentchanges and ! index"]]
+----
+For additional help
+
+[Essays](http://www.essayontime.com/services/essay.html)
+
+[Pyjamas description on Google](http://code.google.com/p/pyjamas/)
 
 ----
 
