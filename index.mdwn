@@ -2,10 +2,6 @@ Welcome to the Pyjamas Wiki:
 
 [[!map pages="./* and ! ./*/* and ! style.css and ! smileys and ! favicon.ico and ! local.css and ! sandbox and ! shortcuts and ! templates and ! recentchanges and ! index"]]
 ----
-For additional help
-
-[Pyjamas description on Google](http://code.google.com/p/pyjamas/)
-
-----
+For additional help, see the [Pyjamas project on Google Code](http://code.google.com/p/pyjamas/)
 
 For test edits, please use the [[SandBox]].
