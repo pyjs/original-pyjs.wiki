@@ -4,8 +4,6 @@ Welcome to the Pyjamas Wiki:
 ----
 For additional help
 
-[Essays](http://www.essayontime.com/services/essay.html)
-
 [Pyjamas description on Google](http://code.google.com/p/pyjamas/)
 
 ----
