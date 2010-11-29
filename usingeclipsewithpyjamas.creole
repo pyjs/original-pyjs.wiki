@@ -21,8 +21,9 @@ Once you have the ECLIPSE Python development environment setup and ready it’s 
 
 Enjoy Python, ECLIPSE and Pyjamas!
 
+---
 
-= Building Pyjamas inside ECLIPSE  =
+== Building Pyjamas inside ECLIPSE ==  
 
  To speed your development cycle, (code,build and test) you can configure eclipse External tools to do the build on a single click:
 
@@ -30,22 +31,22 @@ Enjoy Python, ECLIPSE and Pyjamas!
  *on the left pane select "program" then right-click "new" to create a new tool launcher, then configure as:
 
 
- **External Tools Configuration, 
-
- **Name: Pyjamas Builder
- **[Main]
- **Location : /path-to-pyjamas/pyjamas-0.7/bin/pyjsbuild
- **Working directory : ${container_loc}
- **Arguments: ${resource_name}
-
+ *External Tools Configuration, 
+ **
+ *Name: Pyjamas Builder
+ *[Main]
+ *Location : /path-to-pyjamas/pyjamas-0.7/bin/pyjsbuild
+ *Working directory : ${container_loc}
+ *Arguments: ${resource_name}
+ **
 
  *To build your code, select the your pyjamas source code, then:
-
- ** On eclipses top menu click Run/Pyjamas Builder,
- ** or just click the "Run External Tool" icon on Eclipse's top bar  (the play button with a red toolbox)
-
+ **
+ * On Eclipse's top menu click Run/Pyjamas Builder,
+ * or just click the "Run External Tool" icon on Eclipse's top bar  (the play button with a red toolbox)
+ **
  *The code will be compiled with the output going to an "output" directory inside your project src directory, the compilaton verbose output will go to the console.
-
+ **
  *Once your code is compiled you may run the compiled code inside or outside eclipse by navigating to the output directory and clicking on the generated .HTML file.
-
+ **
  *Note: in some cases pyjamas needs other files (.CSS,RPC and others) to be served from a web server, in that case you might need to export the output to an external directory.
