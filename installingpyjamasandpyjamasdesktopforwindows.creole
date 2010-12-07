@@ -56,11 +56,12 @@ http://sourceforge.net/projects/pywin32/files/pywin32/Build%20214/pyw...
 \site-packages.
 
 6. Permanently update the path for Python and Pyjamas.
-  A. Go to System Properties, open the advanced tab, then click on the Environmental Variables button
-  B. I added the following to my path system variable: c:\python26;c:\Pyjamas
+  A. Go to System Properties.
+  B. Open the advanced tab, then click on the Environmental Variables button
+  C. I added the following to my path system variable: c:\python26;c:\Pyjamas
 \v6\bin; (If you used Git, add c:\python26;c:\Pyjamas
 \pyjamas\bin; the bin directory will be created after running bootstrap.py)
-  C. Close/re-open the Admin command line.
+  D. Close/re-open the Admin command line.
 
 CONFIGURE PYJAMAS AND PYTHON ON WINDOWS:
 
@@ -124,8 +125,10 @@ Run helloworld in a browser:
     pyjsbuild.bat --print-statements Hello
 
   C. Run it: output\Hello.html
-     NOTE: Chrome does not run files on the hard drive unless you open using the flag --allow-file-access-from-files
-See: http://code.google.com/p/chromium/issues/detail?id=40787
+     NOTE: Chrome does not run files on the hard drive by default
+     The hello world example won't work unless you open using the flag:
+       --allow-file-access-from-files
+     See: http://code.google.com/p/chromium/issues/detail?id=40787
 
 Run helloworld from the desktop:
   A. cd examples\helloworld
