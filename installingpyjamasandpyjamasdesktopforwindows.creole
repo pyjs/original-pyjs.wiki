@@ -23,10 +23,23 @@ http://www.python.org/ftp/python/2.6.2/python-2.6.2.msi
   B. Run the installer from the command line and choose all the
 defaults.
   C. Mine installs to C:\Python26
+Option 1 (sourceforge):
 3. Install Pyjamas 0.6.
   A. Download from http://sourceforge.net/projects/pyjamas/files/pyjamas/0.6/pyjamas-0.6...
   B. Extract.
   C. Mine installed to C:\Pyjamas\v6
+Option 2 (latest version using git):
+3. Download Pyjamas code
+  A. Install msysgit from:
+http://code.google.com/p/msysgit/downloads/detail?name=Git-1.7.3.1-preview20101002.exe&can=2&q=
+  B. Install TortisGit from:
+http://code.google.com/p/tortoisegit/downloads/detail?name=TortoiseGit-1.5.8.0-32bit.msi&can=2&q=
+  C. Create a directory C:\Pyjamas\
+  D. Open an explorer window, and navigate to the C:\ drive.
+  E. Right click on the Pyjamas directory and select Git Clone.
+  F. Enter the URL: git://pyjs.org/git/pyjamas.git
+     The code will download after hitting OK
+  G. After this point, wherever C:\Pyjamas\v6 replace it with C:\Pyjamas\pyjamas\
 4. Install comtypes 0.6.1.
   A. Download from http://sourceforge.net/projects/comtypes/files/comtypes/0.6.1/comtype...
   B. Run installer from the command line.
@@ -34,8 +47,7 @@ defaults.
 \comtypes.
 5. [Optional?] Install Python for Windows Extensions (pywin32) from:
 http://sourceforge.net/projects/pywin32/files/pywin32/Build%20214/pyw...
-  A. I'm not sure if this is even necessary anymore.  Based on my
-reading in the group, I would skip this.
+  A. I'm not sure if this is even necessary anymore.
 }}}
 (lkcl: no, it's not)
 {{{
@@ -43,15 +55,17 @@ reading in the group, I would skip this.
   C. It does seem to add some packages/files under C:\Python26\Lib
 \site-packages.
 
-Permanently update the path for Python and Pyjamas.
-  A. I added the following to my system path: c:\python26;c:\Pyjamas
-\v6\bin;
-  B. Close/re-open the Admin command line.
+6. Permanently update the path for Python and Pyjamas.
+  A. Go to System Properties, open the advanced tab, then click on the Environmental Variables button
+  B. I added the following to my path system variable: c:\python26;c:\Pyjamas
+\v6\bin; (If you used Git, add c:\python26;c:\Pyjamas
+\pyjamas\bin; the bin directory will be created after running bootstrap.py)
+  C. Close/re-open the Admin command line.
 
 CONFIGURE PYJAMAS AND PYTHON ON WINDOWS:
 
-Initialize Pyjamas:
-  A. cd C:\Pyjamas\v6
+Initialize Pyjamas and create/update the bin directory:
+  A. cd C:\Pyjamas\v6 (If using Git, C:\Pyjamas\pyjamas)
   B. > python bootstrap.py
 
 I modified my bin\pyjsbuild.bat.  I'm not sure if there is a better
@@ -79,25 +93,27 @@ pyjd.bat:
   python %CMD_LINE_ARGS%
   set PYTHONPATH=%_OLD_PYTHONPATH%
 
-FIX PROBLEMS:
-
+FIX PROBLEMS
+}}}
+(lkcl: this fix is in latest svn, it'll be in the next release)
+{{{
 I had to fix a problem that lkcl has already corrected. msxml2.dll is
 not present on these systems however msxml3.dll is.  So, I edited
 pyjamas\v6\pyjd\mshtml.py and changed
   GetModule('msxml2.dll')
 to:
   GetModule('msxml3.dll')
+
 }}}
-(lkcl: this is in latest svn, it'll be in the next release)
+(lkcl: likewise)
 {{{
 There's an issue that lkcl has already corrected that we can sidestep
 easily.  This will need to be more thoroughly corrected to run
 anything that uses a Timer for it's fine for these samples.  Edit
 pyjamas\v6\library\pyjamas\Timer.py and delete the line with gobject
 in it.
-}}}
-(lkcl: likewise)
-{{{
+
+
 RUN EXAMPLES
 
 Run helloworld in a browser:
@@ -108,6 +124,8 @@ Run helloworld in a browser:
     pyjsbuild.bat --print-statements Hello
 
   C. Run it: output\Hello.html
+     NOTE: Chrome does not run files on the hard drive unless you open using the flag --allow-file-access-from-files
+See: http://code.google.com/p/chromium/issues/detail?id=40787
 
 Run helloworld from the desktop:
   A. cd examples\helloworld
