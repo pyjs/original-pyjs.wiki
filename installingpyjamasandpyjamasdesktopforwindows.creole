@@ -23,13 +23,13 @@ http://www.python.org/ftp/python/2.6.2/python-2.6.2.msi
   B. Run the installer from the command line and choose all the
 defaults.
   C. Mine installs to C:\Python26
-Option 1 (sourceforge):
-3. Install Pyjamas 0.6.
+3. Download Pyjamas:
+You can do this via Sourceforge (Option 1) or if you're feeling daring, Git (Option 2)
+Option 1:
   A. Download from http://sourceforge.net/projects/pyjamas/files/pyjamas/0.6/pyjamas-0.6...
   B. Extract.
   C. Mine installed to C:\Pyjamas\v6
-Option 2 (latest version using git):
-3. Download Pyjamas code
+Option 2:
   A. Install msysgit from:
 http://code.google.com/p/msysgit/downloads/detail?name=Git-1.7.3.1-preview20101002.exe&can=2&q=
   B. Install TortisGit from:
