@@ -72,9 +72,7 @@ pyjamas/examples/helloworld$ cd ../..
 
 = Setting Up Pyjamas-Desktop: Webkit =
 
-1. Follow instructions here.  Take the PyWebKitGTK route.  You may end up installing a few supporting ubuntu packages, but will need to compile libsoup, python-webkit, and pywebkitgtk from source:
-
-<http://www.gnu.org/software/pythonwebkit/>
+1. Follow instructions [here](http://www.gnu.org/software/pythonwebkit/).  Take the PyWebKitGTK route.  You may end up installing a few supporting ubuntu packages, but will need to compile libsoup, python-webkit, and pywebkitgtk from source:
 
 2. Set the python path so that the compiled version of python-webkit is chosen over the ubuntu-provided one.  This command will need to be run on a per-shell basis or put in some sort of init file.  You figure that out. 
 
