@@ -84,6 +84,12 @@ pyjamas/examples/helloworld$ cd ../..
 
 >$ sudo ln -s /usr/local/lib/libwebkitgtk-1.0.so.0 /usr/local/lib/python2.6/dist-packages/webkit/
 
+4. Make sure your ~/.pyjd/pyjdrc contains the following:
+
+[gui]
+engine:pywebkitgtk
+
+
 
 
 = Setting Up Pyjamas-Desktop: Hulahop route (obsolete?) =
