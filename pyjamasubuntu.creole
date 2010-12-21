@@ -86,9 +86,10 @@ pyjamas/examples/helloworld$ cd ../..
 
 4. Make sure your ~/.pyjd/pyjdrc contains the following:
 
+{{{
 [gui]
 engine:pywebkitgtk
-
+}}}
 
 
 
