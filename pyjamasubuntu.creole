@@ -70,7 +70,23 @@ pyjamas/examples/helloworld$ cd ../..
 }}}
 
 
-= Setting Up Pyjamas-Desktop =
+= Setting Up Pyjamas-Desktop: Webkit =
+
+1. Follow instructions here.  Take the PyWebKitGTK route.  You may end up installing a few supporting ubuntu packages, but will need to compile libsoup, python-webkit, and pywebkitgtk from source:
+
+<http://www.gnu.org/software/pythonwebkit/>
+
+2. Set the python path so that the compiled version of python-webkit is chosen over the ubuntu-provided one.  This command will need to be run on a per-shell basis or put in some sort of init file.  You figure that out. 
+
+>$ export PYTHONPATH=/usr/local/lib/python2.6/dist-packages/
+
+3. The compiled python-webkit will complain about a missing library.  Make a symlink.  There are probably other ways to fix this.
+
+>$ sudo ln -s /usr/local/lib/libwebkitgtk-1.0.so.0 /usr/local/lib/python2.6/dist-packages/webkit/
+
+
+
+= Setting Up Pyjamas-Desktop: Hulahop route (obsolete?) =
 
 To run pyjamas-desktop, we have to set the python path to the pyjamas library, so pyjd can find it:
 
