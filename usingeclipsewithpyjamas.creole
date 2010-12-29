@@ -27,11 +27,8 @@ Enjoy Python, ECLIPSE and Pyjamas!
 
  To speed your development cycle, (code,build and test) you can configure eclipse External tools to do the build on a single click:
 
- *go to Run/External Tools
+ *go to Run/External Tools/External Tools Configuration, 
  *on the left pane select "program" then right-click "new" to create a new tool launcher, then configure as:
-
-
- *External Tools Configuration, 
  **
  *Name: Pyjamas Builder
  *[Main]
