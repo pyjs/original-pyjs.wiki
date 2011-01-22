@@ -72,7 +72,7 @@ pyjamas/examples/helloworld$ cd ../..
 
 = Setting Up Pyjamas-Desktop: Webkit =
 
-(This was tested on Ubuntu 10.04)
+(This was tested on Ubuntu 10.04 and 10.10, it works but you need to clone the last pyjamas git repository)
 
 1. Follow instructions [here](http://www.gnu.org/software/pythonwebkit/).  Take the PyWebKitGTK route.  You may end up installing a few supporting ubuntu packages, but will need to compile libsoup, python-webkit, and pywebkitgtk from source:
 
