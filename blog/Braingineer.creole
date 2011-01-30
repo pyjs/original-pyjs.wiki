@@ -1,2 +1,1 @@
 [[!inline  pages="blog/Braingineer/* and !*/Discussion" show="10" rootpage="blog/Braingineer/"]]
-Interesting!
