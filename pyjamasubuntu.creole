@@ -72,6 +72,8 @@ pyjamas/examples/helloworld$ cd ../..
 
 = Setting Up Pyjamas-Desktop: Webkit =
 
+NOTE: pythonwebkit doesn't support Canvas applications.  If you intend to run an app that uses Canvas, instead try xulrunner (only tested on 9.10).
+
 (This was tested on Ubuntu 10.04 and 10.10, it works but you need to be up-to-date with pyjamas git repository -ie: don't use 0.7 tarball version of pyjamas-)
 
 1. Follow instructions [here](http://www.gnu.org/software/pythonwebkit/).  Take the PyWebKitGTK route.  You may end up installing a few supporting ubuntu packages, but will need to compile libsoup, python-webkit, and pywebkitgtk from source:
@@ -103,9 +105,17 @@ cd ..
 
 sudo apt-get install python-dev python-ply
 
+
 git clone git://git.gnome.org/libsoup
 cd libsoup
 git checkout LIBSOUP_2_29_90
+
+apt-get install the following before running autogen.sh in libsoup:
+gnome-common
+gtk-doc-tools
+python-gtk2-dev
+libxml2-dev
+
 ./autogen.sh --without-gnome
 ./configure --without-gnome
 make
