@@ -69,11 +69,11 @@ TODO
 TODO
 
 == Contribute to Pyjamas  ==
-
+{{{
 [1] # cd pyjamas
       (most likely your pyjamas installation is in ~/pyjamas/pyjamas)
 [2] # git diff > patch.diff
-
+}}}
 
 == Develop Pyjamas ==
 
