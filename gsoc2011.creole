@@ -36,13 +36,13 @@ NA
 [[GSoC 2011 ideas]]
 
 ==What is the main development mailing list for your organization? This question will be shown to students who would like to get more information about applying to your organization for GSoC 2011. If your organization uses more than one list, please make sure to include a description of the list so students know which to use.==
-summer-of-code at gnu dot org
+"pyjamasdev" <pyjamasdev@pyjs.org>
 
 ==What is the main IRC channel for your organization? (required)==
-gnu at irc dot freenode dot net
+pyjamas at irc dot freenode dot net
 	
 ==Does your organization have an application template you would like to see students use? If so, please provide it now. Please note that it is a very good idea to ask students to provide you with their contact information as part of your template. Their contact details will not be shared with you automatically via the GSoC 2011 site.==
-http://www.gnu.org/software/soc-projects/guidelines.html (not sure)
+[[GSoc Application Template]]
 		
 ==What criteria did you use to select the individuals who will act as mentors for your organization? Please be as specific as possible. (required)==
 TODO
@@ -57,13 +57,13 @@ TODO
 TODO
 	
 ==If you are a small or new organization applying to GSoC, please list a larger, established GSoC organization or a Googler that can vouch for you here.==
-N/A
+TODO
 		
 ==If you are a large organization who is vouching for a small organization applying to GSoC for their first time this year, please list their name and why you think they'd be good candidates for GSoC here:==
-N/A, AFAIK.
+N/A, AFAIK
 		
 ==Anything else you'd like to tell us?==
 TODO
 		
 ==Backup Admin (Link ID)==
-Jose Marchesi, AFAIK. Need Link ID.
+TODO
