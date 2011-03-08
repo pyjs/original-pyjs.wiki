@@ -1,6 +1,13 @@
-> and canvas support in webkit-based pyjamas desktop.
+==canvas support in webkit-based pyjamas desktop.==
 
-that's another gsoc project.  that's two.  and a port of tomas's
+that's another gsoc project.  that's two.  
+
+==java2python==
+and a port of tomas's
 aparser stuff to python, along-side fixing up that java2python project
 that uses ... what is it... not python-ply, the other one.  that's
 three.
+
+==ie9 support==
+perhaps under the guise of adding
+that "dynamic decision stuff" for SVG Canvas.
