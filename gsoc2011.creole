@@ -1,1 +1,7 @@
-placeholder
+Here's where we'll work out our application to GSoC. Feel free to edit the below if you're confident that your edits are an improvement. If you want to suggest a change but you think it needs more discussion, put your suggestion below, as a "quote":
+
+> Like this.
+
+>> Or respond like this.
+
+> Respond to responses like this.
