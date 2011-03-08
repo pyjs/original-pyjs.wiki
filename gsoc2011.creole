@@ -8,19 +8,19 @@ Here's where we'll work out our application to GSoC. Feel free to edit the below
 
 
 
-## ==Organization Name==
+==Organization Name==
 Pyjamas
 
-## ==Description (required)==
+==Description (required)==
 Pyjamas is python for web clients. You can think of it as like GWT, but with python instead of Java - a better fit for Javascript. Pyjamas can run either installed, using the browser for UI (Pyjamas Desktop), or, using a python-to-javascript compiler, in a standard web client.
 
-## ==Home page (required)==
+==Home page (required)==
 http://pyjs.org
 
 ==Main Organization License (required)==
-GNU GPLv2
+Apache V2
 
-## ==Why is your organization applying to participate in GSoC 2011? What do you hope to gain by participating (required)==
+==Why is your organization applying to participate in GSoC 2011? What do you hope to gain by participating (required)==
 We hope to raise our profile as an open-source project, and bring new members into our community. If we don't get in this year, we hope to learn from the experience so that we can get in next year.
 
 ==If accepted, would this be your first year participating in GSoC?==
