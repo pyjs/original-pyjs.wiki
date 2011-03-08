@@ -1,7 +1,69 @@
-Here's where we'll work out our application to GSoC. Feel free to edit the below if you're confident that your edits are an improvement. If you want to suggest a change but you think it needs more discussion, put your suggestion below, as a "quote":
+Here's where we'll work out our application to GSoC. Feel free to edit the below if you're confident that your edits are an improvement. If you want to suggest a change but you think it needs more discussion, put your suggestion below the section it refers to, as a "quote":
 
 > Like this.
 
 >> Or respond like this.
 
 > Respond to responses like this.
+
+
+
+## ==Organization Name==
+Pyjamas
+
+## ==Description (required)==
+Pyjamas is python for web clients. You can think of it as like GWT, but with python instead of Java - a better fit for Javascript. Pyjamas can run either installed, using the browser for UI (Pyjamas Desktop), or, using a python-to-javascript compiler, in a standard web client.
+
+## ==Home page (required)==
+http://pyjs.org
+
+==Main Organization License (required)==
+GNU GPLv2
+
+## ==Why is your organization applying to participate in GSoC 2011? What do you hope to gain by participating (required)==
+We hope to raise our profile as an open-source project, and bring new members into our community. If we don't get in this year, we hope to learn from the experience so that we can get in next year.
+
+==If accepted, would this be your first year participating in GSoC?==
+Yes
+
+==Did your organization participate in past GSoCs? If so, please summarize your involvement and the successes and challenges of your participation.==
+We did not, although 
+		
+==If your organization participated in past GSoCs, please let us know the ratio of students passing to students allocated, e.g. 2006: 3/6 for 3 out of 6 students passed in 2006.==
+NA
+		
+==What is the URL for your ideas page?==
+[[GSoC 2011 ideas]]
+
+==What is the main development mailing list for your organization? This question will be shown to students who would like to get more information about applying to your organization for GSoC 2011. If your organization uses more than one list, please make sure to include a description of the list so students know which to use.==
+summer-of-code at gnu dot org
+
+==What is the main IRC channel for your organization? (required)==
+gnu at irc dot freenode dot net
+	
+==Does your organization have an application template you would like to see students use? If so, please provide it now. Please note that it is a very good idea to ask students to provide you with their contact information as part of your template. Their contact details will not be shared with you automatically via the GSoC 2011 site.==
+http://www.gnu.org/software/soc-projects/guidelines.html (not sure)
+		
+==What criteria did you use to select the individuals who will act as mentors for your organization? Please be as specific as possible. (required)==
+TODO
+	
+==What is your plan for dealing with disappearing students? (required) ==
+TODO
+
+==What is your plan for dealing with disappearing mentors? (required) ==
+TODO
+	
+==What steps will you take to encourage students to interact with your project's community before, during and after the program? (required) ==
+TODO
+	
+==If you are a small or new organization applying to GSoC, please list a larger, established GSoC organization or a Googler that can vouch for you here.==
+N/A
+		
+==If you are a large organization who is vouching for a small organization applying to GSoC for their first time this year, please list their name and why you think they'd be good candidates for GSoC here:==
+N/A, AFAIK.
+		
+==Anything else you'd like to tell us?==
+TODO
+		
+==Backup Admin (Link ID)==
+Jose Marchesi, AFAIK. Need Link ID.
