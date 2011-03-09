@@ -2,14 +2,14 @@ Started from this:
 http://www.linuxfoundation.org/collaborate/workgroups/gsoc/google-summer-code-student-application-template
 
 
-Personal Info
+===Personal Info===
 * Name
 * Contact Email
 * University / current enrollment
 
 
 
-Skills:
+===Skills===
 * What languages do you know (C/Perl/Python/JS/Java)?
 * What is your experience with each language?
 * Can you list any major projects you've worked on?  And what you contributed to each project? (Personal/Professional/Open Source/Other)
@@ -17,7 +17,7 @@ Skills:
 
 
 
-You and Us
+===You and Us===
 * Why Pyjamas?
 * What is your background with Pyjamas?
 * What idea have you chosen?
@@ -25,7 +25,7 @@ You and Us
 
 
 
-Your Project
+===Your Project===
 * What do you want to achieve?  What do you want out of your project?
 * What makes you suited to carry the project?
 * How much time do you plan to invest in the project before, during and after the Summer of Code?
