@@ -1,13 +1,12 @@
-==canvas support in webkit-based pyjamas desktop.==
-
-that's another gsoc project.  that's two.  
+==Canvas Support in webkit-based pyjamas desktop.==
+Webkit-based canvas support in pyjamas desktop would allow developers using canvas apps to use pyjamas desktop in Ubuntu 10.10 & provide better support on all Windows OS's.
 
 ==java2python==
-and a port of tomas's
-aparser stuff to python, along-side fixing up that java2python project
-that uses ... what is it... not python-ply, the other one.  that's
-three.
+And a port of Tomas's
+A parser stuff to python, along-side fixing up that java2python project
+that uses ... what is it... not python-ply, the other one.
 
-==ie9 support==
+
+==IE9 support==
 perhaps under the guise of adding
 that "dynamic decision stuff" for SVG Canvas.
