@@ -19,7 +19,7 @@ http://www.linuxfoundation.org/collaborate/workgroups/gsoc/google-summer-code-st
 
 ===You and Us===
 * Why Pyjamas?
-* What idea have you chosen?
+* What idea have you chosen? (see [gsoc_2011_ideas])
 * Why did you chose that idea and what do you expect from your implementation?
 
 
