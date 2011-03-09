@@ -3,11 +3,10 @@ http://www.linuxfoundation.org/collaborate/workgroups/gsoc/google-summer-code-st
 
 
 Personal Info
-{{{
-- Name
-- Contact Email
-- University / current enrollment
-}}}
+* Name
+* Contact Email
+* University / current enrollment
+
 
 
 
