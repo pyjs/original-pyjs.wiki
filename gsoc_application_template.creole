@@ -19,7 +19,6 @@ http://www.linuxfoundation.org/collaborate/workgroups/gsoc/google-summer-code-st
 
 ===You and Us===
 * Why Pyjamas?
-* What is your background with Pyjamas?
 * What idea have you chosen?
 * Why did you chose that idea and what do you expect from your implementation?
 
@@ -27,6 +26,5 @@ http://www.linuxfoundation.org/collaborate/workgroups/gsoc/google-summer-code-st
 
 ===Your Project===
 * What do you want to achieve?  What do you want out of your project?
-* What makes you suited to carry the project?
 * How much time do you plan to invest in the project before, during and after the Summer of Code?
 * What are the milestones and deliverables for your project?
