@@ -9,32 +9,25 @@ Personal Info
 
 
 
-
 Skills:
-{{{
-- What languages do you know?
-- What is your experience with each language (C/Perl/Python/JS/Java)?
-- Can you list any major projects you've worked on?  And what you contributed to each project? (Personal/Professional/Open Source/Other)
-- What platform do you use? (For matching up with mentors)
-}}}
+* What languages do you know?
+* What is your experience with each language (C/Perl/Python/JS/Java)?
+* Can you list any major projects you've worked on?  And what you contributed to each project? (Personal/Professional/Open Source/Other)
+* What platform do you use? (For matching up with mentors)
 
 
 
 You and Us
-{{{
--Why Pyjamas?
--What is your background with Pyjamas?
--What idea have you chosen?
--Why did you chose that idea and what do you expect from your implementation?
-}}}
+* Why Pyjamas?
+* What is your background with Pyjamas?
+* What idea have you chosen?
+* Why did you chose that idea and what do you expect from your implementation?
 
 
 
 Your Project
-{{{
--What do you want to achieve?  What do you want out of your project?
--If you have chosen an idea from our list, why did you choose this specific idea?
--If you are proposing a project of your own, what is unique about it?
--What makes you suited to carry the project?
--How much time do you plan to invest in the project before, during and after the Summer of Code?
-}}}
+* What do you want to achieve?  What do you want out of your project?
+* If you have chosen an idea from our list, why did you choose this specific idea?
+* If you are proposing a project of your own, what is unique about it?
+* What makes you suited to carry the project?
+* How much time do you plan to invest in the project before, during and after the Summer of Code?
