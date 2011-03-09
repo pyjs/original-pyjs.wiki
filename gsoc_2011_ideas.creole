@@ -1,12 +1,11 @@
 ==Canvas Support in webkit-based pyjamas desktop==
-Webkit-based canvas support in pyjamas desktop would allow developers using canvas apps to use pyjamas desktop in Ubuntu 10.10 & provide better support on all Windows OS's & Mac OSx.
+Pyjamas Desktop allows developers to debug their applications directly in Python, speeding up development process quite a bit (and also allows developers to write a single application that works both in a browser and stand-alone application).
 
-===additional explanation===
 Previously the main version of Pyjamas Desktop in Linux was based on XULRunner. Partial functionality was available on Mac OSX via Webkit and on Windows via MSHTML. Canvas support in Webkit was (and still is) unavailable, and I believe MSHTML canvas uses VML, which is pretty slow. Since then Ubuntu completely destroyed the ability to use XULRunner's hulahop, breaking Pyjamas Desktop and several other programs (last working version of XULRunner is 1.9.1 on Ubuntu 9.10), and while I'm not sure if other Linux distributions still run XULRunner-based Pyjamas Desktop, it seems that XULRunner-based PYJD is now obsolete, especially since Webkit version got a lot better, and faster than XULRunner.
 
 Unfortunately, Webkit version does not currently support canvas. This is a big bummer as canvas is one of the main Flash-killer features of HTML5.
-===additional explanation end===
 
+As a follow-up to this task, getting Webkit-based version of Pyjamas Desktop working on Windows would be fantastic, as this would allow a single Webkit-based Pyjamas Desktop to work on all 3 major operating systems with the same consistent functionality. This 2nd task was tried in the past by Luke, but he wasn't able to get it working: http://groups.google.com/group/pyjamas-dev/browse_thread/thread/dcc574f531c4e91f
 
 
 ==Mobile Support==
