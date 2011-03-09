@@ -10,6 +10,7 @@ Personal Info
 }}}
 
 
+
 Skills:
 {{{
 - What languages do you know?
@@ -27,6 +28,7 @@ You and Us
 -What idea have you chosen?
 -Why did you chose that idea and what do you expect from your implementation?
 }}}
+
 
 
 Your Project
