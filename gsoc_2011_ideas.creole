@@ -12,7 +12,7 @@ http://groups.google.com/group/pyjamas-dev/browse_thread/thread/dcc574f531c4e91f
 
 
 ==Mobile Support==
-Create support for mobile platforms (iOS/android) to work with mouse inputs.
+Most of the pyjamas apps don't work completely as expected with mobile devices such as smartphones or iPad. One of the bigger issues is that the input on these devices is radically different than regular PC. There is no right-click, and there are no keyboard shortcuts. One possible solution is to write special "mobile" versions of KeyboardListener and MouseListener classes that can report a certain key combination (shortcut) or mouse key (right-click, middle-click, scroll wheel) based on the user gesture.
 
 
 ==java2python==
