@@ -1,9 +1,11 @@
 I started with a template app I saw at the linux foundation and added a few edits:
 
 Personal Info
+{{{
 -Name
 -University / current enrollment: 
 -Short bio / overview of your background: 
+}}}
 
 Your Coding Skills
 
