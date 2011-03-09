@@ -5,7 +5,7 @@ Previously the main version of Pyjamas Desktop in Linux was based on XULRunner. 
 
 Unfortunately, Webkit version does not currently support canvas. This is a big bummer as canvas is one of the main Flash-killer features of HTML5.
 
-As a follow-up to this task, getting Webkit-based version of Pyjamas Desktop working on Windows would be fantastic, as this would allow a single Webkit-based Pyjamas Desktop to work on all 3 major operating systems with the same consistent functionality. This 2nd task was [tried in the past](http://groups.google.com/group/pyjamas-dev/browse_thread/thread/dcc574f531c4e91f) by Luke, but he wasn't able to get it working.
+As a follow-up to this task, getting Webkit-based version of Pyjamas Desktop working on Windows would be fantastic, as this would allow a single Webkit-based Pyjamas Desktop to work on all 3 major operating systems with the same consistent functionality. This 2nd task was [tried in the past]<http://groups.google.com/group/pyjamas-dev/browse_thread/thread/dcc574f531c4e91f> by Luke, but he wasn't able to get it working.
 
 
 ==Mobile Support==
