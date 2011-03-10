@@ -64,10 +64,10 @@ As "backup", the Project Lead Developer will work with the student, publicly, on
 The students will be afforded the same respect and status as is given to other independent and self-motivated Free Software Developers, and will be welcomed and encouraged to participate in the public forums, as equals and peers.  We tend to find that those people who "get" pyjamas absolutely love it, and stick around.
 
 ==If you are a small or new organization applying to GSoC, please list a larger, established GSoC organization or a Googler that can vouch for you here.==
-Web2py and the PSF.
+The Python Software Foundation and Web2py are willing to vouch for us.
 
 ==If you are a large organization who is vouching for a small organization applying to GSoC for their first time this year, please list their name and why you think they'd be good candidates for GSoC here:==
-N/A, AFAIK
+N/A
 		
 ==Anything else you'd like to tell us?==
 Pyjamas rocks :)  It covers an extremely broad range of modern and cutting-edge computer science, from computer technology and language translation (high-level compiler) including java to python as well as python to javascript, five different types of web browsers, five different types of web browser engines, Python on Win32 using DCOM to its absolute maximum extent (which is very rare - even the Microsoft IE Team Leader had never heard of anyone making such extensive and complete use of IWebBrowser2 before), DOM bindings written in c and c++, using both perl as well as python code-generators with 400+ IDL files to provide *two* sets of python bindings to Webkit; XULRunner from the Mozilla foundation (python-xpcom and hulahop from OLPC) - the list of other projects leveraged, the skills that can be learned, and the opportunities that can be had to learn about "practical" Computer Science are far, far higher than is apparent at first glance.
