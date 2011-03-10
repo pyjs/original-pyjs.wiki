@@ -33,7 +33,7 @@ We did not, although one student did.
 NA
 		
 ==What is the URL for your ideas page?==
-[[GSoC 2011 ideas]]
+[[GSoC 2011 ideas]] (http://pyjs.org/wiki/gsoc_2011_ideas/)
 
 ==What is the main development mailing list for your organization? This question will be shown to students who would like to get more information about applying to your organization for GSoC 2011. If your organization uses more than one list, please make sure to include a description of the list so students know which to use.==
 pyjamasdev@pyjs.org
