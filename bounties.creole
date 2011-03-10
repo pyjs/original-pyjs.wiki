@@ -1,6 +1,6 @@
 Bounty Pools</br></br>
 
-Bounty pools are a solution to some common problems for open source software development that stem from lack of funding.</br></br> 
+Bounty pools are a solution to some common problems for FOSS software development that stem from lack of funding.</br></br> 
 
 Some of the problems are as follows:</br></br>
 
@@ -8,13 +8,13 @@ Some of the problems are as follows:</br></br>
 
 * The value of a part of the project is difficult to measure. A FOSS project can often have demands for documentation or particular features by individuals who put a price of 0 on the work needed for such documentation or features. Since everything has a price of 0, it is up to the developers on the project to determine the value of some aspect of the project. Or they just work on what they believe to be the most valuable or interesting to them. Basic economic theory says that prices direct resources to places where they are more urgently needed. Therefore, if prices could be placed on certain aspects of a project, it would be easier to determine the most valuable things (to users in general) to work on.</br></br>
 
-* Often the solution to the above problem for people who do have money to spend on custom improvements, is to pay a developer a full wage to implement a feature. However, this solution often leads to such enhancements to be closed source since the individual purchasing such an enhancement has no obligation to open source the enhancement (provided they are not distributing or selling the software).</br></br>
+* Often the solution to the above problem for people who do have money to spend on custom improvements, is to pay a developer a full wage to implement a feature. However, this solution often leads to such enhancements to be closed source since the individual purchasing such an enhancement has no obligation to FOSS the enhancement (provided they are not distributing or selling the software).</br></br>
 
 * An individual with a relatively small sum of money to spend on an enhancement cannot get the enhancement implemented because the amount of money is too small to attract the developers of the project away from the main project.</br></br>
 
 Solution:</br></br>
 
-Pool the resources of all individuals that desire a feature on a per feature basis. By pooling funds for enhancement, no individual has to pay the full cost of the feature and so the feature can remain open source.</br></br>
+Pool the resources of all individuals that desire a feature on a per feature basis. By pooling funds for enhancement, no individual has to pay the full cost of the feature and so the feature can remain FOSS.</br></br>
 
 A simple example:</br></br>
 
