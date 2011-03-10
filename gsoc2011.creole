@@ -12,7 +12,7 @@ Here's where we'll work out our application to GSoC. Feel free to edit the below
 Pyjamas
 
 ==Description (required)==
-Pyjamas is python for web clients. You can think of it as like GWT, but with python instead of Java - a better fit for Javascript. Pyjamas can run either installed, using the browser for UI (Pyjamas Desktop), or, using a python-to-javascript compiler, in a standard web client.
+Pyjamas is a way to run Python on web clients. You can think of it as like GWT, but with Python instead of Java - a better fit for Javascript. Pyjamas apps can run either as pure Python using the installed Pyjamas Desktop UI, or be compiled using a Python-to-javascript compiler and viewed in a standard web client.
 
 ==Home page (required)==
 http://pyjs.org
