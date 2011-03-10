@@ -19,16 +19,24 @@ Most of the pyjamas apps don't work completely as expected with mobile devices s
 
 
 ==java2python==
-And a port of Tomas's
-A parser stuff to python, along-side fixing up that java2python project
-that uses ... what is it... not python-ply, the other one.
+Create a port of Tomas's "aparser" stuff (which has a 140mb dependency on java) to python, along-side fixing up the java2python project that uses antlr, which presently only supports java 1.5 and GWT's java-to-javascript compiler supports java 1.6.
 
+this project is not just an independent and important language translation project, it is strategically very important to the success of the pyjamas project.  "partial" automated translation of code such as GWT or GChart has been done by using a very dumb contributed application called "java2py.py".  however, java2python can perform fully-automated java to python conversion.
+
+this is important because it saves vast amounts of time in converting GWT projects and GWT itself for use into python, for compilation under pyjs or for use under pyjd.  conceivably it might even be possible to take the entire GWT 2.0 codebase, simply run it through java2python and then commit the results to the pyjs source repository.  the pyjamas project would then be greatly reduced in scope because almost all bugreports would be submitted to GWT not pyjamas!
+
+tomas's "aparser" work took a slightly different approach from java2python (http://code.google.com/p/java2python) in that it was constructed using a series of "pipes", each of which performed one simple task, to solve one particular issue, by transforming the Abstract Syntax Tree (represented in aparser "Aterm" form) in each case.  for example, comments are required to be at the end of a line in python, but can be anywhere inside java.  simply adding in a "#" resulted in python syntax errors, and so an "aparser" script was written that moved the AST "comment" node to just before the nearest end-of-line character.
+
+however, the "aparser" language itself is implemented in java, which makes it a triple-whammy as far as usage for pyjamas is concerned.  java runtime is 120mb; "aparser" is 140mb; the aparser language is... aparser, not python!  so, for the sanity of all involved, it would be best if the work that tomas did was moved into python.
+
+this can be done in several convenient steps, if done carefully, the first of which might involve writing an aparser interpreter in python.  or, the student might wish to convert tomas' scripts from aparser into python.  there are several approaches, as there are several "link-points" because the translation process is itself a chain (using unix pipes) involving the intermediate and incredibly simple "Aterm" system - conceptually as simple as Lisp syntax - to represent the AST.  a python reader/writer for "Aterm" has been written in about 200 lines, not even requiring ply, antlr or other complex lexer.
 
 ==IE9 support==
 Current version of pyjamas sees IE9 as a browser based on IE6. As a result it makes several assumptions that hinder IE9 performance. It uses some tweaks to allow pages to render correctly in IE6 that IE9, being much more standards-compliant, no longer needs. It also simulates canvas element via much slower VML that comes standard with IE6-8. Since IE9 now supports canvas natively with same speeds as other modern browsers, this VML feature does more harm than good for IE9, forcing it to use slow (and now obsolete) VML.
 
 The best approach would be to create a new identifier for ie9 similar to current "safari", "mozilla", "ie6" identifiers (could even call it "ie9"), then a new __ie9__ directory inside the library directory where other browser-specific module implementations reside in case ie9 needs any unique tweaks, letting the compiler be aware of it and compiling *.ie9.cache.html version of the website in addition to the current ones
 
+The easiest thing to follow therefore is the GWT codebase, which has itself created a new ie9 platform (as well as an ie8 one, which has been found to be unnecessary in pyjamas, to date, but ie9 brings too many new features and has much more strict and accurate HTML5 compliance than either safari or firefox!)
 
 ==Web Application Framework==
 Creating a web application framework on top of pyjs's ui and browser library for making application faster to create and run and looks beautiful. ( css theme, layout, event propogation, secure rpc, project organization, multiple app in one app etc ) ( equivalent to http://en.wikipedia.org/wiki/Vaadin for gwt )
