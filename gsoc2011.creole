@@ -37,6 +37,7 @@ NA
 
 ==What is the main development mailing list for your organization? This question will be shown to students who would like to get more information about applying to your organization for GSoC 2011. If your organization uses more than one list, please make sure to include a description of the list so students know which to use.==
 pyjamasdev@pyjs.org
+
 The mailing list is also visible at http://groups.google.com/group/pyjamas-dev
 
 
