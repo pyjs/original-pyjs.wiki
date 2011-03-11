@@ -63,7 +63,7 @@ As "backup", the Project Lead Developer will work with the student, publicly, on
 ==What steps will you take to encourage students to interact with your project's community before, during and after the program? (required) ==
 To get students started, we will have them to introduce themselves and describe their project to the community through the mailing list.  The project ideas come from the community.  They are projects they want implemented so they have a vested interest in helping and encouraging the students succeed.
 
-During the summer we will encourage students to participate in the public forums and mailing list.  We will treat the students with the same respet and status as other independent contributors.  This way they can form connections to community memebers and become integrated into the Pyjamas community.  We hope the relationships they form will keep them around after the program.
+During the summer we will encourage students to participate in the mailing list.  We will treat the students with the same respet and status as other independent contributors.  This way they can form connections to community memebers and become integrated into the Pyjamas community.  We hope the relationships they form will keep them around after the program.
 
 
 ==If you are a small or new organization applying to GSoC, please list a larger, established GSoC organization or a Googler that can vouch for you here.==
