@@ -68,7 +68,7 @@ While students are contributing, we will advise them use git and use a branch.  
 As "backup", the Project Lead Developer will work with the student, publicly, on the mailing list, with the informal and additional assistance of any of the other 500 or so people on the list (of whom approximately 10-15 or so are regular contributors, including those people who have volunteered as mentors).  Additionally, we have backup mentors who are willing to step in and mentor students should assigned mentors dissapear.
 	
 ==What steps will you take to encourage students to interact with your project's community before, during and after the program? (required) ==
-To get students started, we will have them to introduce themselves and describe their project to the community through the mailing list.  The project ideas come from the community.  They are projects they want implemented so they have a vested interest in helping and encouraging the students succeed.
+To get students started, we will have them to introduce themselves and describe their project to the community through the mailing list.  The project ideas come from the community.  They are projects the community wants implemented so they have a vested interest in helping and encouraging the students to succeed.
 
 During the summer we will encourage students to participate in the mailing list.  We will treat the students with the same respet and status as other independent contributors.  This way they can form connections to community memebers and become integrated into the Pyjamas community.  We hope the relationships they form will keep them around after the program.
 
