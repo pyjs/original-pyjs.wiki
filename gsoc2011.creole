@@ -21,7 +21,7 @@ http://pyjs.org
 Apache V2
 
 ==Why is your organization applying to participate in GSoC 2011? What do you hope to gain by participating (required)==
-We hope to raise our profile as an open-source project, and bring new members into our community. If we don't get in this year, we hope to learn from the experience so that we can get in next year.
+We hope to mature our project, raise our profile as an open-source project, and bring new members into our community. If we don't get in this year, we hope to learn from the experience so that we can get in next year.
 
 ==If accepted, would this be your first year participating in GSoC?==
 Yes, although the project has had one GSoc2007 student: http://code.google.com/p/pyjamas/wiki/GsocLlpamies
