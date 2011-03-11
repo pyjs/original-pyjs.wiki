@@ -80,11 +80,17 @@ To the Google Summer of Code Program Commitee,
 I write in support of the Pyjamas project that has applied for the Google Summer of Code Program. I am the lead developer of the web2py framework. I have some experience with web development and I found that client side rich user interfaces are becoming increasingly important for users and developers. Python is the 4th programming language by popularity, according to TIOBE index and many web frameworks and web applications are written in Python. Python has replaced Java and JavaScript in many intro programming courses in schools across the world. There is a lot of demand for better tools to develop rich client interfaces using Python. Yet the browsers do not run Python  but run JavaScript, which is not a very use friendly language. The Pyjamas project aims to bridge this gap by providing a Python-to-JavaScript compiler. Pyjamas is a solid and well established project that I hope to see it grow and become more popular.
 
 Prof. Massimo Di Pierro
+
 School of Computing and Digital Media
+
 DePaul University
+
 Chicago, IL
+
 Tel. 312-362-5173
+
 Fax. 312-362-6116
+
 
 
 ==If you are a large organization who is vouching for a small organization applying to GSoC for their first time this year, please list their name and why you think they'd be good candidates for GSoC here:==
