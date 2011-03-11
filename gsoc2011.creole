@@ -29,10 +29,12 @@ Technically no.  Waaay back in the good ol' days we had one GSoC student in 2007
 Recently, however, we have not.
 
 ==Did your organization participate in past GSoCs? If so, please summarize your involvement and the successes and challenges of your participation.==
-TODO: This should be updated
+We had 1 student who successfully completed GSoC.
+TODO: VERIFY THIS
 		
 ==If your organization participated in past GSoCs, please let us know the ratio of students passing to students allocated, e.g. 2006: 3/6 for 3 out of 6 students passed in 2006.==
-TODO: 2007: 1/1?
+2007: 1/1
+TODO: VERIFY THIS
 		
 ==What is the URL for your ideas page?==
 [[GSoC 2011 ideas]] (http://pyjs.org/wiki/gsoc_2011_ideas/)
