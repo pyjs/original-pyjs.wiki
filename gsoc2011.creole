@@ -61,7 +61,10 @@ The project uses git, and the student will be advised to use a branch.  As an ab
 As "backup", the Project Lead Developer will work with the student, publicly, on the mailing list, with the informal and additional assistance of any of the other 500 or so people on the list (of whom approximately 10-15 or so are regular contributors, including those people who have volunteered as mentors).  The student will therefore be treated with the respect given to anyone that is an informal but self-motivated free software developer, contributing just as anyone else does, to the Pyjamas Free Software Project.
 	
 ==What steps will you take to encourage students to interact with your project's community before, during and after the program? (required) ==
-The students will be afforded the same respect and status as is given to other independent and self-motivated Free Software Developers, and will be welcomed and encouraged to participate in the public forums, as equals and peers.  We tend to find that those people who "get" pyjamas absolutely love it, and stick around.
+To get students started, we will have them to introduce themselves and describe their project to the community through the mailing list.  The project ideas come from the community.  They are projects they want implemented so they have a vested interest in helping and encouraging the students succeed.
+
+During the summer we will encourage students to participate in the public forums and mailing list.  We will treat the students with the same respet and status as other independent contributors.  This way they can form connections to community memebers and become integrated into the Pyjamas community.  We hope the relationships they form will keep them around after the program.
+
 
 ==If you are a small or new organization applying to GSoC, please list a larger, established GSoC organization or a Googler that can vouch for you here.==
 The Python Software Foundation and Web2py are willing to vouch for us.
