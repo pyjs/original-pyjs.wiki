@@ -52,11 +52,14 @@ pyjamas at irc dot freenode dot net
 [[GSoc Application Template]]
 		
 ==What criteria did you use to select the individuals who will act as mentors for your organization? Please be as specific as possible. (required)==
-We have had a number of contributors willing to step up to help themselves, and we have a policy of trusting anyone who asks, allowing them write access to the git repository (substituting a "telling off" in the form of describing in excruciating detail the consequences of their actions, rather than mistrusting them in the first place).  Many people successfully pass this test (and even those who don't still actually manage to provide useful patches).
+To select mentors we asked the community for volunteers.  When asking we made several points about mentor commitments:
+* Mentors must make sure the student is progressing
+* Mentors must commit to around 10-hour-per-week
+* Mentors must perform beginning, midterm and end evaluation
+We said Mentors should also lead by example, and start out with daily meetings with their mentee to set as a pace that will serve the project well.
 
-These contributors have demonstrated that they are willing to learn a completely new type of web-development framework from scratch, and then, when they find that it doesn't quite do what they want, are willing to delve in, find out what's going on, make it work and then contribute it back so that others can benefit.  Some of those people have then disappeared, or, being introverted, remain useful but silent, and dedicated and valued nevertheless, and others just become plain too busy.
+We have a number of contributors have the time and are willing to step up as mentors.  All our mentors regularly participate in the mailing list and are part of the Pyjamas community.  They are intelligent, knowledgable, have proven themselves to be self-motivated, shown that they are willing to communicate what they are doing, can confidently discuss ideas in the all-important "ego-less" manner by demonstrating that they can take on-board input from others.
 
-Some of those people that have stuck around, and often write ideas, discuss them and implement them, they are the ones who have been volunteered as mentors.  They are intelligent, have proven themselves to be self-motivated, shown that they are willing to let people know what they are doing, can confidently discuss ideas in the all-important "ego-less" manner by demonstrating that they can take on-board input from others.
 
 ==What is your plan for dealing with disappearing students? (required) ==
 We will take 2 proactive steps to avoid this problem.  First, we will integrate students into the community so they form relationships and are more likely to stay.  Second, the project ideas we've chosen are fun and exciting features that have a community backing.  Good people and meaninful projects should prevent this problem.
