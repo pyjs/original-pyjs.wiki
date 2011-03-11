@@ -30,7 +30,7 @@ Yes, although the project has had one GSoc2007 student: http://code.google.com/p
 We did not, although one student did.
 		
 ==If your organization participated in past GSoCs, please let us know the ratio of students passing to students allocated, e.g. 2006: 3/6 for 3 out of 6 students passed in 2006.==
-NA
+N/A
 		
 ==What is the URL for your ideas page?==
 [[GSoC 2011 ideas]] (http://pyjs.org/wiki/gsoc_2011_ideas/)
