@@ -1,4 +1,6 @@
 ==Canvas Support in webkit-based pyjamas desktop==
+*Difficulty: Advanced*
+
 Pyjamas Desktop allows developers to debug their applications directly in Python, speeding up development process quite a bit (and also allows developers to write a single application that works both in a browser and as a much faster stand-alone desktop application).
 
 Previously the main version of Pyjamas Desktop in Linux was based on XULRunner. Partial functionality was available on Mac OSX via Webkit, and full functionality is available on Windows via MSHTML. Canvas support in Webkit was (and still is) unavailable; MSHTML canvas uses VML, which is pretty slow.  Since then Ubuntu completely destroyed the ability to use XULRunner's hulahop, breaking Pyjamas Desktop and several other programs (last working version of XULRunner is 1.9.1 on Ubuntu 9.10), and while I'm not sure if other Linux distributions still run XULRunner-based Pyjamas Desktop, it seems that XULRunner-based PYJD is now obsolete, especially since Webkit version got a lot better, and faster than XULRunner. (lkcl: it's not obsolete, but someone needs to sort out python-xpcom properly, and get it back up-to-date. that would also be a very useful GSoC project in its own right).
@@ -15,23 +17,34 @@ The initial webkit bindings took only 6-8 weeks initially to write, providing gl
 Overall this is quite a challenging task, not because of the amount of time that it would take but because of the very wide and diverse range of programming languages and areas of computer science that are covered.
 
 ==Mobile Support==
+*Difficulty: Intermediate or easier*
+
 Most of the pyjamas apps don't work completely as expected with mobile devices such as smartphones or iPad. One of the bigger issues is that the input on these devices is radically different than regular PC. There is no right-click, and there are no keyboard shortcuts. One possible solution is to write special "mobile" versions of KeyboardListener and MouseListener classes that can report a certain key combination (shortcut) or mouse key (right-click, middle-click, scroll wheel) based on the user gesture.
 
+This could be a relatively easy project to do. However, since it does allow significant leeway to the student in terms of design, we will want your application to include some thought about how you plan to do this. Therefore, your application will take some more work than for other projects.
 
 ==java2python==
+*Difficulty: intermediate*
+
 Create a port of Tomas's "aparser" stuff (which has a 140mb dependency on java) to python, along-side fixing up the java2python project that uses antlr, which presently only supports java 1.5 and GWT's java-to-javascript compiler supports java 1.6.
 
 this project is not just an independent and important language translation project, it is strategically very important to the success of the pyjamas project.  "partial" automated translation of code such as GWT or GChart has been done by using a very dumb contributed application called "java2py.py".  however, java2python can perform fully-automated java to python conversion.
 
 this is important because it saves vast amounts of time in converting GWT projects and GWT itself for use into python, for compilation under pyjs or for use under pyjd.  conceivably it might even be possible to take the entire GWT 2.0 codebase, simply run it through java2python and then commit the results to the pyjs source repository.  the pyjamas project would then be greatly reduced in scope because almost all bugreports would be submitted to GWT not pyjamas!
 
-tomas's "aparser" work took a slightly different approach from java2python (http://code.google.com/p/java2python) in that it was constructed using a series of "pipes", each of which performed one simple task, to solve one particular issue, by transforming the Abstract Syntax Tree (represented in aparser "Aterm" form) in each case.  for example, comments are required to be at the end of a line in python, but can be anywhere inside java.  simply adding in a "#" resulted in python syntax errors, and so an "aparser" script was written that moved the AST "comment" node to just before the nearest end-of-line character.
+tomas's "aparser" work took a slightly different approach from java2python (http://code.google.com/p/java2python) in that it was constructed using a series of "pipes", each of which performed one simple task, to solve one particular issue, by transforming the Abstract Syntax Tree (represented in aparser "Aterm" form) in each case.  for example, comments are required to be at the end of a line in python, but can be anywhere inside java.  simply adding in a "#" resulted in python syntax errors, and so an "aparser" script was written that moved the AST "comment" node to just before the nearest end-of-line character. This parser now successfully passes all of its many dozens of unit tests; that is, simple java programs give the same output after parsing into python. However, applying it to GWT is another story.
 
-however, the "aparser" language itself is implemented in java, which makes it a triple-whammy as far as usage for pyjamas is concerned.  java runtime is 120mb; "aparser" is 140mb; the aparser language is... aparser, not python!  so, for the sanity of all involved, it would be best if the work that tomas did was moved into python.
+Note that the "aparser" language itself is implemented in java, which makes it a triple-whammy as far as usage for pyjamas is concerned.  java runtime is 120mb; "aparser" is 140mb; the aparser language is... aparser, not python!  so, for the sanity of all involved, it would be best if the work that tomas did was moved into python.
 
-this can be done in several convenient steps, if done carefully, the first of which might involve writing an aparser interpreter in python.  or, the student might wish to convert tomas' scripts from aparser into python.  there are several approaches, as there are several "link-points" because the translation process is itself a chain (using unix pipes) involving the intermediate and incredibly simple "Aterm" system - conceptually as simple as Lisp syntax - to represent the AST.  a python reader/writer for "Aterm" has been written in about 200 lines, not even requiring ply, antlr or other complex lexer.
+This can be done in several convenient steps, if done carefully, the first of which might involve writing an aparser interpreter in python.  or, the student might wish to convert tomas' scripts from aparser into python.  there are several approaches, as there are several "link-points" because the translation process is itself a chain (using unix pipes) involving the intermediate and incredibly simple "Aterm" system - conceptually as simple as Lisp syntax - to represent the AST.  a python reader/writer for "Aterm" has been written in about 200 lines, not even requiring ply, antlr or other complex lexer.
+
+Alternatively, the project could focus on using the existing Frankenstein process to actually do the translating of GWT. That would mean choosing which parts of GWT to translate; understanding how both GWT and Pyjamas interface with the underlying javascript, including browser sniffing and the like; perhaps making some python convenience classes, so that the API could be used in a more pythonic way (for instance, passing functions instead of classes as callbacks); and making a reproducible way of building from GWT to python.
+
+This project requires the ability to take advantage of the significant existing progress towards this goal.
 
 ==IE9 support==
+*Difficulty: Intermediate*
+
 Current version of pyjamas sees IE9 as a browser based on IE6. As a result it makes several assumptions that hinder IE9 performance. It uses some tweaks to allow pages to render correctly in IE6 that IE9, being much more standards-compliant, no longer needs. It also simulates canvas element via much slower VML that comes standard with IE6-8. Since IE9 now supports canvas natively with same speeds as other modern browsers, this VML feature does more harm than good for IE9, forcing it to use slow (and now obsolete) VML.
 
 The best approach would be to create a new identifier for ie9 similar to current "safari", "mozilla", "ie6" identifiers (could even call it "ie9"), then a new __ie9__ directory inside the library directory where other browser-specific module implementations reside in case ie9 needs any unique tweaks, letting the compiler be aware of it and compiling *.ie9.cache.html version of the website in addition to the current ones
