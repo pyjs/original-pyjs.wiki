@@ -56,6 +56,7 @@ To select mentors we asked the community for volunteers.  When asking we made se
 * Mentors must make sure the student is progressing
 * Mentors must commit to around 10-hour-per-week
 * Mentors must perform beginning, midterm and end evaluation
+
 We said Mentors should also lead by example, and start out with daily meetings with their mentee to set as a pace that will serve the project well.
 
 We have a number of contributors have the time and are willing to step up as mentors.  All our mentors regularly participate in the mailing list and are part of the Pyjamas community.  They are intelligent, knowledgable, have proven themselves to be self-motivated, shown that they are willing to communicate what they are doing, can confidently discuss ideas in the all-important "ego-less" manner by demonstrating that they can take on-board input from others.
