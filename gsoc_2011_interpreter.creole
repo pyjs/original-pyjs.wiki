@@ -12,7 +12,7 @@ The purpose of this project is to re-factor and improve python-to-javascript tra
 
 Providing ability for PyJS to compile itself is one of long-term goals of Pyjamas project and fulfilling it will significantly ease of debugging of code, developing new widgets and higher-level components, and will be the sign of project maturity.
 It will allow to further optimize produced code size without sacrificing compatibility, which is one of current critical issues.
-Immediate benefits would also include ability to implement eval()/exec()/compile()/execfile() functions, and implement importing of raw python code instead of pre-compiled js modules. 
+Immediate benefits would also include ability to implement eval()/exec()/compile()/execfile()/input() functions, and implement importing of raw python code instead of pre-compiled js modules. 
 
 ### API and utilities update
 
@@ -37,13 +37,13 @@ Conduct research on python 3 support:
 
 * Evaluate changes needed to pyjs to produce compatible AST for python 3 syntax
 * Evaluate changes needed to pyjs to generate correct JavaScript for python 3 AST
-* Evaluate changes needed to pyjslib to execure producted JavaScript and find best approach to minimize such changes
+* Evaluate changes needed to pyjslib to execute produced JavaScript and find best approach to minimize such changes
 * Evaluate possibility of executing pyjs with python 3 interpreters, including subsequent in-browser pyjs execution.
 * Provide report on extent of work on python 3 support feasible in terms of this GSoC project and correct this plan accordingly.
 
 ### Start of Program (May 24)
 
-There is no specific preparation work needed besides python 3 support research since project goals were already discussed extensibly in mailing list prior to GSoC
+There is no specific preparation work needed besides python 3 support research since project goals were already discussed extensively in mailing list prior to GSoC
 
 ### May 24 - July 11
 
@@ -82,7 +82,7 @@ There is no specific preparation work needed besides python 3 support research s
 * Update all CLI utilities
 * Extend testing to include compiling all tests in run-time by in-browser PyJS
 * Do performance and footprint evaluation
-* Do optimization if nessesary
+* Do optimization if necessary
 * Test whole Pyjamas stack according to QA policy
 * Merge code into master branch
 
