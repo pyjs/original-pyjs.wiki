@@ -47,21 +47,13 @@ There is no specific preparation work needed besides python 3 support research s
 
 ### May 24 - July 11
 
-#### May 24 - May 30
-#### May 31 - June 6
-#### June 7 - June 13
-#### June 14 - June 20
-#### June 21 - June 27
-#### June 28 - July 4
-#### July 5 - July 11
-
-* Update classes and API
-* Do planned python 3 improvements
-* Make python parser pass PyJS compilation.
-* Make PyJS being able to compile itself.
-* Create utility to test code compilation via pyjs executed by PyV8
-* Ensure that subsequent compilations of PyJS by itself do not break it
-* Document PyJS changes
+* May 24 - May 30: Do basic clean-up and API work for translator/builder/linker
+* May 31 - June 6: First pass on planned python 3 improvements
+* June 7 - June 13: Make python parser to pass pyjs compilation
+* June 14 - June 20: Make pyjs itself pass pyjs compilation
+* June 21 - June 27: Develop utility to test code parsing and compilation by pyjs executed by PyV8
+* June 28 - July 4: Perform testing of subsecuent compilations of pyjs by itself and do other parser/compiler/linker testing.
+* July 5 - July 11: Document changes, prepare to mid-term evaluation
 
 ### Midterm Evaluation (July 12)
 
@@ -70,21 +62,12 @@ There is no specific preparation work needed besides python 3 support research s
 
 ### July 13 - Aug 22
 
-#### July 13 - July 18
-#### July 19 - July 25
-#### July 26 - Aug 1
-#### Aug 2 - Aug 8
-#### Aug 9 - Aug 15
-#### Aug 16 - Aug 22
-
-* Implement compile(), eval(), exec(), execfile()
-* Implement import using original python code instead of pre-compiled
-* Update all CLI utilities
-* Extend testing to include compiling all tests in run-time by in-browser PyJS
-* Do performance and footprint evaluation
-* Do optimization if necessary
-* Test whole Pyjamas stack according to QA policy
-* Merge code into master branch
+* July 13 - July 18: Implement statement/expression level compilation and interpretation, implement compile(), eval(), exec(), execfile() APIs to interpreter
+* July 19 - July 25: Implement module importing using original python code without prior compilation
+* July 26 - Aug 1: Update all CLI utilities
+* Aug 2 - Aug 8: Extend testing to include compiling all tests in run-time by in-browser PyJS
+* Aug 9 - Aug 15: Test whole Pyjamas stack according to QA policy
+* Aug 16 - Aug 22: Merge code into master branch, finish documentation, prepare for final evaluation.
 
 ### Final Evaluation (Aug 23)
 
