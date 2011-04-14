@@ -75,3 +75,11 @@ There is no specific preparation work needed besides python 3 support research s
 * PyJS should be documented on Pyjamas Wiki.
 * Pyjamas test plan should be extended to include execution of whole test suite by compiled-in-browser PyJS. 
 * All changes should be thoroughly tested according to Pyjamas QA policy.
+
+## Special considerations
+
+### Forking lib2to3/3to2?
+
+### globals()/locals() and correct integration with expression/statement-level code compilation
+
+### Dynamic importing
