@@ -78,8 +78,15 @@ There is no specific preparation work needed besides python 3 support research s
 
 ## Special considerations
 
+### Decoupling pyjs from pyjamas
+
+* It tries to import whole pyjamas library even for hello world.
+* Should be possible to install translator into python and depend on it for 3rd party packages
+
 ### Forking lib2to3/3to2?
 
 ### globals()/locals() and correct integration with expression/statement-level code compilation
 
 ### Dynamic importing
+
+### Implementation of CLI tool compliant to typical python interpreter (like /usr/bin/python)
