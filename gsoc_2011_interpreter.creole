@@ -1,6 +1,6 @@
-# In-browser PyJS Interpreter
+= In-browser PyJS Interpreter =
 
-## Abstract
+== Abstract ==
 
 The purpose of this project is to re-factor and improve python-to-javascript translator component (pyjs) of Pyjamas in order to reach following goals:
 
@@ -8,13 +8,13 @@ The purpose of this project is to re-factor and improve python-to-javascript tra
 2. Remove deprecated interfaces and provide clean, extensible API for Pyjamas utilities and 3rd party applications/libraries which use pyjs translator, supporting small DSL use-cases in addition to current web applications.
 3. Research and attempt to provide support for translating python 3
 
-### In-browser interpreting
+=== In-browser interpreting ===
 
 Providing ability for PyJS to compile itself is one of long-term goals of Pyjamas project and fulfilling it will significantly ease of debugging of code, developing new widgets and higher-level components, and will be the sign of project maturity.
 It will allow to further optimize produced code size without sacrificing compatibility, which is one of current critical issues.
 Immediate benefits would also include ability to implement eval()/exec()/compile()/execfile()/input() functions, and implement importing of raw python code instead of pre-compiled js modules. 
 
-### API and utilities update
+=== API and utilities update ===
 
 Current Translator class is tailored to module-level translation. This severely limits possible use-cases and should be resolved in order to support eval() and make pyjs more friendly to 3rd party tools.
 Proposed changes include:
@@ -23,15 +23,15 @@ Proposed changes include:
 * Include support of statement and expression level translations into the class, with ability to specify global and local context of statements to be translated.
 * Provide easy way to change header and footer code generated for each module/function
 
-### Python 3 support
+=== Python 3 support ===
 
 Providing python 3 support in PyJS will be first step to converting Pyjamas to python 3, and would allow developers to start making python 3 widgets for pyjamas.
 While complete support for whole pyjamas project is major undertaking and is out of scope for GSoC, translator itself may be easiest part, and its good idea to provide as much support as possible while doing rewrite.
 Some subset of python 3 may be supported with current pyjslib by compiling python 3 AST with python 2 pyjslib, since many changes are purely syntactic. Lib3to2 experience may be used to evaluate extent of this approach.
 
-## Timeline and milestones
+== Timeline and milestones ==
 
-### May 10 - May 23
+=== May 10 - May 23 ===
 
 Conduct research on python 3 support:
 
@@ -41,11 +41,11 @@ Conduct research on python 3 support:
 * Evaluate possibility of executing pyjs with python 3 interpreters, including subsequent in-browser pyjs execution.
 * Provide report on extent of work on python 3 support feasible in terms of this GSoC project and correct this plan accordingly.
 
-### Start of Program (May 24)
+=== Start of Program (May 24) ===
 
 There is no specific preparation work needed besides python 3 support research since project goals were already discussed extensively in mailing list prior to GSoC
 
-### May 24 - July 11
+=== May 24 - July 11 ===
 
 * May 24 - May 30: Do basic clean-up and API work for translator/builder/linker
 * May 31 - June 6: First pass on planned python 3 improvements
@@ -55,12 +55,12 @@ There is no specific preparation work needed besides python 3 support research s
 * June 28 - July 4: Perform testing of subsecuent compilations of pyjs by itself and do other parser/compiler/linker testing.
 * July 5 - July 11: Document changes, prepare to mid-term evaluation
 
-### Midterm Evaluation (July 12)
+=== Midterm Evaluation (July 12) ===
 
 * At this stage PyJS executed by CPython should compile parser and itself into valid JavaScript
 * Compiled into JavaScript PyJS should be able to compile original python sources of PyJS and parser into identical JavaScript when executed via PyV8.
 
-### July 13 - Aug 22
+=== July 13 - Aug 22 ===
 
 * July 13 - July 18: Implement statement/expression level compilation and interpretation, implement compile(), eval(), exec(), execfile() APIs to interpreter
 * July 19 - July 25: Implement module importing using original python code without prior compilation
@@ -69,24 +69,29 @@ There is no specific preparation work needed besides python 3 support research s
 * Aug 9 - Aug 15: Test whole Pyjamas stack according to QA policy
 * Aug 16 - Aug 22: Merge code into master branch, finish documentation, prepare for final evaluation.
 
-### Final Evaluation (Aug 23)
+=== Final Evaluation (Aug 23) ===
 
 * At this stage PyJS GSoC branch should be merged back into master branch.
 * PyJS should be documented on Pyjamas Wiki.
 * Pyjamas test plan should be extended to include execution of whole test suite by compiled-in-browser PyJS. 
 * All changes should be thoroughly tested according to Pyjamas QA policy.
 
-## Special considerations
+== Special considerations ==
 
-### Decoupling pyjs from pyjamas
+=== Decoupling pyjs from pyjamas ===
 
 * It tries to import whole pyjamas library even for hello world.
 * Should be possible to install translator into python and depend on it for 3rd party packages
 
-### Forking lib2to3/3to2?
+=== Forking lib2to3/3to2? ===
 
-### globals()/locals() and correct integration with expression/statement-level code compilation
+* pgen is already forked into pyjamas repository, but since footprint of compiled js is critical, should be further investigated about cutting out unused parts.
 
-### Dynamic importing
+=== globals()/locals() and correct integration with expression/statement-level code compilation ===
 
-### Implementation of CLI tool compliant to typical python interpreter (like /usr/bin/python)
+=== Dynamic importing ===
+
+* Start with simple synchronous XHR.
+* Provide some web service for batch loading of modules
+
+=== Implementation of CLI tool compliant to typical python interpreter (like /usr/bin/python) ===
