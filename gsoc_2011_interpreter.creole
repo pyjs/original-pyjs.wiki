@@ -78,6 +78,11 @@ There is no specific preparation work needed besides python 3 support research s
 * Pyjamas test plan should be extended to include execution of whole test suite by compiled-in-browser PyJS. 
 * All changes should be thoroughly tested according to Pyjamas QA policy.
 
+== Bugs blocking compilation of pyjs ==
+
+* ast.Discard: #584
+* slices: #434, #577, #582
+
 == Special considerations ==
 
 === Decoupling pyjs from pyjamas ===
