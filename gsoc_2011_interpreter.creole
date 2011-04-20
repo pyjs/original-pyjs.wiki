@@ -84,6 +84,7 @@ There is no specific preparation work needed besides python 3 support research s
 <a href="http://code.google.com/p/pyjamas/issues/detail?id=577">#577</a>, 
 <a href="http://code.google.com/p/pyjamas/issues/detail?id=582">#582</a>
 * locals(): <a href="http://code.google.com/p/pyjamas/issues/detail?id=589">#589</a>
+* globals(): <a href="http://code.google.com/p/pyjamas/issues/detail?id=590">#590</a>
 
 == Special considerations ==
 
