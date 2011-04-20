@@ -109,12 +109,17 @@ Expression-level translation MUST result with valid JS expression, which could b
 === (Part-bonus) Importing ===
 
 Should support several scenarios:
+
 1. Compile-time reading of modules for .py.js output. Resolves paths, but does not execute modules.
+
 2. Modules loading for pyv8/pysm platforms.
+
 3. Run-time import at browser platforms (either 'import' already loaded module or kick in dynamic loading)
+
 4. Run-time import at pyv8/pysm platforms.
 
 Dynamic:
+
 * Start with simple synchronous XHR.
 * Provide some web service for batch loading of modules
 
@@ -131,7 +136,9 @@ Most of it can be omitted for GSoC, depends on primary deliverables.
 === (Bonus) semantically compatible to /usr/bin/python CLI tool (pyjsv8?) ===
 
 Implementation of CLI tool compliant to typical python interpreter (like /usr/bin/python), which could both run shell and run files. 
+
 Should support all major command-line switches, including typical -mtimeit invocation.
+
 Should be compatible with python benchmarking suite (usable as python implementation)
 
 Import mess has to be solved first.
