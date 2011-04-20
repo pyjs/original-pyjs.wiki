@@ -94,11 +94,44 @@ There is no specific preparation work needed besides python 3 support research s
 
 * pgen is already forked into pyjamas repository, but since footprint of compiled js is critical, should be further investigated about cutting out unused parts.
 
-=== globals()/locals() and correct integration with expression/statement-level code compilation ===
+=== globals()/locals() ===
 
-=== Dynamic importing ===
+(needs verification) globals() is just a reference to $m
 
+locals() is tough. Should be preliminarily tackled before program start as this may be quite hard sub-task
+
+=== expression/statement-level code compilation ===
+
+Translator should be able to build all needed namespace-related data from locals/globals provided in the call.
+
+Expression-level translation MUST result with valid JS expression, which could be assigned to variable.
+
+=== (Part-bonus) Importing ===
+
+Should support several scenarios:
+1. Compile-time reading of modules for .py.js output. Resolves paths, but does not execute modules.
+2. Modules loading for pyv8/pysm platforms.
+3. Run-time import at browser platforms (either 'import' already loaded module or kick in dynamic loading)
+4. Run-time import at pyv8/pysm platforms.
+
+Dynamic:
 * Start with simple synchronous XHR.
 * Provide some web service for batch loading of modules
 
-=== Implementation of CLI tool compliant to typical python interpreter (like /usr/bin/python) ===
+Need to check importlib implementation, and pypy import implementation.
+
+Our one should be both compliant to PEPs and reference implementation and sufficiently handle all 4 scenarios.
+
+Most of it can be omitted for GSoC, depends on primary deliverables.
+
+=== (Part-bonus) Tests for all CLI tools ===
+
+=== (Bonus) reload() bltin ===
+
+=== (Bonus) semantically compatible to /usr/bin/python CLI tool (pyjsv8?) ===
+
+Implementation of CLI tool compliant to typical python interpreter (like /usr/bin/python), which could both run shell and run files. 
+Should support all major command-line switches, including typical -mtimeit invocation.
+Should be compatible with python benchmarking suite (usable as python implementation)
+
+Import mess has to be solved first.
