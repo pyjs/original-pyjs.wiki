@@ -110,13 +110,10 @@ Expression-level translation MUST result with valid JS expression, which could b
 
 Should support several scenarios:
 
-1. Compile-time reading of modules for .py.js output. Resolves paths, but does not execute modules.
-
-2. Modules loading for pyv8/pysm platforms.
-
-3. Run-time import at browser platforms (either 'import' already loaded module or kick in dynamic loading)
-
-4. Run-time import at pyv8/pysm platforms.
+#. Compile-time reading of modules for .py.js output. Resolves paths, but does not execute modules.
+#. Modules loading for pyv8/pysm platforms.
+#. Run-time import at browser platforms (either 'import' already loaded module or kick in dynamic loading)
+#. Run-time import at pyv8/pysm platforms.
 
 Dynamic:
 
