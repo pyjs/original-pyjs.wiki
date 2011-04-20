@@ -80,6 +80,7 @@ There is no specific preparation work needed besides python 3 support research s
 
 * ast.Discard: #584
 * slices: #434, #577, #582
+* locals(): <a href="http://code.google.com/p/pyjamas/issues/detail?id=589">#589</a>
 
 == Special considerations ==
 
