@@ -78,8 +78,11 @@ There is no specific preparation work needed besides python 3 support research s
 
 == Bugs blocking compilation of pyjs ==
 
-* ast.Discard: #584
-* slices: #434, #577, #582
+* ast.Discard: <a href="http://code.google.com/p/pyjamas/issues/detail?id=584">#584</a>
+* slices: 
+<a href="http://code.google.com/p/pyjamas/issues/detail?id=434">#434</a>, 
+<a href="http://code.google.com/p/pyjamas/issues/detail?id=577">#577</a>, 
+<a href="http://code.google.com/p/pyjamas/issues/detail?id=582">#582</a>
 * locals(): <a href="http://code.google.com/p/pyjamas/issues/detail?id=589">#589</a>
 
 == Special considerations ==
