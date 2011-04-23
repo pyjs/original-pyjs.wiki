@@ -87,6 +87,7 @@ There is no specific preparation work needed besides python 3 support research s
 * locals(): <a href="http://code.google.com/p/pyjamas/issues/detail?id=589">#589</a>
 * globals(): <a href="http://code.google.com/p/pyjamas/issues/detail?id=590">#590</a>
 * tuple unpacking level limit: <a href="http://code.google.com/p/pyjamas/issues/detail?id=527">#527</a>
+* tuple subscripts: <a href="http://code.google.com/p/pyjamas/issues/detail?id=496">#496</a>
 
 == Special considerations ==
 
