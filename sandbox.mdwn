@@ -29,7 +29,10 @@ Bulleted list
 * *item*
 * item
 * another item
-    Some stuff
+<pre>Some stuff
+in multiple
+lines
+</pre>
 
 
 [[ikiwiki/WikiLink]]
