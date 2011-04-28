@@ -1,0 +1,49 @@
+= Getting Started =
+
+
+Just a quick getting started.</br>
+
+* Get the source either the git (preferred) or snapshot. 
+** Git: git://pyjamas.git.sourceforge.net/gitroot/pyjamas/pyjamas/
+** <a href="http://pyjamas.git.sourceforge.net/git/gitweb.cgi?p=pyjamas/pyjamas;a=snapshot;h=HEAD;sf=tgz">Snapshot</a>
+
+* Read the README/INSTALL.txt, which comes basically down to:
+** cd pyjamas directory
+** pyjamas bootstrap.py
+
+* Go to the examples
+** cd examples
+
+* Read the README, which will lead you to do:</br>
+<pre>
+python .
+(or 'python __main__.py' if you got python 2.5 or earlier)
+</pre>
+
+* If you've got apache running, add this to your default site config:</br>
+<pre>
+	Alias /examples "REPLACE THIS/pyjamas/examples/"
+	&lt;Directory "/home/kbos/work/pyjamas/examples/"&gt;
+		Options Indexes MultiViews FollowSymLinks +ExecCGI
+		AllowOverride None
+		Order deny,allow
+		Deny from all
+		Allow from 127.0.0.0/255.0.0.0 ::1/128
+		AddHandler cgi-script .py
+	&lt;/Directory&gt;
+</pre>
+
+   and point your browser at http://localhost/examples/
+
+* Checkout the helloworld example
+** Look at it in the browser
+** Look at the source code
+
+* Look at some more examples
+
+* Look at some more examples
+
+* Did I say 'Look at some more examples'?
+
+* Build your own from a copy from helloworld
+
