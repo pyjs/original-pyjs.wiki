@@ -1,6 +1,6 @@
 = Getting Started =
 
-Pyjamas is slightly different from traditional Web development: it's more like Desktop application development. This guide should help you to get started quickly in developing your first application. If you look for a more comprehensive and direct guide to getting started check out the online <a href="http://pyjs.org/book/output/Bookreader.html#Getting%20Started">Pyjamas Book</a>.
+Pyjamas is slightly different from traditional Web development: it's more like Desktop application development. This guide should help you to get started quickly in developing your first application. You'll find references to API documentation, more tutorials and other guides in the <strong>Resources</strong> section below.
 
 == Just a quick getting started with Pyjamas ==
 
