@@ -51,8 +51,8 @@ python .
 == Resources ==
 * <a href="/api">Pyjamas API Documentation</a>
 * <a href="/controls_tutorial.html">Interactive Controls Tutorial</a>, <a href="/controls_tutorial02.html">Event Handling Tutorial</a> and <a href="/uiHierarchy.html">UI Hierachy Documentation</a>
-* <a href="/examples">Pyjamas Examples</a> (show cases)
-* <a href="/book/output/Bookreader.html#Getting%20Started">Pyjamas Book</a>
+* <a href="/examples">Pyjamas Examples</a> (show cases), <a href="/showcase/Showcase.html">Pyjamas Showcase</a> <em>(defunct)</em>
+* <a href="/book/output/Bookreader.html#Getting%20Started">Pyjamas Book</a> <em>(defunct)</em>
 
 === External Links ===
 * <a href="http://www.derekschaefer.net/2011/02/08/pyjamas-django-pure-win/">Pyjamas + Django = Pure Win</a> (hands-on introduction by Derek Schaefer)
