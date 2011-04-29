@@ -1,7 +1,8 @@
 = Getting Started =
 
+Pyjamas is slightly different from traditional Web development: it's more like Desktop application development. This guide should help you to get started quickly in developing your first application. If you look for a more comprehensive and direct guide to getting started check out the online <a href="http://pyjs.org/book/output/Bookreader.html#Getting%20Started">Pyjamas Book</a>.
 
-Just a quick getting started.</br>
+== Just a quick getting started with Pyjamas ==
 
 * Get the source either the git (preferred) or snapshot. 
 ** Git: git://pyjamas.git.sourceforge.net/gitroot/pyjamas/pyjamas/
@@ -47,3 +48,8 @@ python .
 
 * Build your own from a copy from helloworld
 
+== Resources ==
+* <a href="/api">Pyjamas API Documentation</a>
+* <a href="/controls_tutorial.html">Interactive Controls Tutorial</a>
+* <a href="/examples">Pyjamas Examples</a> (show cases)
+* <a href="/book/output/Bookreader.html#Getting%20Started">Pyjamas Book</a>
