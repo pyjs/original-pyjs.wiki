@@ -38,7 +38,7 @@ and point your browser to <code>http://localhost/examples/</code>
 
 * Checkout the <a href="/examples/helloworld/">helloworld example</a>
 ** Look at it <a href="/examples/helloworld/output/Hello.html">in the browser</a>
-** Look at the <a href="/examples/helloworld/Hello.py">source code</a>
+** Look at the <a href="http://pyjamas.git.sourceforge.net/git/gitweb.cgi?p=pyjamas/pyjamas;a=blob_plain;f=examples/helloworld/Hello.py;hb=HEAD">source code</a>
 <pre>
 	from pyjamas import Window
 	from pyjamas.ui import RootPanel, Button
