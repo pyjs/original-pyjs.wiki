@@ -53,7 +53,7 @@ and point your browser to <code>http://localhost/examples/</code>
 </pre>
 ** Play with the code on your local machine, use the <code>build.sh</code> script to compile your python code to HTML and JavaScript, see what happens
 
-* Look at some more examples
+* Look at some <a href="/examples/">more examples</a>
 
 * Look at some more examples
 
