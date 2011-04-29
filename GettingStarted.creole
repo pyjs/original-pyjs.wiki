@@ -8,23 +8,24 @@ Pyjamas is slightly different from traditional Web development: it's more like D
 ** Git: <code>git clone git://pyjs.org/git/pyjamas.git</code>
 ** <a href="http://pyjamas.git.sourceforge.net/git/gitweb.cgi?p=pyjamas/pyjamas;a=snapshot;h=HEAD;sf=tgz">Snapshot</a>
 
-* Read the README/INSTALL.txt, which comes basically down to:
-** cd pyjamas directory
-** pyjamas bootstrap.py
+* Read the <a href="http://pyjamas.git.sourceforge.net/git/gitweb.cgi?p=pyjamas/pyjamas;a=blob_plain;f=README;hb=HEAD">README</a>/<a href="http://pyjamas.git.sourceforge.net/git/gitweb.cgi?p=pyjamas/pyjamas;a=blob_plain;f=INSTALL.txt;hb=HEAD">INSTALL.txt</a>, which comes basically down to:
+** <code>cd &lt;pyjamas directory&gt;</code>
+** <code>pyjamas bootstrap.py</code>
 
 * Go to the examples
-** cd examples
+** <code>cd examples</code>
 
-* Read the README, which will lead you to do:</br>
+* Read the <a href="http://pyjamas.git.sourceforge.net/git/gitweb.cgi?p=pyjamas/pyjamas;a=blob_plain;f=examples/README;hb=HEAD">README</a>, which will lead you to do:
+
 <pre>
 python .
-(or 'python __main__.py' if you got python 2.5 or earlier)
 </pre>
+(or '<code>python __main__.py</code>' if you got python 2.5 or earlier)
 
-* If you've got apache running, add this to your default site config:</br>
+* If you've got apache running, add this to your default site config:
 <pre>
 	Alias /examples "REPLACE THIS/pyjamas/examples/"
-	&lt;Directory "/home/kbos/work/pyjamas/examples/"&gt;
+	&lt;Directory "REPLACE THIS/pyjamas/examples/"&gt;
 		Options Indexes MultiViews FollowSymLinks +ExecCGI
 		AllowOverride None
 		Order deny,allow
@@ -33,12 +34,24 @@ python .
 		AddHandler cgi-script .py
 	&lt;/Directory&gt;
 </pre>
+and point your browser to <code>http://localhost/examples/</code>
 
-   and point your browser at http://localhost/examples/
+* Checkout the <a href="/examples/helloworld/">helloworld example</a>
+** Look at it <a href="/examples/helloworld/output/Hello.html">in the browser</a>
+** Look at the <a href="/examples/helloworld/Hello.py">source code</a>
+<pre>
+from pyjamas import Window
+from pyjamas.ui import RootPanel, Button
 
-* Checkout the helloworld example
-** Look at it in the browser
-** Look at the source code
+def greet(sender):
+    Window.alert("Hello, AJAX!")
+
+class Hello:
+    def onModuleLoad(self):
+        b = Button("Click me", greet)
+        RootPanel().add(b)
+</pre>
+** Play with the code on your local machine, use the <code>build.sh</code> script to compile your python code to HTML and JavaScript, see what happens
 
 * Look at some more examples
 
