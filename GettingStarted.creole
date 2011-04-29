@@ -16,9 +16,8 @@ Pyjamas is slightly different from traditional Web development: it's more like D
 ** <code>cd examples</code>
 
 * Read the <a href="http://pyjamas.git.sourceforge.net/git/gitweb.cgi?p=pyjamas/pyjamas;a=blob_plain;f=examples/README;hb=HEAD">README</a>, which will lead you to do:
-
 <pre>
-python .
+	python .
 </pre>
 (or '<code>python __main__.py</code>' if you got python 2.5 or earlier)
 
