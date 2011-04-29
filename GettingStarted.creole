@@ -50,6 +50,6 @@ python .
 
 == Resources ==
 * <a href="/api">Pyjamas API Documentation</a>
-* <a href="/controls_tutorial.html">Interactive Controls Tutorial</a>
+* <a href="/controls_tutorial.html">Interactive Controls Tutorial</a> and <a href="/uiHierarchy.html">UI Hierachy Documentation</a>
 * <a href="/examples">Pyjamas Examples</a> (show cases)
 * <a href="/book/output/Bookreader.html#Getting%20Started">Pyjamas Book</a>
