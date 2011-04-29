@@ -40,16 +40,16 @@ and point your browser to <code>http://localhost/examples/</code>
 ** Look at it <a href="/examples/helloworld/output/Hello.html">in the browser</a>
 ** Look at the <a href="/examples/helloworld/Hello.py">source code</a>
 <pre>
-from pyjamas import Window
-from pyjamas.ui import RootPanel, Button
-
-def greet(sender):
-    Window.alert("Hello, AJAX!")
-
-class Hello:
-    def onModuleLoad(self):
-        b = Button("Click me", greet)
-        RootPanel().add(b)
+	from pyjamas import Window
+	from pyjamas.ui import RootPanel, Button
+	
+	def greet(sender):
+	    Window.alert("Hello, AJAX!")
+	
+	class Hello:
+	    def onModuleLoad(self):
+	        b = Button("Click me", greet)
+	        RootPanel().add(b)
 </pre>
 ** Play with the code on your local machine, use the <code>build.sh</code> script to compile your python code to HTML and JavaScript, see what happens
 
