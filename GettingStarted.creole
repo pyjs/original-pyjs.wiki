@@ -5,7 +5,7 @@ Pyjamas is slightly different from traditional Web development: it's more like D
 == Just a quick getting started with Pyjamas ==
 
 * Get the source either the git (preferred) or snapshot. 
-** Git: <code>git clone git://pyjs.org/git/pyjamas.git</code>
+** Git: <code>git clone {{{git://pyjs.org/git/pyjamas.git}}}</code>
 ** <a href="http://pyjamas.git.sourceforge.net/git/gitweb.cgi?p=pyjamas/pyjamas;a=snapshot;h=HEAD;sf=tgz">Snapshot</a>
 
 * Read the <a href="http://pyjamas.git.sourceforge.net/git/gitweb.cgi?p=pyjamas/pyjamas;a=blob_plain;f=README;hb=HEAD">README</a>/<a href="http://pyjamas.git.sourceforge.net/git/gitweb.cgi?p=pyjamas/pyjamas;a=blob_plain;f=INSTALL.txt;hb=HEAD">INSTALL.txt</a>, which comes basically down to:
@@ -19,7 +19,7 @@ Pyjamas is slightly different from traditional Web development: it's more like D
 <pre>
 	python .
 </pre>
-(or '<code>python __main__.py</code>' if you got python 2.5 or earlier)
+(or '<code>python {{{__main__.py}}}</code>' if you got python 2.5 or earlier)
 
 * If you've got apache running, add this to your default site config:
 <pre>
@@ -63,7 +63,7 @@ and point your browser to <code>http://localhost/examples/</code>
 == Resources ==
 * <a href="/api">Pyjamas API Documentation</a>
 * <a href="/examples/kitchensink/output/KitchenSink.html">UI Controls Showcase</a> and <a href="/uiHierarchy.html">UI Hierachy Documentation</a>
-* <a href="/controls_tutorial.html">Interactive Controls Tutorial</a>, <a href="/controls_tutorial02.html">Event Handling Tutorial</a>
+* <a href="/controls_tutorial.html">Writing Controls Tutorial</a>, <a href="/controls_tutorial02.html">Event Handling Tutorial</a>
 * <a href="/examples">Pyjamas Examples</a> (show cases), <a href="/showcase/Showcase.html">Pyjamas Showcase</a> //(defunct)//
 * <a href="/book/output/Bookreader.html#Getting%20Started">Pyjamas Book</a>
 * <a href="/getting_started.html">Getting Started with Pyjamas</a>
