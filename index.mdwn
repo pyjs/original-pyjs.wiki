@@ -1,7 +1,10 @@
-Welcome to the Pyjamas Wiki:
+# Welcome to the Pyjamas Wiki
 
+## List of articles in this Wiki
 [[!map pages="./* and ! ./*/* and ! style.css and ! smileys and ! favicon.ico and ! local.css and ! sandbox and ! shortcuts and ! templates and ! recentchanges and ! index"]]
 ----
+
+## Notes
 For additional help, see the [Pyjamas project on Google Code](http://code.google.com/p/pyjamas/)
 
 For test edits, please use the [[SandBox]].
