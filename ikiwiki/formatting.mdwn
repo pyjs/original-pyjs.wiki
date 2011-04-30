@@ -1,8 +1,10 @@
 [[!meta title="Formatting wiki pages"]]
 [[!meta robots="noindex, follow"]]
 
-Text formatting in this wiki is [Creole]() by default.
-Some pages, however, are still in [[MarkDown]], you have to find out:
+Text formatting in this wiki is [Creole](http://en.wikipedia.org/wiki/Creole_(markup)#Creole_syntax_examples) by default.
+Some pages, however, are still in [[MarkDown]], you have to find out.
+
+[[!toc ]]
 
 ## Formatting with Creole
 
@@ -106,9 +108,9 @@ To link to an url or email address, you can just put the
 url in angle brackets: <<http://ikiwiki.info>>, or you can use the
 form \[link text\]\(url\)
 
-----
+## Generic Markup and Features
 
-In addition to basic html formatting using [[MarkDown]], this wiki lets
+In addition to basic html formatting using [[Creole]] or [[MarkDown]], this wiki lets
 you use the following additional features:
 
 * To link to another page on the wiki, place the page's name inside double
