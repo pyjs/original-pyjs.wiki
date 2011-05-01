@@ -7,4 +7,4 @@
 ## Notes
 For additional help, see the [Pyjamas project on Google Code](http://code.google.com/p/pyjamas/)
 
-For test edits, please use the [[SandBox]].
+For test edits, please use the [[SandBox]]. You may find the [[hints on editing|/ikiwiki/formatting]] helpful.
