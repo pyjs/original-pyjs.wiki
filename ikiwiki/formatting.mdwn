@@ -1,8 +1,8 @@
 [[!meta title="Formatting wiki pages"]]
 [[!meta robots="noindex, follow"]]
 
-Text formatting in this wiki is [Creole](http://en.wikipedia.org/wiki/Creole_(markup)#Creole_syntax_examples) by default.
-Some pages, however, are still in [[MarkDown]], you have to find out.
+Text formatting in this wiki is [Creole](http://en.wikipedia.org/wiki/Creole_(markup)#Creole_syntax_examples) by default, which is somewhat similar to the [markup used by Wikipedia](http://en.wikipedia.org/wiki/MediaWiki#Markup).
+Some pages, however, are still in [[MarkDown]], you'll have to find out.
 
 [[!toc ]]
 
