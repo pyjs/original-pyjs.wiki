@@ -65,10 +65,10 @@ If you run into problems installing Pyjamas (read: if you can't get the example 
 
 * [[pyjamasubuntu]] (if you run Ubuntu the XULrunner/hulahop dependencies may be broken)
 
-If importing still fails you can try a system-wide installation (but read the `System Installation` section in INSTALL.txt first!):
+If importing still fails you can try a system-wide installation: (WARNING: read the `System Installation` section in INSTALL.txt first!)
 
-** Install Pyjamas: <pre>sudo python run_bootstrap_first_then_pyjd_setup.py install</pre>
-** Install Pyjamas-Desktop: <pre>sudo python run_bootstrap_first_then_pyjd_setup.py install</pre> NOTE: The latter scripts will create the <code>pyjs</code> and <code>pyjd</code> folders in <code>/usr/local/lib/python2.6/dist-packages/</code> (system-wide installation) hence the need for running as root.
+* Install Pyjamas: <pre>sudo python run_bootstrap_first_then_pyjd_setup.py install</pre>
+* Install Pyjamas-Desktop: <pre>sudo python run_bootstrap_first_then_pyjd_setup.py install</pre> NOTE: The latter scripts will create the <code>pyjs</code> and <code>pyjd</code> folders in <code>/usr/local/lib/python2.6/dist-packages/</code> (system-wide installation) hence the need for running as root.
 
 == Resources ==
 * <a href="/api">Pyjamas API Documentation</a>
