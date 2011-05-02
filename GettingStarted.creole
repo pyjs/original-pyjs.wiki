@@ -10,7 +10,7 @@ Pyjamas is slightly different from traditional Web development: it's more like D
 
 * Read the <a href="http://pyjamas.git.sourceforge.net/git/gitweb.cgi?p=pyjamas/pyjamas;a=blob_plain;f=README;hb=HEAD">README</a>/<a href="http://pyjamas.git.sourceforge.net/git/gitweb.cgi?p=pyjamas/pyjamas;a=blob_plain;f=INSTALL.txt;hb=HEAD">INSTALL.txt</a>, which comes basically down to:
 ** <code>cd &lt;pyjamas directory&gt;</code>
-** <code>pyjamas bootstrap.py</code>
+** <code>python bootstrap.py</code>
 
 * Go to the examples
 ** <code>cd examples</code>
