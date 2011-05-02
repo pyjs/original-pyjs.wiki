@@ -11,6 +11,7 @@ Pyjamas is slightly different from traditional Web development: it's more like D
 * Read the <a href="http://pyjamas.git.sourceforge.net/git/gitweb.cgi?p=pyjamas/pyjamas;a=blob_plain;f=README;hb=HEAD">README</a>/<a href="http://pyjamas.git.sourceforge.net/git/gitweb.cgi?p=pyjamas/pyjamas;a=blob_plain;f=INSTALL.txt;hb=HEAD">INSTALL.txt</a>, which comes basically down to:
 ** <code>cd &lt;pyjamas directory&gt;</code>
 ** <code>python bootstrap.py</code>
+** For Pyjamas-Desktop to work run: <pre>sudo python run_bootstrap_first_then_pyjd_setup.py install</pre> NOTE: the script will create the <code>pyjd</code> folder in <code>/usr/local/lib/python2.6/dist-packages/</code>, that's why it must be run as root.
 
 * Go to the examples
 ** <code>cd examples</code>
