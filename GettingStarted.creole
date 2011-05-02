@@ -57,6 +57,8 @@ and point your browser to <code>http://localhost/examples/</code>
 If you run into problems installing Pyjamas (read: if you can't get the example applications running due to import errors) see the following articles:
 
 * [[pyjamasubuntu]] (if you run Ubuntu the XULrunner/hulahop dependencies may be broken)
+* [[pyjamasandpyjamasdesktop]] (Pyjamas and Pyjamas-Desktop)
+* [[installingpyjamasandpyjamasdesktopforwindows]] (specific for Windows users)
 
 == Resources ==
 * <a href="/api">Pyjamas API Documentation</a>
