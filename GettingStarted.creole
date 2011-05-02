@@ -11,6 +11,8 @@ Pyjamas is slightly different from traditional Web development: it's more like D
 * Read the <a href="http://pyjamas.git.sourceforge.net/git/gitweb.cgi?p=pyjamas/pyjamas;a=blob_plain;f=README;hb=HEAD">README</a>/<a href="http://pyjamas.git.sourceforge.net/git/gitweb.cgi?p=pyjamas/pyjamas;a=blob_plain;f=INSTALL.txt;hb=HEAD">INSTALL.txt</a>, which comes basically down to:
 ** <code>cd &lt;pyjamas directory&gt;</code>
 ** <code>python bootstrap.py</code>
+** Install Pyjamas: <pre>sudo python run_bootstrap_first_then_pyjd_setup.py install</pre>
+** Install Pyjamas-Desktop: <pre>sudo python run_bootstrap_first_then_pyjd_setup.py install</pre> NOTE: The latter scripts will create the <code>pyjs</code> and <code>pyjd</code> folders in <code>/usr/local/lib/python2.6/dist-packages/</code> (system-wide installation) hence the need for running as root.
 
 * Go to the examples
 ** <code>cd examples</code>
@@ -64,11 +66,6 @@ and point your browser to <code>http://localhost/examples/</code>
 If you run into problems installing Pyjamas (read: if you can't get the example applications running due to import errors) see the following articles:
 
 * [[pyjamasubuntu]] (if you run Ubuntu the XULrunner/hulahop dependencies may be broken)
-
-If importing still fails you can try a system-wide installation: (WARNING: read the `System Installation` section in INSTALL.txt first!)
-
-* Install Pyjamas: <pre>sudo python run_bootstrap_first_then_pyjd_setup.py install</pre>
-* Install Pyjamas-Desktop: <pre>sudo python run_bootstrap_first_then_pyjd_setup.py install</pre> NOTE: The latter scripts will create the <code>pyjs</code> and <code>pyjd</code> folders in <code>/usr/local/lib/python2.6/dist-packages/</code> (system-wide installation) hence the need for running as root.
 
 == Resources ==
 * <a href="/api">Pyjamas API Documentation</a>
