@@ -223,11 +223,11 @@ $ python Hello.py
 Traceback (most recent call last):
   File "Hello.py", line 1, in <module>
     import pyjd # this is dummy in pyjs.
-  File "/home/marcus/projects/pyjamas/pyjamas/pyjd/{{__init__}}.py", line 36, in <module>
+  File "/home/marcus/projects/pyjamas/pyjamas/pyjd/{{{__init__}}}.py", line 36, in <module>
     from hula import *
   File "/home/marcus/projects/pyjamas/pyjamas/pyjd/hula.py", line 26, in <module>
     hulahop.startup(gecko_path)
-  File "/usr/lib/python2.6/dist-packages/hulahop/{{__init__}}.py", line 56, in startup
+  File "/usr/lib/python2.6/dist-packages/hulahop/{{{__init__}}}.py", line 56, in startup
     from xpcom import components
 ImportError: No module named xpcom
 </pre>
