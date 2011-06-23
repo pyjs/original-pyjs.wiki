@@ -29,6 +29,7 @@ Option 1:
   A. Download from http://sourceforge.net/projects/pyjamas/files/pyjamas/0.6/pyjamas-0.6...
   B. Extract.
   C. Mine installed to C:\Pyjamas\v6
+  D. You may have issues if pyjamas is installed to a directory with a space in it's path.
 Option 2:
   A. Install msysgit from:
 http://code.google.com/p/msysgit/downloads/detail?name=Git-1.7.3.1-preview20101002.exe&can=2&q=
