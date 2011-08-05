@@ -110,6 +110,9 @@ make
 sudo make install
 cd ..
 
+(If you have problems when building libsoup with header files such as glib.h not being found, it may be that setting PKG_CONFIG_PATH to an appropriate value helps: for example I found I had to set it to 
+/usr/local/lib/pkgconfig/:/usr/lib/pkgconfig/:/usr/share/pkgconfig before this would work.)
+
 sudo apt-get install build-essential
 sudo apt-get build-dep libwebkit-1.0-2
 sudo apt-get install libwebkit-1.0-2
@@ -125,15 +128,6 @@ sudo make install
 cd ../..
 
 sudo apt-get install libxslt1-dev python-gtk2-dev liblogthread-dev
-
-git clone {{{git://github.com/lkcl/pywebkitgtk.git}}}
-cd pywebkitgtk
-git checkout pythonwebkitgtk_1_1_8
-./autogen.sh
-./configure
-make
-sudo make install
-cd ..
 
 mkdir ~/.pyjd
 vi ~/.pyjd/pyjdrc
