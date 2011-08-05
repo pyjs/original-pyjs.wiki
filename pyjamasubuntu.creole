@@ -110,8 +110,11 @@ make
 sudo make install
 cd ..
 
-(If you have problems when building libsoup with header files such as glib.h not being found, it may be that setting PKG_CONFIG_PATH to an appropriate value helps: for example I found I had to set it to 
-/usr/local/lib/pkgconfig/:/usr/lib/pkgconfig/:/usr/share/pkgconfig before this would work.)
+(If you have problems when building libsoup with header files such as glib.h not being found, 
+it may be that setting PKG_CONFIG_PATH to an appropriate value helps: for example I found 
+I had to set it to 
+/usr/local/lib/pkgconfig/:/usr/lib/pkgconfig/:/usr/share/pkgconfig 
+before this would work.)
 
 sudo apt-get install build-essential
 sudo apt-get build-dep libwebkit-1.0-2
