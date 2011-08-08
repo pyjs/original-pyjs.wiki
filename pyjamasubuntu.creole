@@ -94,6 +94,9 @@ cd ..
 sudo apt-get install python-dev python-ply
 
 
+# you only need this if your distro has libsoup version less than 2.29.90
+# most linux distros now have at least libsoup 2.4, now.  so if you can
+# do e.g. "apt-get install libsoup2.4-dev" instead, you can skip ahead...
 git clone {{{git://git.gnome.org/libsoup}}}
 cd libsoup
 git checkout LIBSOUP_2_29_90
@@ -116,6 +119,10 @@ I had to set it to
 /usr/local/lib/pkgconfig/:/usr/lib/pkgconfig/:/usr/share/pkgconfig 
 before this would work.)
 
+#... to here. to reiterate: this is the point where you can skip ahead
+# if you can do "apt-get install libsoup2.4-dev" or other version of
+# libsoup which is clearly greater than 2.29.90.
+
 sudo apt-get install build-essential
 sudo apt-get build-dep libwebkit-1.0-2
 sudo apt-get install libwebkit-1.0-2
@@ -130,6 +137,14 @@ make
 sudo make install
 cd ../..
 
+# at this point it may be helpful to check /etc/ld.so.conf to ensure
+# it contains /usr/local/lib, and also to run ldconfig as well as
+# ldconfig -p to double-check that the python webkit library is listed.
+# also consider doing "ldd /usr/local/lib/libwebkitgtk-python-1.0.so.0"
+# and double-check that the library can find all its runtime libs.
+
+# question for susan: what the heck's this all about? :)  it's a bit
+# late to be doing those _after_ having done the build!
 sudo apt-get install libxslt1-dev python-gtk2-dev liblogthread-dev
 
 mkdir ~/.pyjd
