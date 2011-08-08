@@ -73,9 +73,8 @@ NOTE: pythonwebkit doesn't support Canvas applications.  If you intend to run an
 (This was tested on Ubuntu 10.04 and 10.10, it works but you need to be up-to-date with pyjamas git repository -ie: don't use 0.7 tarball version of pyjamas-)
 
 # Follow instructions on <a href="http://www.gnu.org/software/pythonwebkit/">http://www.gnu.org/software/pythonwebkit/</a>.  Take the PyWebKit/GTK route.  You may end up installing a few supporting ubuntu packages, but may need to compile libsoup (if your system only has a version of libsoup less than 2.29.90), and definitely python-webkit from source.
-# To cope with ubuntu's broken python module paths, you may have to set the python path so that the compiled version of python-webkit is chosen over the ubuntu-provided one.  This command will need to be run on a per-shell basis or put in some sort of init file.  You figure that out. Debian gets this right (for both python 2.6 and 2.7) so why ubuntu doesn't is entirely the responsibility of the ubuntu developers.<pre>>$ export PYTHONPATH=/usr/local/lib/python2.6/dist-packages/</pre>
+# To cope with ubuntu's broken python module paths, you may have to set the python path so that the compiled version of python-webkit is chosen over the ubuntu-provided one.  This command will need to be run on a per-shell basis or put in some sort of init file.  You figure that out. "$ export PYTHONPATH=/usr/local/lib/python2.6/dist-packages/". Debian gets this right (for both python 2.6 and 2.7) so why ubuntu doesn't is entirely the responsibility of the ubuntu developers.
 # The compiled python-webkit may complain about a missing library, which you should resolve by running "ldconfig", and double-check with "ldconfig -p" that libwebkitgtk-python-1.0.so is listed.  then also run "ldd /usr/local/lib/python2.6/dist-packages/pywebkitgtk.so" to double-check that all runtime dependent libraries can be located.
-
 # Make sure your ~/.pyjd/pyjdrc contains the following:
 <pre>
 [gui]
