@@ -255,7 +255,7 @@ The `4` in the `-j4` specifies the number of processors to use.  This command bu
 
 That's it!  Now the `python Hello.py` command from above should work.
 
-== Errors and Workarounds as well as the correct installation ==
+=== Errors and Workarounds as well as the correct installation ===
 
 Many people do not run "python bootstrap.py" followed by "python run_bootstrap_then_setup.py install".  This results in the errors and workarounds, below.  It is a complete pain to run these workarounds, so it is best to actually do a system-wide install.  There are however limitations of doing a system-wide install in this way (especially if doing development on pyjamas itself, or the installation is intended for multiple users) so below is actually a good workaround for doing "isolated sandbox" installs, that do not require root access and will also have no impact on any other users.
 
