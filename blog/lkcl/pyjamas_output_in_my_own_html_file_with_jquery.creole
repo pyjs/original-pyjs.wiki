@@ -1,20 +1,20 @@
-Hi,Force\\linebreak
+Hi,\\
 
-I want to reuse my python modules on html/jquery web pages.Force\\linebreak
+I want to reuse my python modules on html/jquery web pages.\\
 
-Therefore I need to call the generated js fucntions genrated with pyjamas from my own html file. Force\\linebreak
+Therefore I need to call the generated js fucntions genrated with pyjamas from my own html file. \\
 
-Which .js files should I link?Force\\linebreak
-How can I call the functions?Force\\linebreak
+Which .js files should I link?\\
+How can I call the functions?\\
 
-Thanks,Force\\linebreak
+Thanks,\\
 Frank
-Force\\linebreak
-Example python file functions.py:Force\\linebreak
-def rmsToPeak( x ):Force\\linebreak
-    return x*1.41Force\\linebreak
-def peakToRms( x ):Force\\linebreak
-    return x/1.41Force\\linebreak
+\\
+Example python file functions.py:\\
+def rmsToPeak( x ):\\
+    return x*1.41\\
+def peakToRms( x ):\\
+    return x/1.41\\
 
 Pyjamas output file functions.js:Force\\linebreak
 
