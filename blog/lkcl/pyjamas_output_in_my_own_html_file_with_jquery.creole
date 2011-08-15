@@ -1,58 +1,55 @@
-Hi,
+Hi,Force\\linebreak
 
-I want to reuse my python modules on html/jquery web pages.
+I want to reuse my python modules on html/jquery web pages.Force\\linebreak
 
-Therefore I need to call the generated js fucntions genrated with pyjamas from my own html file. 
+Therefore I need to call the generated js fucntions genrated with pyjamas from my own html file. Force\\linebreak
 
-Which .js files should I link?
-How can I call the functions?
+Which .js files should I link?Force\\linebreak
+How can I call the functions?Force\\linebreak
 
-Thanks,
+Thanks,Force\\linebreak
 Frank
+Force\\linebreak
+Example python file functions.py:Force\\linebreak
+def rmsToPeak( x ):Force\\linebreak
+    return x*1.41Force\\linebreak
+def peakToRms( x ):Force\\linebreak
+    return x/1.41Force\\linebreak
 
-Example python file functions.py:
-def rmsToPeak( x ):
-    return x*1.41
-def peakToRms( x ):
-    return x/1.41
+Pyjamas output file functions.js:Force\\linebreak
 
-Pyjamas output file functions.js:
-
-/* start module: functions */
-$pyjs.loaded_modules['functions'] = function (__mod_name__) {
-	if($pyjs.loaded_modules['functions'].__was_initialized__) return $pyjs.loaded_modules['functions'];
-	var $m = $pyjs.loaded_modules["functions"];
-	$m.__repr__ = function() { return "<module: functions>"; };
-	$m.__was_initialized__ = true;
-	if ((__mod_name__ === null) || (typeof __mod_name__ == 'undefined')) __mod_name__ = 'functions';
-	$m.__name__ = __mod_name__;
+/* start module: functions */Force\\linebreak
+$pyjs.loaded_modules['functions'] = function (__mod_name__) {Force\\linebreak
+	if($pyjs.loaded_modules['functions'].__was_initialized__) return $pyjs.loaded_modules['functions'];Force\\linebreak
+	var $m = $pyjs.loaded_modules["functions"];Force\\linebreak
+	$m.__repr__ = function() { return "<module: functions>"; };Force\\linebreak
+	$m.__was_initialized__ = true;Force\\linebreak
+	if ((__mod_name__ === null) || (typeof __mod_name__ == 'undefined')) __mod_name__ = 'functions';Force\\linebreak
+	$m.__name__ = __mod_name__;Force\\linebreak
 
 
-	$m['rmsToPeak'] = function(x) {
-		var $mul2,$mul1;
+	$m['rmsToPeak'] = function(x) {Force\\linebreak
+		var $mul2,$mul1;Force\\linebreak
 		return (typeof ($mul1=x)==typeof ($mul2=1.41) && typeof $mul1=='number'?
-			$mul1*$mul2:
-			$p['op_mul']($mul1,$mul2));
-	};
-	$m['rmsToPeak'].__name__ = 'rmsToPeak';
+			$mul1*$mul2:Force\\linebreak
+			$p['op_mul']($mul1,$mul2));Force\\linebreak
+	};Force\\linebreak
+	$m['rmsToPeak'].__name__ = 'rmsToPeak';Force\\linebreak
 
-	$m['rmsToPeak'].__bind_type__ = 0;
-	$m['rmsToPeak'].__args__ = [null,null,['x']];
-	$m['peakToRms'] = function(x) {
-		var $div2,$div1;
-		return (typeof ($div1=x)==typeof ($div2=1.41) && typeof $div1=='number' && $div2 !== 0?
-			$div1/$div2:
-			$p['op_div']($div1,$div2));
-	};
-	$m['peakToRms'].__name__ = 'peakToRms';
+	$m['rmsToPeak'].__bind_type__ = 0;Force\\linebreak
+	$m['rmsToPeak'].__args__ = [null,null,['x']];Force\\linebreak
+	$m['peakToRms'] = function(x) {Force\\linebreak
+		var $div2,$div1;Force\\linebreak
+		return (typeof ($div1=x)==typeof ($div2=1.41) && typeof $div1=='number' && $div2 !== 0?Force\\linebreak
+			$div1/$div2:Force\\linebreak
+			$p['op_div']($div1,$div2));Force\\linebreak
+	};Force\\linebreak
+	$m['peakToRms'].__name__ = 'peakToRms';Force\\linebreak
 
-	$m['peakToRms'].__bind_type__ = 0;
-	$m['peakToRms'].__args__ = [null,null,['x']];
-	return this;
-}; /* end functions */
-
-
-/* end module: functions */
+	$m['peakToRms'].__bind_type__ = 0;Force\\linebreak
+	$m['peakToRms'].__args__ = [null,null,['x']];Force\\linebreak
+	return this;Force\\linebreak
+}; /* end functions */Force\\linebreak
 
 
-
+/* end module: functions */Force\\linebreak
