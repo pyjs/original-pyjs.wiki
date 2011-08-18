@@ -4,7 +4,7 @@ This is the SandBox, a page anyone can edit to learn how to use the wiki.
 [The Pyjamas web site](pyjs.org)
 Here's a paragraph.
 
-Here's another one with *emphasised* text.
+Here's another one with *Increased* text.
 
 # Header
 
