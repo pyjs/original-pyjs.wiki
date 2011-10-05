@@ -25,4 +25,4 @@ Insert your text in the box, using the Preview button and the FormattingHelp lin
 \\
 Then click the Save Page button.\\
 
-\\You will get a message saying that the page you were editing has disappeared and that you should click Save Changes again to save you work. Do that and you're home and dry!
+\\You will get a message saying that the page you were editing has disappeared and that you should click Save Changes again to save your work. Do that and you're home and dry!
