@@ -1,33 +1,159 @@
-# Printing from Pyjamas Applications
+Text formatting syntax in this wiki is [Creole](http://en.wikipedia.org/wiki/Creole_(markup)#Creole_syntax_examples) by default, which is somewhat similar to the [markup used by Wikipedia](http://en.wikipedia.org/wiki/MediaWiki#Markup).
+Some pages, however, are still in [[MarkDown]], you'll have to find out.
 
-This page is a place for people to record useful knowledge about any quirks or difficulties they might find in getting good printed output from Pyjamas applications.
+[[!toc ]]
 
-There is no fundamental problem about printing from a Pyjamas application but it as well to be aware of the fact that the layout widgets used by Pyjamas are mostly based on HTML tables and that other HTML constructs, when embedded in tables, do not always behave as they would otherwise.
+## Formatting with Creole
 
-I describe here a problem I came across, for the benefit of anyone who might attempt a similar task.
+Emphasized text:
 
-## Printing page breaks between sections of output
+    //emphasized// (e.g., italics) 
+    **strongly emphasized** (e.g., bold)
 
-I created an application which read data from a database via JSONRPC and constructed a set of HTML tables. The user interface consisted of a row of ListBoxes in which the user could select various options in a hierarchical manner from left to right. Any change in one of these list boxes would trigger the obtaining of a new set of data and display of a new set of tables.
+Lists:
 
-I wanted the user to be able to print out any or all of the tables on separate sheets of paper.
+    * Bullet list
+    * Second item
+    ** Sub item
 
-###Original Application Structure
+    # Numbered list
+    # Second item
+    ## Sub item
 
-The application was based on a SimplePanel with a VerticalPanel as the primary layout widget. The ListBoxes were contained in a HorizontalPanel which was added to the VerticalPanel. The tables, which were generated as a string of HTML (much faster than using widgets such as Grid etc.), were displayed by calling setHTML on an HTMLPanel which was added to the Vertical Panel. The HTML string for the tables, if simply saved as a file, with headers, printed perfectly in Internet Explorer (V8), Firefox (V7) and Chrome (V14). However, if printing was attempted from the Pyjamas application, while Internet Explorer always inserted page breaks correctly, even when using scaling factors other than 'Shrink to Fit', both Firefox and Chrome frequently omitted some or all of the page breaks and how they behaved was very scaling dependent.
+Links:
 
-I eventually realised that was probably caused by the outer table structure inserted by the VerticalPanel. In support of this view, I found that adding an enclosing table to my saved file, caused similar symptoms. 
+    Link to \[[wikipage]]
+    \[[some other text|wikipage]]
 
-Clearly I had to find a way of laying out the application without using a table for the purpose.
+Headings: (closing equals signs are optional)
 
-###Modified Application Structure
+    = Extra-large heading
+    == Large heading
+    === Medium heading
+    ==== Small heading
 
-When I noted that HTMLPanel can have widgets embedded, it occurred to me that I could use that to build my user interface, using simple HTML methods to produce an acceptable layout. The basic technique is well described in the HTMLPanel example in the Pyjamas Book <http://pyjs.org/book/output/Bookreader.html#UI%20Module>. I used HTMLPanel.createUniqueId to create an id for each of my ListBox widgets. The widgets were created and populated by a call to the database. 
+Linebreaks:
 
-The user interface is represented by an HTML string containing set of <span> tags using those id's and the rest of the page (in my case HTML for a set of tables) is then appended. The whole HTML string s is used as the argument to HTMLPanel.setHTML(s) and then the widgets are added by calling HTMLPanel.add(widget_ref, unique_id).   
+    Force\\linebreak
 
-The only import thing not mentioned in the book is that, when you need to regenerate the page after changing one of the ListBox selections, you first have to have to call HTMLPanel.remove(widget_ref) on all your widgets then reload the panel via setHTML and then add all the widgets again. The widgets and their contents are preserved in this process.
+Horizontal Line:
 
-The process seems cumbersome in this description but the code is not significantly more complex than that in the original application. The main point is that the page breaks now correctly print in all the browsers named above. To avoid the user interface appearing in the printout, all the <span> tags have a class which contains the style display:none for media:print 
+    ----
+
+Images:
+
+    {{Image.jpg|title}}
+
+Tables:
+
+    |= |= table |= header |
+    | a | table | row |
+    | b | table | row |
+
+No markup:
+
+    {{{
+    This text will //not// be **formatted**.
+    }}}
+
+## Formatting with MarkDown
+
+Leave blank lines between paragraphs.
+
+You can *\*emphasise\** or **\*\*strongly emphasise\*\*** text by placing it
+in single or double asterisks.
+
+To create a list, start each line with an asterisk:
+
+* "* this is my list"
+* "* another item"
+
+To make a numbered list, start each line with a number (any number will
+do) followed by a period:
+
+1. "1. first line"
+2. "2. second line"
+2. "2. third line"
+
+To create a header, start a line with one or more `#` characters followed
+by a space and the header text. The number of `#` characters controls the
+size of the header:
+
+# # h1
+## ## h2
+### ### h3
+#### #### h4
+##### ##### h5
+###### ###### h6
+
+To create a horizontal rule, just write three or more dashes or stars on
+their own line:
 
 ----
+
+To quote someone, prefix the quote with ">":
+
+> To be or not to be,
+> that is the question.
+
+To write a code block, indent each line with a tab or 4 spaces:
+
+	10 PRINT "Hello, world!"
+	20 GOTO 10
+
+To link to an url or email address, you can just put the
+url in angle brackets: <<http://ikiwiki.info>>, or you can use the
+form \[link text\]\(url\)
+
+## Generic Markup and Features
+
+In addition to basic html formatting using [[Creole]] or [[MarkDown]], this wiki lets
+you use the following additional features:
+
+* To link to another page on the wiki, place the page's name inside double
+  square brackets. So you would use `\[[WikiLink]]` to link to [[WikiLink]].
+
+[[!if test="enabled(smiley) and smileys" then="""
+* Insert [[smileys]] and some other useful symbols. :-)
+"""]]
+
+[[!if test="enabled(shortcut) and shortcuts" then="""
+* Use [[shortcuts]] to link to common resources.
+
+	\[[!wikipedia War\_of\_1812]]
+"""]]
+
+[[!if test="enabled(template) and templates" then="""
+* Create and fill out [[templates]] for repeated chunks of
+  parameterized wiki text.
+"""]]
+
+* Insert various [[directives|directive]] onto a page to perform useful
+  actions.
+[[!if test="enabled(toc) or enabled(meta) or enabled(inline)" then="""
+  For example, you can:
+"""]]
+
+[[!if test="enabled(toc)" then="""
+  * Add a table of contents to a page:
+
+	\[[!toc]]
+"""]]
+
+
+[[!if test="enabled(meta)" then="""
+  * Change the title of a page:
+
+	\[[!meta title="full page title"]]
+"""]]
+
+[[!if test="enabled(inline)" then="""
+  * Create a blog by inlining a set of pages:
+
+	\[[!inline pages="blog/*"]]
+"""]]
+
+[[!if test="enabled(listdirectives)" then="""
+  Full list of [[directives|directive]] enabled for this wiki:
+  [[!listdirectives ]]
+"""]]
