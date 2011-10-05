@@ -1,1 +1,28 @@
 =Creating a New Wiki Page
+
+Go to any existing wiki page and  click the Edit tab.  You will need to login using your openid (e.g. Google account). You should see a box containing the raw wiki text and below it a row of buttons saying \\
+[ Save Page ][ Preview ][ Cancel ]
+
+In the URL box at the top of your browser you should have something like this\\
+\\
+http://pyjs.org/wiki/ikiwiki.cgi?page=somepagename&do=edit \\
+\\
+'somepagename' will be the name of the page you chose to edit.\\
+\\
+If the URL has loads of other stuff on the end, press Cancel and then the Edit tab again, which should fix the problem.\\
+\\
+Now edit the URL in the box to look like this:\\
+\\
+http://pyjs.org/wiki/ikiwiki.cgi?page=mynewpagename&do=edit \\
+\\
+where 'mynewpagename' is whatever name you want to use for your new page.\\
+\\
+With the cursor still in the URL box make sure you press return when you've finished editing the URL.\\
+\\
+You should now get an editing page with no text in the editing box.\\
+\\
+Insert your text in the box, using the Preview button and the FormattingHelp link to help you get it right.\\
+\\
+Then click the Save Page button.\\
+
+\\You will get a message saying that the page you were editing has disappeared and that you should click Save Changes again to save you work. Do that and you're home and dry!
