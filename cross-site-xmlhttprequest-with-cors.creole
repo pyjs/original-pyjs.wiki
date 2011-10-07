@@ -23,7 +23,6 @@ using web.py, here is an example of server that works:
 			web.header('Access-Control-Allow-Origin',      '*')
 			web.header('Access-Control-Allow-Credentials', 'true')
 			return {'message': GET OK!'}
-
 		def POST(self, name):
 			web.header('Access-Control-Allow-Origin',      '*')
 			web.header('Access-Control-Allow-Credentials', 'true')
