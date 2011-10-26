@@ -1,0 +1,9 @@
+Error in the getting started: 
+\\
+# Install Pyjamas:\\
+\\
+sudo python run_bootstrap_first_then_setup.py install  <============\\
+\\
+# Install Pyjamas-Desktop: \\
+\\
+sudo python run_bootstrap_first_then_pyjd_setup.py install
