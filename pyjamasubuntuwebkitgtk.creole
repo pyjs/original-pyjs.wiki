@@ -1,4 +1,4 @@
-= Installing Pyjamas and Pyjamas Desktop on Ubuntu=
+= Installing Pyjamas and Pyjamas Desktop on Ubuntu 11.10=
 [[!toc startlevel=2 levels=2]]
 == Introduction ==
 
