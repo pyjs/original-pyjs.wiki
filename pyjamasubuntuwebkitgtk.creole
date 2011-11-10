@@ -10,13 +10,13 @@ This page explains how to install and run Pyjamas and Pyjamas Desktop with WebKi
 
 This should create a directory {{{`pyjamas/`}}} containing the current development source code.
 
-Run bootstrap.py to create the {{{'bin/'}}} directory, containing wrapper programs necessary to compile Pyjamas applications, and also to create the file {{{`pyjd/__init__.py`}}} for pyjamas-desktop integration.
+Run {{{bootstrap.py}}} to create the {{{'bin/'}}} directory, containing wrapper programs necessary to compile Pyjamas applications, and also to create the file {{{'pyjd/__init__.py'}}} for pyjamas-desktop integration.
 <pre>
 $ cd pyjamas
 pyjamas$ python bootstrap.py 
 </pre>
 
-It is useful to add the {{{'bin/}}} directory to your `PATH` variable (and/or to {{{~/.bashrc}}}), for example:
+It is useful to add the {{{'bin/'}}} directory to your `PATH` variable (and/or to {{{~/.bashrc}}}), for example:
 
 <pre>
 pyjamas$ export PATH=`pwd`/bin:$PATH
@@ -31,9 +31,9 @@ pyjamas$ cd examples/helloworld/
 pyjamas/examples/helloworld$ ./build.sh Hello.py
 </pre>
 
-This generates a directory {{{`output/`}}} containing a {{{`Hello.html`}}} file and a lot of other files and directories.
+This generates a directory {{{`output/`}}} containing {{{`Hello.html`}}} and a lot of other files and directories.
 
-Now you can open {{'output/Hello.html'}}} in firefox:
+Now you can open {{{'output/Hello.html'}}} in firefox:
 
 <pre>
 pyjamas/examples/helloworld$ firefox output/Hello.html
@@ -71,16 +71,13 @@ Get the pythonwebkit code
 git clone --depth 1 {{{git://git.savannah.gnu.org/pythonwebkit.git}}}
 cd pythonwebkit
 git checkout python_codegen
-
 .# currently there is a bug with pythonwebkit code and gcc 4.6.1 so you need to
 .# edit the file 'JavaScriptCore/wtf/ByteArray.cpp' and add '#include <cstddef>' at line 29
 vi JavaScriptCore/wtf/ByteArray.cpp
-
 mkdir build
 cd build
 ../autogen.sh
 ../configure
-
 make
 sudo make install
 cd ../..
@@ -90,7 +87,7 @@ Update the shared libraries
 <pre>
 ldconfig
 
-.# sanity check that python can import pywebkitgkt
+.# quick sanity check that python can import pywebkitgkt
 python
 >>> import pywebkitgtk
 >>>
@@ -104,10 +101,10 @@ python
 </pre>
 Create the {{{'pyjdrc'}}} file
 <pre>
-mkdir ~/.pyjd
-vi ~/.pyjd/pyjdrc
+mkdir {{{~/.pyjd}}}
+vi {{{~/.pyjd/pyjdrc}}}
 </pre>
-Save the following 2 lines in ~/.pyjd/pyjdrc
+Save the following 2 lines in {{{~/.pyjd/pyjdrc}}}
 <pre>
 [gui]
 engine:pywebkitgtk
