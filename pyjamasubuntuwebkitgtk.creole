@@ -71,13 +71,16 @@ Get the pythonwebkit code
 git clone --depth 1 {{{git://git.savannah.gnu.org/pythonwebkit.git}}}
 cd pythonwebkit
 git checkout python_codegen
+
 .# currently there is a bug with pythonwebkit code and gcc 4.6.1 so you need to
 .# edit the file 'JavaScriptCore/wtf/ByteArray.cpp' and add '#include <cstddef>' at line 29
 vi JavaScriptCore/wtf/ByteArray.cpp
+
 mkdir build
 cd build
 ../autogen.sh
 ../configure
+
 make
 sudo make install
 cd ../..
@@ -91,7 +94,6 @@ ldconfig
 python
 >>> import pywebkitgtk
 >>>
-
 .# if there is a problem here it may be helpful to check /etc/ld.so.conf to ensure
 .# it contains /usr/local/lib, and also to run ldconfig -p to double-check t
 .# hat the python webkit library is listed.
