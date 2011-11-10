@@ -1,0 +1,132 @@
+= Installing Pyjamas and Pyjamas Desktop on Ubuntu=
+[[!toc startlevel=2 levels=2]]
+== Introduction ==
+
+This page explains how to install and run Pyjamas and Pyjamas Desktop with WebKitGTK on Ubuntu.
+
+== Getting And Building Pyjamas ==
+
+<pre>$ git clone {{{git://pyjs.org/git/pyjamas.git}}}</pre>
+
+This should create a directory {{{`pyjamas/`}}} containing the current development source code.
+
+Run bootstrap.py to create the {{{'bin/'}}} directory, containing wrapper programs necessary to compile Pyjamas applications, and also to create the file {{{`pyjd/__init__.py`}}} for pyjamas-desktop integration.
+<pre>
+$ cd pyjamas
+pyjamas$ python bootstrap.py 
+</pre>
+
+It is useful to add the {{{'bin/}}} directory to your `PATH` variable (and/or to {{{~/.bashrc}}}), for example:
+
+<pre>
+pyjamas$ export PATH=`pwd`/bin:$PATH
+</pre>
+
+== Testing Pyjamas ==
+
+A first test can be done now:
+
+<pre>
+pyjamas$ cd examples/helloworld/
+pyjamas/examples/helloworld$ ./build.sh Hello.py
+</pre>
+
+This generates a directory {{{`output/`}}} containing a {{{`Hello.html`}}} file and a lot of other files and directories.
+
+Now you can open {{'output/Hello.html'}}} in firefox:
+
+<pre>
+pyjamas/examples/helloworld$ firefox output/Hello.html
+</pre>
+
+Now go back to the {{{`pyjamas/`}}} root directory for the next step.
+
+<pre>
+pyjamas/examples/helloworld$ cd ../..
+</pre>
+
+
+== Setting Up Pyjamas-Desktop: Webkit ==
+
+NOTE: pythonwebkit doesn't support Canvas applications.  If you intend to run an app that uses Canvas, instead try xulrunner.
+
+Detailed instructions are available at <a href="http://www.gnu.org/software/pythonwebkit/">http://www.gnu.org/software/pythonwebkit/</a>.  
+
+Install libwebit for it's dependencies, and then remove it!
+<pre>
+sudo apt-get build-dep libwebkit-dev
+sudo apt-get install libwebkit-dev
+sudo apt-get remove libwebkit-dev
+</pre>
+
+Other required packages
+<pre>
+sudo apt-get install build-essential
+sudo apt-get install python-dev python-ply
+sudo apt-get install gnome-common gtk-doc-tools libxml2-dev
+</pre>
+
+Get the pythonwebkit code 
+<pre>
+git clone --depth 1 {{{git://git.savannah.gnu.org/pythonwebkit.git}}}
+cd pythonwebkit
+git checkout python_codegen
+
+.# currently there is a bug with pythonwebkit code and gcc 4.6.1 so you need to
+.# edit the file 'JavaScriptCore/wtf/ByteArray.cpp' and add '#include <cstddef>' at line 29
+vi JavaScriptCore/wtf/ByteArray.cpp
+
+mkdir build
+cd build
+../autogen.sh
+../configure
+
+make
+sudo make install
+cd ../..
+</pre>
+
+Update the shared libraries
+<pre>
+ldconfig
+
+.# sanity check that python can import pywebkitgkt
+python
+>>> import pywebkitgtk
+>>>
+
+.# if there is a problem here it may be helpful to check /etc/ld.so.conf to ensure
+.# it contains /usr/local/lib, and also to run ldconfig -p to double-check t
+.# hat the python webkit library is listed.
+.# also consider doing "ldd /usr/local/lib/libwebkitgtk-python-1.0.so.0"
+.# and double-check that the library can find all its runtime libs.
+
+</pre>
+Create the {{{'pyjdrc'}}} file
+<pre>
+mkdir ~/.pyjd
+vi ~/.pyjd/pyjdrc
+</pre>
+Save the following 2 lines in ~/.pyjd/pyjdrc
+<pre>
+[gui]
+engine:pywebkitgtk
+</pre>
+
+Setup Pyjamas:
+<pre>
+cd pyjamas
+python run_bootstrap_first_then_setup.py build
+sudo python run_bootstrap_first_then_setup.py install
+
+</pre>
+Finally, test the Mail application using Pyjamas Desktop
+<pre>
+cd examples/mail
+python Mail.py
+</pre>
+
+
+== Running The Test Suite ==
+
+In `pyjamas/examples/libtest`, follow the README.
