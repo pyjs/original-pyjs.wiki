@@ -1,35 +1,26 @@
-= Installing Pyjamas on Ubuntu 9.10 =
+= Installing Pyjamas on Ubuntu 9.10, 10.04 and 10.10 =
 [[!toc startlevel=2 levels=2]]
 == Introduction ==
 
-This page explains how to install and run Pyjamas on Ubuntu 9.10.
+This page explains how to install and run Pyjamas and Pyjamas Desktop with WebKitGTK on Ubuntu.
 
 == Getting And Building Pyjamas ==
 
 <pre>$ git clone {{{git://pyjs.org/git/pyjamas.git}}}</pre>
 
-This should create a directory `pyjamas/` containing the current development source code.
+This should create a directory {{{`pyjamas/`}}} containing the current development source code.
 
+Run {{{bootstrap.py}}} to create the {{{'bin/'}}} directory, containing wrapper programs necessary to compile Pyjamas applications, and also to create the file {{{'pyjd/__init__.py'}}} for pyjamas-desktop integration.
 <pre>
 $ cd pyjamas
 pyjamas$ python bootstrap.py 
 </pre>
 
-This should create a directory `bin/` which contains two wrapper programs:
+It is useful to add the {{{'bin/'}}} directory to your `PATH` variable (and/or to {{{~/.bashrc}}}), for example:
 
 <pre>
-pyjamas$ ls bin/
-pyjsbuild  pyjscompile
+pyjamas$ export PATH=`pwd`/bin:$PATH
 </pre>
-
-It also creates the file {{{`pyjd/__init__.py`}}} for pyjamas-desktop integration.
-
-The programs in `bin/` can be executed from anywhere and will locate the pyjamas program files automatically.  You can add this directory to your `PATH` variable, for example:
-
-<pre>pyjamas$ export PATH=`pwd`/bin:$PATH</pre>
-
-The `pyjsbuild` program builds a web application, while `pyjscompile` invokes the pyjampiler stand alone compiler (seems to be broken in rev2225).
-
 
 == Testing Pyjamas ==
 
@@ -37,29 +28,18 @@ A first test can be done now:
 
 <pre>
 pyjamas$ cd examples/helloworld/
-pyjamas/examples/helloworld$ ../../bin/pyjsbuild Hello.py
+pyjamas/examples/helloworld$ ./build.sh Hello.py
 </pre>
 
-This generates a directory `output/` which contains a `Hello.html` file and a lot of other files and directories:
+This generates a directory {{{`output/`}}} containing {{{`Hello.html`}}} and a lot of other files and directories.
 
-<pre>
-pyjamas/examples/helloworld$ ls output/
-bootstrap.js                   disclosurePanelOpen.png   Hello.ie6.cache.html
-Hello.opera.cache.html         tree_closed.gif           bootstrap_progress.js
-gchart.gif                     Hello.mozilla.cache.html  Hello.safari.cache.html
-tree_open.gif                  disclosurePanelClosed.png Hello.css
-Hello.nocache.html             history.html              tree_white.gif
-disclosurePanelClosed_rtl.png  Hello.html                Hello.oldmoz.cache.html
-lib/
-</pre>
-
-Now point your browser to {{{`file:///.../pyjamas/examples/helloworld/output/Hello.html`}}} to see if this works:
+Now you can open {{{'output/Hello.html'}}} in firefox:
 
 <pre>
 pyjamas/examples/helloworld$ firefox output/Hello.html
 </pre>
 
-Go back to the `pyjamas/` root directory for the next step.
+Now go back to the {{{`pyjamas/`}}} root directory for the next step.
 
 <pre>
 pyjamas/examples/helloworld$ cd ../..
@@ -69,8 +49,6 @@ pyjamas/examples/helloworld$ cd ../..
 == Setting Up Pyjamas-Desktop: Webkit ==
 
 NOTE: pythonwebkit doesn't support Canvas applications.  If you intend to run an app that uses Canvas, instead try xulrunner (only tested on 9.10).
-
-(This was tested on Ubuntu 10.04 and 10.10, it works but you need to be up-to-date with pyjamas git repository -ie: don't use 0.7 tarball version of pyjamas-)
 
 # Follow instructions on <a href="http://www.gnu.org/software/pythonwebkit/">http://www.gnu.org/software/pythonwebkit/</a>.  Take the PyWebKit/GTK route.  You may end up installing a few supporting ubuntu packages, but may need to compile libsoup (if your system only has a version of libsoup less than 2.29.90), and definitely python-webkit from source.
 # To cope with ubuntu's broken python module paths, you may have to set the python path so that the compiled version of python-webkit is chosen over the ubuntu-provided one.  This command will need to be run on a per-shell basis or put in some sort of init file.  You figure that out. "$ export PYTHONPATH=/usr/local/lib/python2.6/dist-packages/". Debian gets this right (for both python 2.6 and 2.7) so why ubuntu doesn't is entirely the responsibility of the ubuntu developers.
@@ -86,7 +64,7 @@ engine:pywebkitgtk
 (From suzan on the mailing list)
 
 <pre>
-git clone {{{git://git.savannah.gnu.org/pythonwebkit.git}}}
+git clone --depth 1 {{{git://git.savannah.gnu.org/pythonwebkit.git}}}
 cd pythonwebkit
 git checkout python_codegen
 cd ..
@@ -137,20 +115,24 @@ make
 sudo make install
 cd ../..
 
-.# at this point it may be helpful to check /etc/ld.so.conf to ensure
-.# it contains /usr/local/lib, and also to run ldconfig as well as
-.# ldconfig -p to double-check that the python webkit library is listed.
+
+.# quick sanity check that python can import pywebkitgkt
+python
+>>> import pywebkitgtk
+>>>
+.# if there is a problem here it may be helpful to check /etc/ld.so.conf to ensure
+.# it contains /usr/local/lib, and also to run ldconfig -p to double-check t
+.# hat the python webkit library is listed.
 .# also consider doing "ldd /usr/local/lib/libwebkitgtk-python-1.0.so.0"
 .# and double-check that the library can find all its runtime libs.
 
-.# question for susan: what the heck's this all about? :)  it's a bit
-.# late to be doing those _after_ having done the build!
-sudo apt-get install libxslt1-dev python-gtk2-dev liblogthread-dev
-
-mkdir ~/.pyjd
-vi ~/.pyjd/pyjdrc
 </pre>
-Save the following 2 lines in ~/.pyjd/pyjdrc
+Create the {{{'pyjdrc'}}} file
+<pre>
+mkdir {{{~/.pyjd}}}
+vi {{{~/.pyjd/pyjdrc}}}
+</pre>
+Save the following 2 lines in {{{~/.pyjd/pyjdrc}}}
 <pre>
 [gui]
 engine:pywebkitgtk
@@ -161,6 +143,9 @@ In pyjamas dir:
 python run_bootstrap_first_then_setup.py build
 sudo python run_bootstrap_first_then_setup.py install
 
+</pre>
+Finally, test the Mail application using Pyjamas Desktop
+<pre>
 cd examples/mail
 python Mail.py
 </pre>
@@ -339,3 +324,4 @@ In `pyjamas/examples/libtest`, follow the README.
 <p>For me, this fails, with various issues, but none related to actually finding PyV8.</p>
 
 <p>By now you have lost your hair, your humour, and probably your interest.  In a couple of month though all these problems will be replaced by new ones!  Have fun.</p>
+
