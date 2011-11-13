@@ -62,7 +62,7 @@ sudo apt-get remove libwebkit-dev
 Other required packages
 <pre>
 sudo apt-get install build-essential
-sudo apt-get install python-dev python-ply
+sudo apt-get install python-dev python-ply python-gtk2-dev
 sudo apt-get install gnome-common gtk-doc-tools libxml2-dev
 </pre>
 
