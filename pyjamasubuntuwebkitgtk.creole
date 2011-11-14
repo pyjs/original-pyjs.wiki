@@ -88,7 +88,7 @@ cd ../..
 
 Update the shared libraries
 <pre>
-ldconfig
+sudo ldconfig
 
 .# quick sanity check that python can import pywebkitgkt
 python
