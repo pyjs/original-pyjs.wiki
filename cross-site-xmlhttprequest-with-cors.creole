@@ -22,5 +22,5 @@ I would not make any changes on the client as pyjamas jsonrpc uses XHR for jsonr
 == read more here ==
 
 * http://hacks.mozilla.org/2009/07/cross-site-xmlhttprequest-with-cors/
-* [Http Access Control](https://developer.mozilla.org/En/HTTP_access_control)
+* <a href="https://developer.mozilla.org/En/HTTP_access_control">Http Access Control</a>
 * http://stackoverflow.com/questions/3595515/xmlhttprequest-error-origin-null-is-not-allowed-by-access-control-allow-origin
