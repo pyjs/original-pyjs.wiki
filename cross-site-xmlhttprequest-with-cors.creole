@@ -15,6 +15,8 @@ The solution is simple. change response headers to allow communication with your
 
 using web.py, here is an example of server that works: https://gist.github.com/1271118
 
+using Flask, there is an example in the Git repository, and check out the documentation [[pyjamaswithpocoo]].
+
 == read more here ==
 
 * http://hacks.mozilla.org/2009/07/cross-site-xmlhttprequest-with-cors/
