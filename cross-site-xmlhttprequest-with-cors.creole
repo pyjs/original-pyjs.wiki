@@ -1,4 +1,4 @@
-= cross-site xmlhttprequest with CORS  or "Why am I getting a http OPTION for a GET/POST request?" =
+= Cross-site XMLHttpRequest (XHR) aka CORS  or "Why am I getting a http OPTION for a GET/POST request?" =
 
 == like this ==
 
