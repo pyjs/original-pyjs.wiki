@@ -19,6 +19,8 @@ using Flask, there is an example in the Git repository (examples/misc/flaskexamp
 
 I would not make any changes on the client as pyjamas jsonrpc uses XHR for jsonrpc, and therefore, depends on the browser's implementation of XMLHttpRequest.
 
+I would also read the pyjs FAQ titled "I'm doing JSONRPC with pyjamas, but my app isn't working".
+
 == read more here ==
 
 * http://hacks.mozilla.org/2009/07/cross-site-xmlhttprequest-with-cors/
