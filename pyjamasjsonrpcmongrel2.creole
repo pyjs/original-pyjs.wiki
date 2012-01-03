@@ -71,7 +71,7 @@ Third : A bit pyjamas code
 
 What you need to send json request to mongrel2 server.
 
-
+{{{
 from pyjamas.JSONService import JSONProxy
 
 class Auth(Simple):
@@ -100,5 +100,6 @@ class AuthService(JSONProxy):
 ....
 ....
 ....
+}}}
 
 It's a firt try. i will put a full app as sample.
