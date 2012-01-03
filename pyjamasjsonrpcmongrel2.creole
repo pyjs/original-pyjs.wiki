@@ -1,0 +1,3 @@
+# Pyjamas JSONROC with Mongrel2
+
+There is now an example in the source code along with a jsonrpclib test demonstrating how to create a JSONRPC service with mongrel2 - pyjamas/pyjs/jsonrpc/mongrel2/
