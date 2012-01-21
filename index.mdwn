@@ -1,6 +1,6 @@
 #Welcome to the Pyjamas Wiki
 
-The main pyjamas site is at: pyjs.org
+The main pyjamas site is at: <a href="http://pyjs.org">pyjs.org</a>
 
 ###Installing pyjamas
 [[Getting Started|GettingStarted]] 
