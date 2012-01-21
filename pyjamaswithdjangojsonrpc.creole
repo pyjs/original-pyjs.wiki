@@ -450,6 +450,7 @@ Feel free to use this for any purpose.
 
 == See also ==
 
+* [[PyjamasWithDjangoFormsJsonRPC]]
 * [[PyjamasAndPyjamasDesktop]]
 
 === External Links ===
