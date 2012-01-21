@@ -1,4 +1,4 @@
-= Installing Pyjamas on Ubuntu 9.10, 10.04 and 10.10 =
+= Installing Pyjamas on Ubuntu 9.10 through 11.10 =
 [[!toc startlevel=2 levels=2]]
 == Introduction ==
 
@@ -58,6 +58,8 @@ NOTE: pythonwebkit doesn't support Canvas applications.  If you intend to run an
 [gui]
 engine:pywebkitgtk
 </pre>
+
+See also: [[Pyjamas Desktop on Ubuntu with WebKit|pyjamasubuntuwebkitgtk]]
 
 === An Example of the exact commands ===
 
@@ -325,3 +327,6 @@ In `pyjamas/examples/libtest`, follow the README.
 
 <p>By now you have lost your hair, your humour, and probably your interest.  In a couple of month though all these problems will be replaced by new ones!  Have fun.</p>
 
+== See also ==
+
+* [[PyjamasUbuntuWebkitGtk]]
