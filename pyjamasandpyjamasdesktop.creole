@@ -47,3 +47,7 @@ a browser restricted environment, across multiple browser platforms.
 interface (AJAX, HTTP GET/POST, JSONRPC etc.) running on the Web Server,
 even if that Web Server is running on the same desktop machine (on loopback
 127.0.0.1).
+
+== See also ==
+
+* [[PyjamasWithDjangoJsonRPC]]
