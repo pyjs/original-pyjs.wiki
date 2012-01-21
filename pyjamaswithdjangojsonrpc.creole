@@ -2,7 +2,7 @@
 
 Please note that the use of the jsonrpc.py file in the standard pyjamas distribution is, for django, much much simpler.  lkcl.
 
-= Way 1 =
+== Way 1 ==
 
 Using pyjams with Django is very straightforward, this is how I did it. 
 
@@ -107,7 +107,7 @@ The code here is licensed under BSD if you care to use. Happy pyjaming django!
 
 -- Amit Upadhyay
 
-= Another Way =
+== Another Way ==
 
 Dobes Vandermeer:  
 
@@ -445,3 +445,7 @@ class FrontPage:
 }}}
 
 Feel free to use this for any purpose.
+
+== Related discussions ==
+
+* [http://groups.google.com/group/pyjamas-dev/browse_thread/thread/90baa20822ddabf5/97c16638f02059b7#97c16638f02059b7 Best practices with Django?]
