@@ -1,4 +1,4 @@
-= Installing Pyjamas and Pyjamas Desktop on Ubuntu 11.10=
+= Installing Pyjamas and Pyjamas Desktop on Ubuntu 11.10 =
 [[!toc startlevel=2 levels=2]]
 == Introduction ==
 
@@ -129,3 +129,7 @@ pyjd Mail.py
 == Running The Test Suite ==
 
 In `pyjamas/examples/libtest`, follow the README.
+
+== See also ==
+
+* [[PyjamasUbuntu]]
