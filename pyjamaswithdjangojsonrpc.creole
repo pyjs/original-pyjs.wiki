@@ -1,12 +1,14 @@
+= Pyjamas with Django JSON-RPC =
+
 Some suggestions on using Pyjamas and Django together.
 
 Please note that the use of the jsonrpc.py file in the standard pyjamas distribution is, for django, much much simpler. (lkcl)
 
 == Way 1 ==
 
-Using pyjams with Django is very straightforward, this is how I did it. 
+Using Pyjamas with Django is very straightforward, this is how I did it. 
 
-!PyJamas code for the UI:
+!Pyjamas code for the UI:
 
 {{{
 #!python
@@ -446,6 +448,14 @@ class FrontPage:
 
 Feel free to use this for any purpose.
 
-== Related discussions ==
+== See also ==
+
+* [[PyjamasAndPyjamasDesktop]]
+
+=== External Links ===
+
+* <a href="http://www.derekschaefer.net/2011/02/08/pyjamas-django-pure-win/">Pyjamas + Django = Pure Win</a> (hands-on introduction by Derek Schaefer)
+
+=== Related discussions ===
 
 * <a href="http://groups.google.com/group/pyjamas-dev/browse_thread/thread/90baa20822ddabf5/97c16638f02059b7#97c16638f02059b7">Best practices with Django?</a>
