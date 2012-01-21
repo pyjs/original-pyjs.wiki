@@ -50,5 +50,6 @@ even if that Web Server is running on the same desktop machine (on loopback
 
 == See also ==
 
+* [[InstallingPyjamasAndPyjamasDesktopForWindows]]
 * [[PyjamasWithDjangoJsonRPC]]
 * [[PyjamasWithDjangoFormsJsonRPC]]
