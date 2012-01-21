@@ -68,7 +68,4 @@ If you run into problems installing Pyjamas (read: if you can't get the example 
 * <a href="/book/output/Bookreader.html#Getting%20Started">Pyjamas Book</a>
 * <a href="/getting_started.html">Getting Started with Pyjamas</a>
 
-=== External Links ===
-* <a href="http://www.derekschaefer.net/2011/02/08/pyjamas-django-pure-win/">Pyjamas + Django = Pure Win</a> (hands-on introduction by Derek Schaefer)
-
 [[!tag  howto tutorial]]
