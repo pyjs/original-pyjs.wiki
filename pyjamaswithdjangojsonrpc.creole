@@ -448,4 +448,4 @@ Feel free to use this for any purpose.
 
 == Related discussions ==
 
-* http://groups.google.com/group/pyjamas-dev/browse_thread/thread/90baa20822ddabf5/97c16638f02059b7#97c16638f02059b7 (Best practices with Django?)
+* [Best practices with Django?](http://groups.google.com/group/pyjamas-dev/browse_thread/thread/90baa20822ddabf5/97c16638f02059b7#97c16638f02059b7)
