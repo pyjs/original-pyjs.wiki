@@ -1,6 +1,6 @@
 = How to use JSON-RPC with Django Forms =
 
-Obtain jsonrpc.py from http://groups.google.com/group/pyjamas-dev/files
+Obtain jsonrpc.py from <a href="http://groups.google.com/group/pyjamas-dev/files">http://groups.google.com/group/pyjamas-dev/files</a>
 place it in an appropriate location (in the root of the django app)
 
 With the following as the Model:
@@ -12,7 +12,7 @@ class Question(models.Model):
         return self.prompt
 }}}
 
-it's possible to create form processors as JSONRPC functions, using FormProcessor, as follows:
+It's possible to create form processors as JSONRPC functions, using FormProcessor, as follows:
 
 {{{
 from jsonrpc import FormProcessor
@@ -33,12 +33,12 @@ processor = FormProcessor({'processsimpleform': SimpleForm,
                            'processquestionform': QuestionForm})
 }}}
 
-next, add a line to urls.py urlpatterns:
+Next, add a line to urls.py urlpatterns:
 {{{
   (r'^formservice/$', 'djangoapp.views.processor'),
 }}}
 
-using the jsonrpclib by Matt Harrison - available from
+Using the jsonrpclib by Matt Harrison - available from
 http://lkcl.net/jsonrpclib.tgz - it's possible to do tests as follows.  adapt the URI to point to and match your specific project's django URLs:
 
 {{{
