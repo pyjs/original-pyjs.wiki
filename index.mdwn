@@ -6,8 +6,8 @@ The main pyjamas site is at: pyjs.org
 [[Getting Started|GettingStarted]] 
 | [[on Windows (and Pyjamas Desktop)|installingpyjamasandpyjamasdesktopforwindows]] 
 | [[on Ubuntu|pyjamasubuntu]]
-| [[pyjamas Desktop on Ubuntu w/ webkit|pyjamasubuntuwebkitgtk]]
-| Use eclipse with pyjamas: [[guide 1|pydev eclipse pyjsbuild]], [[guide 2|usingeclipsewithpyjamas]]
+| [[Pyjamas Desktop on Ubuntu with WebKit|pyjamasubuntuwebkitgtk]]
+| Use Eclipse with Pyjamas: [[guide 1|pydev eclipse pyjsbuild]], [[guide 2|usingeclipsewithpyjamas]]
 
 ### Use this wiki
 [[How to create a new page|CreatingNewPage]]
