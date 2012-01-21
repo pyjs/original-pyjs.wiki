@@ -54,18 +54,20 @@ and point your browser to <code>http://localhost/examples/</code>
 # Build your own from a copy from helloworld
 
 == Troubleshooting ==
+
 If you run into problems installing Pyjamas (read: if you can't get the example applications running due to import errors) see the following articles:
 
-* [[pyjamasubuntu/#index5h2]] (if you run Ubuntu the XULrunner/hulahop dependencies may be broken)
-* [[pyjamasandpyjamasdesktop]] (Pyjamas and Pyjamas-Desktop)
-* [[installingpyjamasandpyjamasdesktopforwindows]] (specific for Windows users)
+* [[PyjamasUbuntu/#index5h2]] (if you run Ubuntu the XULrunner/hulahop dependencies may be broken)
+* [[PyjamasAndPyjamasDesktop]] (Pyjamas and Pyjamas-Desktop)
+* [[InstallingPyjamasAndPyjamasDesktopForWindows]] (specific for Windows users)
 
-== Resources ==
-* <a href="/api">Pyjamas API Documentation</a>
-* <a href="/examples/kitchensink/output/KitchenSink.html">UI Controls Showcase</a> and <a href="/uiHierarchy.html">UI Hierarchy Documentation</a>
-* <a href="/controls_tutorial.html">Writing Controls Tutorial</a>, <a href="/controls_tutorial02.html">Event Handling Tutorial</a>
-* <a href="/examples">Pyjamas Examples</a> (show cases), <a href="/showcase/Showcase.html">Pyjamas Showcase</a> //(defunct)//
+== Learning Resources ==
+
+* <a href="/api">Pyjamas API documentation</a>
+* <a href="/examples/kitchensink/output/KitchenSink.html">UI Controls showcase</a> and <a href="/uiHierarchy.html">UI Hierarchy documentation</a>
+* <a href="/controls_tutorial.html">Writing Controls tutorial</a>, <a href="/controls_tutorial02.html">Event Handling tutorial</a>
+* <a href="/examples">Pyjamas examples</a> (show cases), <a href="/showcase/Showcase.html">Pyjamas showcase</a> //(defunct)//
 * <a href="/book/output/Bookreader.html#Getting%20Started">Pyjamas Book</a>
-* <a href="/getting_started.html">Getting Started with Pyjamas</a>
+* <a href="/getting_started.html">Getting Started with Pyjamas</a> (Tutorial)
 
 [[!tag  howto tutorial]]
