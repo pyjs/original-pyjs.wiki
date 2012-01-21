@@ -1,6 +1,6 @@
-# Some suggestions on using pyjamas and django together
+Some suggestions on using Pyjamas and Django together.
 
-Please note that the use of the jsonrpc.py file in the standard pyjamas distribution is, for django, much much simpler.  lkcl.
+Please note that the use of the jsonrpc.py file in the standard pyjamas distribution is, for django, much much simpler. (lkcl)
 
 == Way 1 ==
 
