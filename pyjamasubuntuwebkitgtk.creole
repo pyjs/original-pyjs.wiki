@@ -126,7 +126,7 @@ sudo python run_bootstrap_first_then_setup.py install
 Finally, test the Mail application using Pyjamas Desktop
 <pre>
 cd examples/mail
-pyjd Mail.py
+../../pyjd Mail.py
 </pre>
 
 
