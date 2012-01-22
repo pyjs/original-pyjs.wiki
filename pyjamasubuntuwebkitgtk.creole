@@ -68,19 +68,24 @@ sudo apt-get install gnome-common gtk-doc-tools libxml2-dev
 
 Get the pythonwebkit code 
 <pre>
-git clone --depth 1 {{{git://git.savannah.gnu.org/pythonwebkit.git}}}
+{{{git clone --depth 1}}} {{{git://git.savannah.gnu.org/pythonwebkit.git}}}
 cd pythonwebkit
 git checkout python_codegen
+</pre>
 
-.# currently there is a bug with pythonwebkit code and gcc 4.6.1 so you need to
-.# edit the file {{{'JavaScriptCore/wtf/ByteArray.cpp'}}} and add {{{'#include <cstddef>'}}} at line 29
-vi JavaScriptCore/wtf/ByteArray.cpp
+Currently there is a bug with pythonwebkit code and gcc 4.6.1 so you need to edit the file {{{`JavaScriptCore/wtf/ByteArray.cpp`}}} and add {{{`#include <cstddef>`}}} at line 29
+<pre>
+vi JavaScriptCore/wtf/ByteArray.cpp -c :29
+</pre>
 
+<pre>
 mkdir build
 cd build
 ../autogen.sh
 ../configure
+</pre>
 
+<pre>
 make
 sudo make install
 cd ../..
@@ -89,19 +94,21 @@ cd ../..
 Update the shared libraries
 <pre>
 sudo ldconfig
+</pre>
 
-.# quick sanity check that python can import pywebkitgkt
+Quick sanity check that python can import pywebkitgkt
+<pre>
 python
 >>> import pywebkitgtk
 >>>
-.# if there is a problem here it may be helpful to check /etc/ld.so.conf to ensure
-.# it contains /usr/local/lib, and also to run ldconfig -p to double-check t
-.# hat the python webkit library is listed.
-.# also consider doing "ldd /usr/local/lib/libwebkitgtk-python-1.0.so.0"
-.# and double-check that the library can find all its runtime libs.
+</pre>
+
+If there is a problem here it may be helpful to check `<code>/etc/ld.so.conf</code>` to ensure it contains `<code>/usr/local/lib</code>`, and also to run `<code>ldconfig -p</code>` to double-check that the python webkit library is listed.
+
+Also consider doing `<code>ldd /usr/local/lib/libwebkitgtk-python-1.0.so.0</code>` and double-check that the library can find all its runtime libs.
 
 </pre>
-Create the {{{'pyjdrc'}}} file
+Create the {{{`pyjdrc`}}} file
 <pre>
 mkdir {{{~/.pyjd}}}
 vi {{{~/.pyjd/pyjdrc}}}
@@ -117,8 +124,8 @@ Setup Pyjamas:
 cd pyjamas
 python run_bootstrap_first_then_setup.py build
 sudo python run_bootstrap_first_then_setup.py install
-
 </pre>
+
 Finally, test the Mail application using Pyjamas Desktop
 <pre>
 cd examples/mail
@@ -128,7 +135,7 @@ pyjd Mail.py
 
 == Running The Test Suite ==
 
-In `pyjamas/examples/libtest`, follow the README.
+In `<code>pyjamas/examples/libtest</code>`, follow the README.
 
 == See also ==
 
