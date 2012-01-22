@@ -91,24 +91,21 @@ sudo make install
 cd ../..
 </pre>
 
-Update the shared libraries
+Update the shared libraries:
 <pre>
 sudo ldconfig
 </pre>
 
-Quick sanity check that python can import pywebkitgkt
+Quick sanity check that python can import pywebkitgkt:
 <pre>
 python
 >>> import pywebkitgtk
 >>>
 </pre>
 
-If there is a problem here it may be helpful to check `<code>/etc/ld.so.conf</code>` to ensure it contains `<code>/usr/local/lib</code>`, and also to run `<code>ldconfig -p</code>` to double-check that the python webkit library is listed.
+<p>If there is a problem here it may be helpful to check `<code>/etc/ld.so.conf</code>` to ensure it contains `<code>/usr/local/lib</code>`, and also to run `<code>ldconfig -p</code>` to double-check that the python webkit library is listed. Also consider doing `<code>ldd /usr/local/lib/libwebkitgtk-python-1.0.so.0</code>` and double-check that the library can find all its runtime libs.</p>
 
-Also consider doing `<code>ldd /usr/local/lib/libwebkitgtk-python-1.0.so.0</code>` and double-check that the library can find all its runtime libs.
-
-</pre>
-Create the {{{`pyjdrc`}}} file
+Create the `{{{pyjdrc}}}` file:
 <pre>
 mkdir {{{~/.pyjd}}}
 vi {{{~/.pyjd/pyjdrc}}}
