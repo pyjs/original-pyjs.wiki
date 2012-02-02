@@ -1,6 +1,6 @@
 = Welcome to the Pyjamas Wiki =
 
-The main pyjamas site is at: [[http://pyjs.org|pyjs.org]]
+The main pyjamas site is at: http://pyjs.org
 
 === Installing pyjamas ===
 [[Getting Started|GettingStarted]] 
