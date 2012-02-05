@@ -1,1 +1,1 @@
-http://code.google.com/p/pyjamas/issues/detail?id=665
+http://code.google.com/p/pyjamas/issues/detail?id=655
