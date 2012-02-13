@@ -4,16 +4,16 @@
 
 Tested with:
 * CherryPy Version 3.2.2
-* Pyjams Version 0.8 (2012-2-12)
+* Pyjamas Version 0.8 (2012-2-12)
 * Arch Linux
 
 == Notes
 Pyjams server-side stuff used for JSON-RPC is located here:
-* [path to pyjams]pyjs/jsonrpc
+* [path to pyjamas]pyjs/jsonrpc
 
 The CherryPy related implementation is done with two files:
-* [path to pyjams]pyjs/jsonrpc/{{{__}}}init{{{__}}}.py (base class //JSONRPCService//)
-* [path to pyjams]pyjs/jsonrpc/cherrypy/jsonrpc (cherrypy class //JSONRPCService//)
+* [path to pyjamas]pyjs/jsonrpc/{{{__}}}init{{{__}}}.py (base class //JSONRPCService//)
+* [path to pyjamas]pyjs/jsonrpc/cherrypy/jsonrpc (cherrypy class //JSONRPCService//)
 
 \\
 == Writing your own JSON-RPC service for CherryPy
