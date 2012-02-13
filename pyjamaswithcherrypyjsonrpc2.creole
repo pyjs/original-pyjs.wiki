@@ -1,0 +1,11 @@
+= JSON-RPC with CherryPy
+
+Tested with:
+# CherryPy Version 3.2.2
+# Pyjams Version 0.8 (2012-2-12)
+# Arch-Linux
+
+
+
+
+TODO
