@@ -9,7 +9,7 @@ Tested with:
 
 \\
 == Notes
-Pyjams server-side stuff used for JSON-RPC is located here:
+Pyjamas server-side stuff used for JSON-RPC is located here:
 * [path to pyjamas]pyjs/jsonrpc
 
 The CherryPy related implementation is done with two files:
