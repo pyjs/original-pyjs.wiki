@@ -15,6 +15,7 @@ The CherryPy related implementation is done with two files:
 * [path to pyjams]pyjs/jsonrpc/{{{__}}}init{{{__}}}.py (base class //JSONRPCService//)
 * [path to pyjams]pyjs/jsonrpc/cherrypy/jsonrpc (cherrypy class //JSONRPCService//)
 
+\\
 == Writing your own JSON-RPC service for CherryPy
 You have to impelement a service class which is derived from cherrypy.jsonrpc.JSONRPCService.\\
 Doing like this your code may look as follows:
