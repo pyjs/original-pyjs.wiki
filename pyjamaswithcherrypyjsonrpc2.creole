@@ -12,7 +12,32 @@ Pyjams server-side stuff used for JSON-RPC is located here:
 * [path to pyjams]pyjs/jsonrpc
 
 The CherryPy related implementation is done with two files:
-* [path to pyjams]pyjs/jsonrpc/__init__.py (class JSONRPCService)
-* [path to pyjams]pyjs/jsonrpc/cherrypy/jsonrpc
+* [path to pyjams]pyjs/jsonrpc/{{{__}}}init{{{__}}}.py (//base// class JSONRPCService)
+* [path to pyjams]pyjs/jsonrpc/cherrypy/jsonrpc (//cherrypy specific class JSONRPCService)
+
+== Writing your own JSON-RPC service for CherryPy
+You have to impelement a service class which is derived from cherrypy.jsonrpc.JSONRPCService. Doing like this your code may look as follows:
+
+{{{
+import os
+from pyjs.jsonrpc.cherrypy.jsonrpc import JSONRPCService
 
 
+class JsonApplicationService(JSONRPCService):
+
+    def __init__(self, defaultPage='', loglevel=0, cherrylog=False):
+        JSONRPCService.__init__(self, defaultPage)
+        self.loglevel = loglevel
+        self.cherrylog = cherrylog
+        self.add_method(self.remotecall.__name__, self.remotecall)
+
+    def _log(self, s, level=-999):
+        if self.loglevel >= level:
+            nl = os.linesep if self.cherrylog else ""
+            print nl + ">>>", s
+
+    def remotecall(self, param):
+        self._log("remotecall called with %s" % param)
+        ret = param # echo
+        return ret
+}}}
