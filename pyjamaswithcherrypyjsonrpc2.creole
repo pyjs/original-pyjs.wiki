@@ -11,10 +11,6 @@ and an Arch Linux box.
 Pyjams server-side stuff used for JSON-RPC is located here:
 * [path to pyjams]pyjs/jsonrpc
 
-== Notes
-Pyjams server-side stuff used for JSON-RPC is located here:
-* [path to pyjams]pyjs/jsonrpc
-
 The CherryPy related implementation is done with two files:
 * [path to pyjams]pyjs/jsonrpc/__init__.py (class JSONRPCService)
 * [path to pyjams]pyjs/jsonrpc/cherrypy/jsonrpc
