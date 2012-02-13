@@ -1,11 +1,15 @@
 = JSON-RPC with CherryPy
 
+**Site is under construction**
+
 Tested with:
-# CherryPy Version 3.2.2
-# Pyjams Version 0.8 (2012-2-12)
-# Arch-Linux
+* CherryPy Version 3.2.2
+* Pyjams Version 0.8 (2012-2-12)
+and an Arch Linux box.
 
 
+== Notes
+Pyjams server-side stuff used for JSON-RPC is located here:
+* [path to pyjams]pyjs/jsonrpc
 
 
-TODO
