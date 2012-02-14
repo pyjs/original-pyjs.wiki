@@ -1,3 +1,5 @@
+//Note: now that I have actually used jsonrpclib and better understand it, these examples can make use of jsonrpclib + a flask jsonrpc lib based on a copy of flask xmlrpc//
+
 = Pyjamas + Flask
 
 //This example assumes that you already have <a href=" http://flask.pocoo.org/">Flask</a> installed
