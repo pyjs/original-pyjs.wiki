@@ -116,7 +116,7 @@ $ python2 server.py --cherrylog --verbose=3 50111
 
 You have the server running on localhost port 50111!
 
-=== Client side (Pyjamas of course :-))
+=== Pyjamas client side
 TODO
 
 
