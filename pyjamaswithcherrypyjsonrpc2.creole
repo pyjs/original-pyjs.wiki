@@ -100,7 +100,7 @@ if __name__ == "__main__":
 
 
 === Starting the CherryPy webserver
-You may put the codelines above in file (let's say server.py) and start your CherryPy server as follows:
+You may put the codelines above in a file (maybe server.py) and start your CherryPy server as follows:
 
 {{{
 $ python2 server.py --cherrylog --verbose=3 50111
