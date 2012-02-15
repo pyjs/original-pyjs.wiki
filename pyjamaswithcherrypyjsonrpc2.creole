@@ -1,7 +1,7 @@
 = JSON-RPC with CherryPy
 
 **Site is under construction**\\
-**and not yet verified (2012-2-14 rm)
+**And not yet verified (2012-02-15-rene)
 
 
 Tested with:
@@ -52,12 +52,12 @@ Once your service is ready you can apply it to CherryPy.\\
 Here's a possibility how you can do that.
 
 {{{
-
 import cherrypy
 import os
 from optparse import OptionParser
 
-import JsonApplicationService
+# Import your Service class (if it is in its own file)
+# from serviceclassfile import JsonApplicationService
 
 if __name__ == "__main__":
 
@@ -67,12 +67,8 @@ if __name__ == "__main__":
     parser = OptionParser()
     parser.add_option("--cherrylog", action="store_true", dest="cherrylog",
                       help="enable cherry server logging, default=disabled", default=False)
-    parser.add_option("-v", "--v", action="store_true", dest="verbose",
-                      help="verbose, default=disabled", default=False)
-    parser.add_option("--vv", action="store_true", dest="vverbose",
-                      help="more verbose, default=disabled", default=False)
-    parser.add_option("--vvv", action="store_true", dest="vvverbose",
-                      help="even more verbose, default=disabled", default=False)
+    parser.add_option("--verbose", action="store", type="int", dest="verbose", metavar="LEVEL",
+                      help="verbose level (0=silent), default=0", default=0)
 
     (options, args) = parser.parse_args()
     
@@ -83,30 +79,44 @@ if __name__ == "__main__":
         except:
             pass
 
-    if options.vvverbose:
-        loglevel = 3
-    elif options.vverbose:
-        loglevel = 2
-    elif options.verbose:
-        loglevel = 1
-    else:
-        loglevel = 0
-    
     defaultPage = "Main.html"
-    service = JsonApplicationService.JsonApplicationService(defaultPage,
-                                                            loglevel,
-                                                            options.cherrylog)
+    service = JsonApplicationService(defaultPage,
+                                     options.verbose,
+                                     options.cherrylog)
+
     configs = {"server.socket_host":host,
                "server.socket_port":int(port),
                "log.screen":options.cherrylog,
+               "tools.encode.on":True,
+               "tools.encode.encoding":"utf-8",
                "tools.staticdir.on": True,
                "tools.staticdir.dir": os.path.abspath(os.curdir),
     }
 
     cherrypy.quickstart(service, "/", {"global":configs})
-
 }}}
 
+//Please see the CherryPy website for the configs used above.//
 
+
+=== Starting the CherryPy webserver
+You may put the codelines above in file (let's say server.py) and start your CherryPy server as follows:
+
+{{{
+$ python2 server.py --cherrylog --verbose=3 50111
+[15/Feb/2012:07:39:52] ENGINE Listening for SIGHUP.
+[15/Feb/2012:07:39:52] ENGINE Listening for SIGTERM.
+[15/Feb/2012:07:39:52] ENGINE Listening for SIGUSR1.
+[15/Feb/2012:07:39:52] ENGINE Bus STARTING
+[15/Feb/2012:07:39:52] ENGINE Started monitor thread 'Autoreloader'.
+[15/Feb/2012:07:39:52] ENGINE Started monitor thread '_TimeoutMonitor'.
+[15/Feb/2012:07:39:52] ENGINE Serving on 127.0.0.1:50111
+[15/Feb/2012:07:39:52] ENGINE Bus STARTED
+}}}
+
+You have the server running on localhost port 50111!
+
+=== Client side (Pyjamas of course :-)
+TODO
 
 
