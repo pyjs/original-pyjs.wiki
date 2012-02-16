@@ -115,7 +115,7 @@ python2 services/JsonRpcServer.py --verbose=3 --cherrylog 50111
 [15/Feb/2012:07:39:52] ENGINE Bus STARTED
 }}}
 
-You have the server running on localhost port 50111!
+You have the server running on localhost port 50111.
 
 === JSON-RPC client side
 On the client side you have to do your pyjamas user interface as well as the JSON-RPC proxy service.
