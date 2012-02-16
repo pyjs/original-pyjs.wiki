@@ -23,7 +23,7 @@ The CherryPy related implementation is done with two files:
 You have to impelement a service class which is derived from cherrypy.jsonrpc.JSONRPCService.\\
 Doing like this your code may look as follows:
 
-//JsonRpcServer.py//
+//JsonRpcServer.py://
 {{{
 import os
 
@@ -51,7 +51,7 @@ class JsonApplicationService(JSONRPCService):
 Once your service is ready you can apply it to CherryPy.\\
 Here's a possibility how you can do that.
 
-//JsonRpcServer.py//
+//JsonRpcServer.py://
 {{{
 import cherrypy
 import os
@@ -120,7 +120,7 @@ You have the server running on localhost port 50111!
 === JSON-RPC client side
 On the client side you have to do your pyjamas user interface as well as the JSON-RPC proxy service.
 
-//JsonRpcClient.py//
+//JsonRpcClient.py://
 {{{
 from pyjamas.JSONService import JSONProxy
 from pyjamas.ui.Button import Button
@@ -193,7 +193,7 @@ class RemoteService(JSONProxy):
 The follwoing code was tested with the python-webkit-engine.
 Note, that the cherrypy server must be up and running.
 
-//Desktop.py//
+//Desktop.py://
 {{{
 import pyjd
 from JsonRpcClient import JsonRpcClient
@@ -210,7 +210,7 @@ if __name__ == '__main__':
     pyjd.run()
 }}}
 
-//Desktop.html//
+//Desktop.html://
 {{{
 <html>
     <head>
@@ -225,7 +225,7 @@ if __name__ == '__main__':
 === JSON-RPC client side in a browser
 Build the following code and start a browser at localhost:50111
 
-//Main.py//
+//Main.py://
 {{{
 import pyjd
 from JsonRpcClient import JsonRpcClient
@@ -242,7 +242,7 @@ if __name__ == '__main__':
     pyjd.run()
 }}}
 
-//index.html//
+//index.html://
 {{{
 <!DOCTYPE HTML>
 <html>
@@ -262,6 +262,29 @@ if __name__ == '__main__':
 === Putting  all together
 
 ==== Files
+{{{
+  YOURDIR/JsonRpcCLient.py
+  YOURDIR/Desktop.py
+  YOURDIR/Main.py
+  YOURDIR/public/index.html
+  YOURDIR/public/Desktop.html
+  YOURDIR/public/services/JsonRpcServer.html
+}}}
 
+==== Build
+In YOURDIR do
+PATH_TO_PYJAMAS/bin/pyjsbuild --cache-buster --no-compile-inplace Main
 
+==== Start the server
+In YOURDIR do
+cd output
+python2 services/JsonRpcServer.py --verbose=3 50111
 
+==== Start Pyjamas Desktop
+In YOURDIR do
+PATH_TO_PYJAMAS/bin/pyjd MainDesktop.py
+
+==== Start web application
+Open a browser at localhost:50111
+
+= Enjoy Pyjamas!
