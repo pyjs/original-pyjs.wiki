@@ -23,8 +23,8 @@ The CherryPy related implementation is done with two files:
 You have to impelement a service class which is derived from cherrypy.jsonrpc.JSONRPCService.\\
 Doing like this your code may look as follows:
 
+//JsonRpcServer.py//
 {{{
-// JsonRpcServer.py //
 import os
 
 class JsonApplicationService(JSONRPCService):
@@ -51,8 +51,8 @@ class JsonApplicationService(JSONRPCService):
 Once your service is ready you can apply it to CherryPy.\\
 Here's a possibility how you can do that.
 
+//JsonRpcServer.py//
 {{{
-// JsonRpcServer.py //
 import cherrypy
 import os
 from optparse import OptionParser
@@ -120,8 +120,8 @@ You have the server running on localhost port 50111!
 === JSON-RPC client side
 On the client side you have to do your pyjamas user interface as well as the JSON-RPC proxy service.
 
+//JsonRpcClient.py//
 {{{
-// JsonRpcClient.py //
 from pyjamas.JSONService import JSONProxy
 from pyjamas.ui.Button import Button
 from pyjamas.ui.HTML import HTML
@@ -193,8 +193,8 @@ class RemoteService(JSONProxy):
 The follwoing code was tested with the python-webkit-engine.
 Note, that the cherrypy server must be up and running.
 
+//Desktop.py//
 {{{
-// Desktop.py //
 import pyjd
 from JsonRpcClient import JsonRpcClient
 
@@ -210,11 +210,23 @@ if __name__ == '__main__':
     pyjd.run()
 }}}
 
+//Desktop.html//
+{{{
+<html>
+    <head>
+        <title>CherryPY JSON-RPC Client</title>
+    </head>
+    <body bgcolor="white">
+        <script src="bootstrap.js" type="text/javascript"></script>
+    </body>
+</html>
+}}}
+
 === JSON-RPC client side in a browser
 Build the following code and start a browser at localhost:50111
 
+//Main.py//
 {{{
-// Main.py //
 import pyjd
 from JsonRpcClient import JsonRpcClient
 
@@ -228,6 +240,23 @@ if __name__ == '__main__':
     app = JsonRpcClient()
     app.onModuleLoad()
     pyjd.run()
+}}}
+
+//index.html//
+{{{
+<!DOCTYPE HTML>
+<html>
+    <head>
+	    <meta name="pygwt:module" content="Main">
+	    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <title>CherryPY JSON-RPC Client</title>
+    </head>
+    <body>
+        <script src="bootstrap.js" type="text/javascript"></script>
+		<iframe id='__pygwt_historyFrame'
+            style='width:0;height:0;border:0;display:none;'></iframe>
+    </body>
+</html>
 }}}
 
 === Putting  all together
