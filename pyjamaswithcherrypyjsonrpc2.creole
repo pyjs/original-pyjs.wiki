@@ -25,6 +25,8 @@ Doing like this your code may look as follows:
 
 {{{
 import os
+
+from optparse import OptionParser
 from pyjs.jsonrpc.cherrypy.jsonrpc import JSONRPCService
 
 class JsonApplicationService(JSONRPCService):
@@ -79,7 +81,7 @@ if __name__ == "__main__":
         except:
             pass
 
-    defaultPage = "Main.html"
+    defaultPage = "index.html"
     service = JsonApplicationService(defaultPage,
                                      options.verbose,
                                      options.cherrylog)
@@ -89,8 +91,8 @@ if __name__ == "__main__":
                "log.screen":options.cherrylog,
                "tools.encode.on":True,
                "tools.encode.encoding":"utf-8",
-               "tools.staticdir.on":True,
-               "tools.staticdir.dir":os.path.abspath(os.curdir),
+               "tools.staticdir.on": True,
+               "tools.staticdir.dir": os.path.abspath(os.curdir),
     }
 
     cherrypy.quickstart(service, "/", {"global":configs})
@@ -103,7 +105,7 @@ if __name__ == "__main__":
 You may put the codelines above in a file (maybe server.py) and start your CherryPy server as follows:
 
 {{{
-$ python2 server.py --cherrylog --verbose=3 50111
+python2 services/JsonRpcServer.py --verbose=3 50111
 [15/Feb/2012:07:39:52] ENGINE Listening for SIGHUP.
 [15/Feb/2012:07:39:52] ENGINE Listening for SIGTERM.
 [15/Feb/2012:07:39:52] ENGINE Listening for SIGUSR1.
@@ -116,7 +118,119 @@ $ python2 server.py --cherrylog --verbose=3 50111
 
 You have the server running on localhost port 50111!
 
-=== Pyjamas client side
-TODO
+=== JSON-RPC client side
+On the client side you have to do your pyjamas user interface as well as the JSON-RPC proxy service.
+
+{{{
+from pyjamas.JSONService import JSONProxy
+from pyjamas.ui.Button import Button
+from pyjamas.ui.HTML import HTML
+from pyjamas.ui.HorizontalPanel import HorizontalPanel
+from pyjamas.ui.Label import Label
+from pyjamas.ui.RootPanel import RootPanel
+from pyjamas.ui.TextBox import TextBox
+from pyjamas.ui.VerticalPanel import VerticalPanel
+
+# If your server uses pyjs.jsonrpc.cherrypy.jsonrpc
+# your proxy url MUST be like that
+PROXYURL = "services"
+
+class JsonRpcClient:
+
+    def onModuleLoad(self):
+        remotemethods = ["remotecall"]
+        self.remote = RemoteService(PROXYURL, remotemethods)
+        self.status = Label(Text="Ready, waiting for input...")
+        self.textbox = TextBox(Width=400)
+        self.buttonClear = Button("Clear", self)
+        self.buttonRemotecall = Button("Send to CherryPy JSON-RSP Server", self)
+        panel = VerticalPanel(Spacing=20)
+        panel.add(HTML("<h2>CherryPy JSON-RPC Client</h2>"))
+        panel.add(self.status)
+        panel.add(self.textbox)
+        hp = HorizontalPanel()
+        hp.add(self.buttonRemotecall)
+        hp.add(self.buttonClear)
+        panel.add(hp)
+        RootPanel().add(panel)
+
+    def onClick(self, sender):
+        if sender == self.buttonClear:
+            self.status.setText("Ready, waiting for input...")
+            self.textbox.setText("")
+        elif sender == self.buttonRemotecall:
+            self.status.setText("Waiting remote response...")
+            text = self.textbox.getText()
+            id = self.remote.remotecall(text, self)
+
+    def onRemoteResponse(self, response, request_info):
+        self.status.setText("Remote response: %s" % response)
+
+    def onRemoteError(self, code, errobj, request_info):
+        # onRemoteError gets the HTTP error code or 0 and
+        # errobj is an jsonrpc 2.0 error dict:
+        #     {
+        #       'code': jsonrpc-error-code (integer) ,
+        #       'message': jsonrpc-error-message (string) ,
+        #       'data' : extra-error-data
+        #     }
+        message = errobj['message']
+        if code != 0:
+            self.status.setText("HTTP error %d: %s" % (code, message))
+        else:
+            code = errobj['code']
+            self.status.setText("JSONRPC Error %s: %s" % (code, message))
+
+
+class RemoteService(JSONProxy):
+    def __init__(self, url, methods):
+        JSONProxy.__init__(self, url, methods)
+}}}
+
+
+=== JSON-RPC client side with Pyjamas desktop
+
+The follwoing code was tested with the python-webkit-engine.
+Note, that the cherrypy server must be up and running.
+
+{{{
+import pyjd
+from JsonRpcClient import JsonRpcClient
+
+if __name__ == '__main__':
+    
+    HOST = "http://127.0.0.1"
+    SERVERPORT = 50111
+    
+    pyjd.setup("%s:%d/Desktop.html" % (HOST, SERVERPORT))
+
+    app = JsonRpcClient()
+    app.onModuleLoad()
+    pyjd.run()
+}}}
+
+=== JSON-RPC client side in a browser
+Build the following code and start a browser at localhost:50111
+
+{{{
+import pyjd
+from JsonRpcClient import JsonRpcClient
+
+if __name__ == '__main__':
+    
+    HOST = "http://127.0.0.1"
+    SERVERPORT = 50111
+    
+    pyjd.setup("%s:%d/index.html" % (HOST, SERVERPORT))
+
+    app = JsonRpcClient()
+    app.onModuleLoad()
+    pyjd.run()
+}}}
+
+=== Putting  all together
+
+==== Files
+
 
 
