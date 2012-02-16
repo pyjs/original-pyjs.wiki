@@ -24,14 +24,12 @@ You have to impelement a service class which is derived from cherrypy.jsonrpc.JS
 Doing like this your code may look as follows:
 
 {{{
+// JsonRpcServer.py //
 import os
-
-from optparse import OptionParser
-from pyjs.jsonrpc.cherrypy.jsonrpc import JSONRPCService
 
 class JsonApplicationService(JSONRPCService):
 
-    def __init__(self, defaultPage='', loglevel=0, cherrylog=False):
+    def __init__(self, defaultPage, loglevel=0, cherrylog=False):
         JSONRPCService.__init__(self, defaultPage)
         self.loglevel = loglevel
         self.cherrylog = cherrylog
@@ -54,6 +52,7 @@ Once your service is ready you can apply it to CherryPy.\\
 Here's a possibility how you can do that.
 
 {{{
+// JsonRpcServer.py //
 import cherrypy
 import os
 from optparse import OptionParser
@@ -122,6 +121,7 @@ You have the server running on localhost port 50111!
 On the client side you have to do your pyjamas user interface as well as the JSON-RPC proxy service.
 
 {{{
+// JsonRpcClient.py //
 from pyjamas.JSONService import JSONProxy
 from pyjamas.ui.Button import Button
 from pyjamas.ui.HTML import HTML
@@ -194,6 +194,7 @@ The follwoing code was tested with the python-webkit-engine.
 Note, that the cherrypy server must be up and running.
 
 {{{
+// Desktop.py //
 import pyjd
 from JsonRpcClient import JsonRpcClient
 
@@ -213,6 +214,7 @@ if __name__ == '__main__':
 Build the following code and start a browser at localhost:50111
 
 {{{
+// Main.py //
 import pyjd
 from JsonRpcClient import JsonRpcClient
 
