@@ -278,7 +278,7 @@ In YOURDIR do\\
 
 ==== Start Pyjamas Desktop:
 In YOURDIR do\\
-{{{PATH_TO_PYJAMAS/bin/pyjd MainDesktop.py}}}
+{{{PATH_TO_PYJAMAS/bin/pyjd Desktop.py}}}
 
 ==== Start web application:
 Open a browser at localhost:50111
