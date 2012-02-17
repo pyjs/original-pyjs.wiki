@@ -199,9 +199,7 @@ if __name__ == '__main__':
     
     HOST = "http://127.0.0.1"
     SERVERPORT = 50111
-    
     pyjd.setup("%s:%d/Desktop.html" % (HOST, SERVERPORT))
-
     app = JsonRpcClient()
     app.onModuleLoad()
     pyjd.run()
@@ -229,11 +227,9 @@ from JsonRpcClient import JsonRpcClient
 
 if __name__ == "__main__":
     
-    HOST = "http://127.0.0.1"
-    SERVERPORT = 50111
-    
-    pyjd.setup("%s:%d/index.html" % (HOST, SERVERPORT))
-
+    # HOST = "http://127.0.0.1"
+    # SERVERPORT = 50111
+    # pyjd.setup("%s:%d/index.html" % (HOST, SERVERPORT))
     app = JsonRpcClient()
     app.onModuleLoad()
     pyjd.run()
