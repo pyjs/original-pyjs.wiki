@@ -268,16 +268,16 @@ if __name__ == '__main__':
 }}}
 
 ==== Build:
-In YOURDIR do
+In YOURDIR do\\
 {{{PATH_TO_PYJAMAS/bin/pyjsbuild --cache-buster --no-compile-inplace Main}}}
 
 ==== Start the server:
-In YOURDIR do
-cd output
+In YOURDIR do\\
+cd output\\
 {{{python2 services/JsonRpcServer.py --verbose=3 50111}}}
 
 ==== Start Pyjamas Desktop:
-In YOURDIR do
+In YOURDIR do\\
 {{{PATH_TO_PYJAMAS/bin/pyjd MainDesktop.py}}}
 
 ==== Start web application:
