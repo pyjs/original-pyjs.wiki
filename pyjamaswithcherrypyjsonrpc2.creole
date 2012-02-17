@@ -273,8 +273,8 @@ In YOURDIR do\\
 
 ==== Start the server:
 In YOURDIR do\\
-cd output\\
-{{{python2 services/JsonRpcServer.py --verbose=3 50111}}}
+{{{cd output
+python2 services/JsonRpcServer.py --verbose=3 50111}}}
 
 ==== Start Pyjamas Desktop:
 In YOURDIR do\\
