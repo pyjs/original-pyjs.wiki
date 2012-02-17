@@ -227,7 +227,7 @@ Build the following code and start a browser at localhost:50111
 import pyjd
 from JsonRpcClient import JsonRpcClient
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     
     HOST = "http://127.0.0.1"
     SERVERPORT = 50111
