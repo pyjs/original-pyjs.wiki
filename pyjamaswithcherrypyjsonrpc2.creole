@@ -98,7 +98,7 @@ if __name__ == "__main__":
 
 
 === Starting the CherryPy webserver
-You may put the codelines above in a file (maybe server.py) and start your CherryPy server as follows:
+You may put the codelines above in a file (maybe JsonRpcServer.py) and start your CherryPy server as follows:
 
 {{{
 python2 services/JsonRpcServer.py --verbose=3 --cherrylog 50111
