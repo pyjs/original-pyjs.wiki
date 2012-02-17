@@ -22,6 +22,7 @@ Doing like this your code may look as follows:
 //JsonRpcServer.py://
 {{{
 import os
+from pyjs.jsonrpc.cherrypy.jsonrpc import JSONRPCService
 
 class JsonApplicationService(JSONRPCService):
 
