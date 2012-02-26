@@ -29,6 +29,7 @@ If you create a new page, please place the link in this table of contents.
 === Pyjamas Cookbook (Use pyjamas with) ===
 [[bobo (web app framework)|pyjamaswithbobo]]
 | [[cherryPy (minimalist OO framework) |pyjamaswithcherrypyjsonrpc]]
+| [[cherryPy (alternative approach) |pyjamaswithcherrypyjsonrpc2]]
 | [[django|pyjamaswithdjangojsonrpc]] and [[django forms|pyjamaswithdjangoformsjsonrpc]]
 | [[flask (or other pocoo projects) |pyjamaswithpocoo]]
 | [[Google app engine|pyjamaswithgoogleappengine]]
