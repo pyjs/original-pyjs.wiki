@@ -7,6 +7,7 @@ The main pyjamas site is at: http://pyjs.org
 | [[on Windows (and Pyjamas Desktop)|installingpyjamasandpyjamasdesktopforwindows]] 
 | [[on Ubuntu|pyjamasubuntu]]
 | [[Pyjamas Desktop on Ubuntu with WebKit|pyjamasubuntuwebkitgtk]]
+| [[Pyjamas Desktop on Mac OS X with WebKitGTK+(work in progress)|pyjamasmaxosxwebkitgtk]]
 | Use Eclipse with Pyjamas: [[guide 1|pydev eclipse pyjsbuild]], [[guide 2|usingeclipsewithpyjamas]]
 
 ===  Use this wiki ===
