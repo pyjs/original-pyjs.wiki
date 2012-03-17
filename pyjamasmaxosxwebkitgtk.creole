@@ -29,4 +29,55 @@ At the present, the pywebkitgtk I built on Mac OS 10.6.8 is not respecting the l
 
 === WebKit GTK+ Dependencies
 
-I am using [[http://mxcl.github.com/homebrew/|homebrew]]
+I am using <a href=http://mxcl.github.com/homebrew/>homebrew</a> to install additional packages on Mac OS X.  Unfortunately, with my crappy memory and note taking, I don't recall exactly what I did (doh!) with respect to the build tools.  Apple nicely has a very ancient version of autotools as part of xcode, and I think I needed to use the autotools from homebrew (otherwise there is some error about Hilton UI).
+
+I will list all of the dependencies linked in (for laziness' sake), but if you brew gst-plugins-base and libsoup you will probably have everything you need (except for automake, autoconf, and libtool).
+ *       /usr/lib/libSystem.B.dylib
+ *       /System/Library/Frameworks/Python.framework/Versions/2.6/Python
+ *       /usr/local/lib/libenchant.1.dylib
+ *       /usr/local/lib/libgailutil.18.dylib
+ *       /usr/local/lib/libgstapp-0.10.0.dylib
+ *       /usr/local/lib/libgstinterfaces-0.10.0.dylib
+ *       /usr/local/lib/libgstpbutils-0.10.0.dylib
+ *       /usr/local/lib/libgstvideo-0.10.0.dylib
+ *       /usr/local/lib/libgstbase-0.10.0.dylib
+ *       /usr/local/lib/libgstreamer-0.10.0.dylib
+ *       /usr/local/lib/libjpeg.8.dylib
+ *       /usr/lib/libxslt.1.dylib
+ *       /usr/lib/libz.1.dylib
+ *       /usr/lib/libxml2.2.dylib
+ *       /usr/X11/lib/libpng12.0.dylib
+ *       /usr/local/lib/libsqlite3.0.8.6.dylib
+ *       /usr/lib/libicucore.A.dylib
+ *       /usr/X11/lib/libXt.6.dylib
+ *       /usr/X11/lib/libX11.6.dylib
+ *       /usr/X11/lib/libSM.6.dylib
+ *       /usr/X11/lib/libICE.6.dylib
+ *       /usr/local/lib/libsoup-2.4.1.dylib
+ *       /usr/local/lib/libgtk-x11-2.0.0.dylib
+ *       /usr/local/lib/libgdk-x11-2.0.0.dylib
+ *       /usr/local/Cellar/atk/2.2.0/lib/libatk-1.0.0.dylib
+ *       /usr/local/Cellar/glib/2.30.2/lib/libgio-2.0.0.dylib
+ *       /usr/local/lib/libpangoft2-1.0.0.dylib
+ *       /usr/local/lib/libpangocairo-1.0.0.dylib
+ *       /usr/local/Cellar/gdk-pixbuf/2.24.1
+ *       /lib/libgdk_pixbuf-2.0.0.dylib
+ *       /usr/X11/lib/libcairo.2.dylib
+ *       /usr/local/lib/libpango-1.0.0.dylib
+ *       /usr/X11/lib/libfreetype.6.dylib
+ *       /usr/X11/lib/libfontconfig.1.dylib
+ *       /usr/local/Cellar/glib/2.30.2/lib/libgobject-2.0.0.dylib
+ *       /usr/local/Cellar/glib/2.30.2/lib/libgmodule-2.0.0.dylib
+ *       /usr/local/Cellar/glib/2.30.2/lib/libgthread-2.0.0.dylib        
+ *       /usr/local/Cellar/glib/2.30.2/lib/libglib-2.0.0.dylib
+ *       /usr/local/Cellar/gettext/0.18.1.1/lib/libintl.8.dylib 
+
+After you brew automake, autoconf, and libtool you may need to manual link each package using "brew link <package>".
+
+Also, some of the packages have issues if they are installed (linked) in /usr/local/*, and they are installed as "keg-only".  Therefore I had the following lines in a script that I used to build webkit (yes, I had something peculiar with pygtk+ include paths, didn't debug the issue).
+* export PYGTK_CFLAGS="-I/usr/local/Cellar/pygtk/2.24.0/include/pygtk-2.0 -I/usr/local/Cellar/pygobject/2.28.6/include/pygtk-2.0"
+* export PKG_CONFIG_PATH=/usr/local/Cellar/gstreamer/0.10.35/lib/pkgconfig:/usr/local/Cellar/pygobject/2.28.6/lib/pkgconfig:/usr/local/Cellar/pygtk/2.24.0/lib/pkgconfig
+* export PATH=$PATH:/usr/local/Cellar/gettext/0.18.1.1/bin/
+* ../autogen.sh
+* ../configure --prefix=/where/to/install/pywebkitgtk
+* make install
