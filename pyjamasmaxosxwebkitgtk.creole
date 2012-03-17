@@ -1,0 +1,29 @@
+== Pyjamas Desktop on Mac OS X using pywebkitgtk
+
+=== Darwin Issues
+
+There are 3 main issues to address:
+* A few incorrect header files are used due to my MacBook Pro's (MBP) hard drive being formatted as a case insensitive filesystem (thanks, Apple).
+* The webkit way of generating an UUID depends on the OS, and for Darwin, this requires a WebKit implementation of a CF (Core Foundation) String class constructor (I tried including the system's CFString header and CoreFoundation Framework, but that didn't have the desired constructor).
+* As with some other platforms, there is an issue with undefining the system's ascii functions such as isascii(), toupper(), tolower(), etc.  The reason is the GTK+ platform makes use of C++'s STL algorithms header, and on my system (deep in the bowels of algorithm) isascii() is required by an include about 7 levels in the include tree below the algorithm header.  I chose to not include the header that undefined the locale specific character functions, another fix is to instead undefine _DONT_USE_CTYPE_INLINE_.  I don't know the side effects of undefining _DONT_USE_CTYPE_INLINE_, but undefining _DONT_USE_CTYPE_INLINE_ does adjust /usr/include/xlocale/_ctype.h so that isascii(), toupper(), and tolower() are no longer used.
+
+A lesser issue is that (on Darwin, at least) one of the NSplugin tests uses QuickDraw which is no longer supported by Apple.
+
+==== The git patch
+
+The git patch cannot be posted here as the creole parser doesn't respect the {{{ }}} way of escaping wiki markup.
+
+==== The final issue 
+
+At the present, the pywebkitgtk I built on Mac OS 10.6.8 is not respecting the loading of the small HTML file that is generally loaded as one of the first steps of setting up pyjd.  I have been using gdb to try to understand what is going wrong, but haven't found the exact cause yet (for some reason the WebKitCore FrameLoader or DocLoader doesn't like either the url or the html file itself -- I haven't gotten far enough to see where the failure is, but given that the html text is shown in the pyjd window, I am assuming that the url is "ok").  Note: gdb can be used in the following manner:
+
+* run bin/pyjd without arguments
+* get the bin/pyjd process's pid
+* start gdb and attach to that pid
+* at the bin/pyjd prompt type the function used to load the html file, but don't execute it (don't hit return)
+* interrupt gdb (^C)
+* set one or more breakpoints
+* type continue at the gdb prompt
+* in the bin/pyjd prompt execute the command (enter/return)
+* step through the code
+
