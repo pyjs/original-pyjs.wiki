@@ -29,7 +29,7 @@ At the present, the pywebkitgtk I built on Mac OS 10.6.8 is not respecting the l
 
 === WebKit GTK+ Dependencies
 
-I am using <a href=http://mxcl.github.com/homebrew/>homebrew</a> to install additional packages on Mac OS X.  Unfortunately, with my crappy memory and note taking, I don't recall exactly what I did (doh!) with respect to the build tools.  Apple nicely has a very ancient version of autotools as part of xcode, and I think I needed to use the autotools from homebrew (otherwise there is some error about Hilton UI).
+<a href=http://mxcl.github.com/homebrew/>Homebrew</a> is a package manager that can be used to install additional packages on Mac OS X.  Unfortunately, with my crappy memory and note taking, I don't recall exactly what I did (doh!) with respect to the build tools.  Apple nicely has a very ancient version of autotools as part of xcode, and one needs to use a newer version of the tools (otherwise there is some error about Hilton UI).
 
 I will list all of the dependencies linked in (for laziness' sake), but if you brew gst-plugins-base and libsoup you will probably have everything you need (except for automake, autoconf, and libtool).
  *       /usr/lib/libSystem.B.dylib
