@@ -27,3 +27,6 @@ At the present, the pywebkitgtk I built on Mac OS 10.6.8 is not respecting the l
 * in the bin/pyjd prompt execute the command (enter/return)
 * step through the code
 
+=== WebKit GTK+ Dependencies
+
+I am using [[http://mxcl.github.com/homebrew/|homebrew]]
