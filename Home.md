@@ -3,9 +3,9 @@ Welcome to the pyjs.github.com wiki!
 Rough sketch of what the future holds for pyjs:
 
 * Split project up into several bite sized sub-projects, such as:
- * Python to JavaScript
-  * Compiler
-  * Python Standard Library
+ * Python to JavaScript:
+   * Compiler
+   * Python Standard Library
  * GWT Port
  * PYJD - WebKit/GObject
  * PYJD - WebKit/Mac
