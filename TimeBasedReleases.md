@@ -4,23 +4,23 @@ Pyjs releases on a time based cycle, rather than a feature driven one. Releases 
 
 <table>
     <tr>
-        <th>Month</th>
+        <th>Release Day</th>
         <th>Version</th>
     </tr>
     <tr>
-        <td>March</td>
+        <td>March 1st</td>
         <td>X.03</td>
     </tr>
     <tr>
-        <td>June</td>
+        <td>June 1st</td>
         <td>X.06</td>
     </tr>
     <tr>
-        <td>September</td>
+        <td>September 1st</td>
         <td>X.09</td>
     </tr>
     <tr>
-        <td>December</td>
+        <td>December 1st</td>
         <td>(X+1).00</td>
     </tr>
 </table>
