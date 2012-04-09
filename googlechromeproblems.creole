@@ -1,0 +1,5 @@
+google chrome doesn't permit access to file:// by default.  you therefore have to enable a command-line option to switch on access.  symptoms are that absolutely no application "works" but when viewing pyjamas applications on the internet (via http://) they work perfectly.
+
+http://peter.sh/experiments/chromium-command-line-switches/
+
+--allow-file-access-from-files
