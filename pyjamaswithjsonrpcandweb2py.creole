@@ -1,4 +1,4 @@
-#How to use JSONRPC in Web2Py, with Pyjamas
+=How to use JSONRPC in Web2Py, with Pyjamas=
 
 
 http://web2py.com/books/default/chapter/29/10#JSONRPC-and-Pyjamas
