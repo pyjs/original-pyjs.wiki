@@ -38,7 +38,7 @@ http://code.google.com/p/tortoisegit/downloads/detail?name=TortoiseGit-1.5.8.0-3
   C. Create a directory C:\Pyjamas\
   D. Open an explorer window, and navigate to the C:\ drive.
   E. Right click on the Pyjamas directory and select Git Clone.
-  F. Enter the URL: git://pyjs.org/git/pyjamas.git
+  F. Enter the URL: https://github.com/pyjs/pyjs.git
      The code will download after hitting OK
   G. After this point, wherever C:\Pyjamas\v6 replace it with C:\Pyjamas\pyjamas\
 4. Install comtypes 0.6.1.

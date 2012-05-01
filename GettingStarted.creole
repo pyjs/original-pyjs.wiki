@@ -5,7 +5,7 @@ Pyjamas is slightly different from traditional Web development: it's more like D
 == Just a quick getting started with Pyjamas ==
 
 # Get the source either the git (preferred) or snapshot. 
-#* Git: <code>git clone {{{git://pyjs.org/git/pyjamas.git}}}</code>
+#* Git: <code>git clone {{{https://github.com/pyjs/pyjs.git}}}</code>
 #* <a href="http://pyjamas.git.sourceforge.net/git/gitweb.cgi?p=pyjamas/pyjamas;a=snapshot;h=HEAD;sf=tgz">Snapshot</a>
 # Read the <a href="http://pyjamas.git.sourceforge.net/git/gitweb.cgi?p=pyjamas/pyjamas;a=blob_plain;f=README;hb=HEAD">README</a>/<a href="http://pyjamas.git.sourceforge.net/git/gitweb.cgi?p=pyjamas/pyjamas;a=blob_plain;f=INSTALL.txt;hb=HEAD">INSTALL.txt</a>, which comes basically down to:
 #* <code>cd &lt;pyjamas directory&gt;</code>

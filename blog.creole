@@ -1,5 +1,0 @@
-To create a blog, see [[developerbloghowto]].
- 
-== List of developers and users ==
- 
-[[!map pages="blog/* and ! blog/*/*"]]

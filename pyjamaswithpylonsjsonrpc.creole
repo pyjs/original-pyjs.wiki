@@ -224,7 +224,7 @@ Install pyjamas¶
 
 Use git or get a git snapshot:
 
-git clone git://pyjamas.git.sourceforge.net/gitroot/pyjamas/pyjamas
+git clone https://github.com/pyjs/pyjs.git
 
 or
 
@@ -380,7 +380,7 @@ Install pyjamas¶
 
 Use git or get a git snapshot:
 
-git clone git://pyjamas.git.sourceforge.net/gitroot/pyjamas/pyjamas
+git clone https://github.com/pyjs/pyjs.git
 
 or
 

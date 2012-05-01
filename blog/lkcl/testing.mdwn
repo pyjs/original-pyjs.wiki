@@ -1,1 +1,0 @@
-TODO: replace ikiwiki front-end with a pyjamas one and write some authentication in the process.

@@ -31,7 +31,7 @@ Commands lacking an //alt// letter are general and apply to all methods; else th
 == Get Pyjamas ==
 
 {{{
-[1  ]# git clone git://pyjs.org/git/pyjamas.git
+[1  ]# git clone https://github.com/pyjs/pyjs.git
 [2  ]# cd pyjamas
 [3b ]# git checkout --track -b foo origin/master
 [4b ]# git branch -d master

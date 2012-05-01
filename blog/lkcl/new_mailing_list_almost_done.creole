@@ -1,1 +1,0 @@
-ouch.  lots done today.  managed to delete pyjs.org apache config, had to recreate it.  had to create lists.pyjs.org due to conflicts with WSGI apache configs, i am _not_ going to try doing rewrite rules.  almost got lists.pyjs.org done: only need to do an email enable/disable feature and then i'm done: bye bye googlegroups.

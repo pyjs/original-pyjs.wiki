@@ -1,0 +1,63 @@
+= Welcome to the Pyjamas Wiki =
+
+The main pyjamas site is at: http://pyjs.org
+
+If you create a new page, please place the link in this table of contents.
+
+=== Installing pyjamas ===
+[[Getting Started|GettingStarted]] 
+| [[on Windows (and Pyjamas Desktop)|installingpyjamasandpyjamasdesktopforwindows]] 
+| [[on Ubuntu|pyjamasubuntu]]
+| [[Pyjamas Desktop on Ubuntu with WebKit|pyjamasubuntuwebkitgtk]]
+| [[Pyjamas Desktop on Mac OS X with WebKitGTK+(work in progress)|pyjamasmaxosxwebkitgtk]]
+| Use Eclipse with Pyjamas: [[guide 1|pydev_eclipse_pyjsbuild]], [[guide 2|usingeclipsewithpyjamas]]
+
+=== Learn how to use pyjamas ===
+[[Event Handling|eventhandlinghowto]]
+| [[Adjust your python code to work in pyjamas|migrationguide]]
+
+=== Good ideas when using Pyjamas ===
+[[Build your UI with a Model-View-Controller structure|modelviewcontroller]]
+| [[How to reset CSS values to sane defaults|csshellandhowtodealwithit]]
+| [[Handle Cross-site XMLHttpRequest with CORS |cross-site-xmlhttprequest-with-cors]]
+
+=== Pyjamas Cookbook (Use pyjamas with) ===
+[[bobo (web app framework)|pyjamaswithbobo]]
+| [[cherryPy (minimalist OO framework) |pyjamaswithcherrypyjsonrpc]]
+| [[cherryPy (alternative approach) |pyjamaswithcherrypyjsonrpc2]]
+| [[django|pyjamaswithdjangojsonrpc]] and [[django forms|pyjamaswithdjangoformsjsonrpc]]
+| [[flask (or other pocoo projects) |pyjamaswithpocoo]]
+| [[Google app engine|pyjamaswithgoogleappengine]]
+| [[Kay python framework|pyjamaswithkayframeworkjsonrpc]]
+| [[Mongrel 2 (app-oriented webserver)|pyjamasjsonrpcmongrel2]]
+| [[pylons|pyjamaswithpylonsjsonrpc]]
+| [[Pyramid|PyjamasWithJSONAndPyramid]]
+| [[python services using apache mod_python|pyjamaswithapachemodpythonjsonrpc]]
+| [[twisted (networking app engine)|pyjamaswithtwistedjsonrpc]]
+| [[web.py or Google App Engine|pyjamaswithwebpy]]
+| [[web2py|pyjamaswithjsonrpcandweb2py]]
+| [[webob (WSGI wrapper)|pyjamaswithwebopjsonrpc]]
+| [[WSGI|wsgi_json_rpcc]]
+
+
+=== Troubleshoot ===
+[[printing from pyjamas|printingfrompyjamas]]
+| [[mouseHandler bug on firefox|firefox_and_mouseHandler]]
+| [[using pyjamas in an existing project|integratingwithexistingprojects]]
+
+=== Pyjamas Development ===
+[[git how-to (for any and all users)|githowto]]
+| [[Interested in setting up a bounty?|bounties]]
+| [[Pyjama's Relation to Pyjama's desktop|pyjamasandpyjamasdesktop]]
+
+=== Special Projects ===
+==== Google Summer of Code ====
+[[gsoc2011]]
+| [[gsoc_2011_ideas]]
+| [[gsoc_2011_interpreter]]
+| [[gsoc_application_template]]
+
+== Notes ==
+For additional help, see the [Pyjamas project on Google Code](http://code.google.com/p/pyjamas/)
+
+For test edits, please use the [[Sandbox|sandbox-only-do-not-save-me-please]] (use preview-mode only! do not save).

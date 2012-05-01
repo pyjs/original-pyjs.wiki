@@ -1,5 +1,0 @@
-== redoing the pyjamas website ==
-
-i want the pyjamas web site to be a practical showcase, managing a project using its own technology.  i don't want pyjamas hosted on sourceforge, groups.google.com and code.google.com or anywhere which doesn't actually use pyjamas and python.  so, what do i do?  install ikiwiki :)
-
-but seriously: the plan is to create a pyjamas mailing list archive reader and run python-only mailing list software; create a pyjamas wiki editor and (if convenient!) run off the back of ikiwiki even if it means just using the git repository and the ikiwiki commit hooks; write a bugtracker etc. maybe even a git web tree and code browser in pyjamas, that would be truly horrendous.

@@ -1,3 +1,0 @@
-ok, as part of the series of transitions to python-based technology for pyjamas, i was looking to convert the wiki at some point.  it turns out that the moinmoin developers are here at europython2010, so i picked their brains and they helped me create a JSONRPC interface to moinmoin 2.0-dev.  with adding page create and page load, the job's pretty much done in 150 lines of code (hooray!).
-
-so the next thing is to add in git support, and then the existing wiki (ikiwiki) miight be convertible to a full pyjamas app (hooray!)

@@ -1,1 +1,0 @@
-see also http://code.google.com/p/pyjamas/wiki/ (some items remain there...)
