@@ -8,4 +8,4 @@ API docs missing/404
 
 List info pages
 
-~~ Archive browsing ~~ https://groups.google.com/group/pyjs-users
+~~Archive browsing~~ https://groups.google.com/group/pyjs-users
