@@ -2,6 +2,8 @@
  * Drop support for deprecated browsers.
  * Organize project structure to follow standard Python project practices and other best practices.
  * Use automated processes to cleanup python source to follow a single style guide.
+* Redesign the webpage:
+ * Make examples more prominent
 * Split project up into several bite sized sub-projects, such as:
  * Python to JavaScript Compiler and Standard Library
  * GWT Port
