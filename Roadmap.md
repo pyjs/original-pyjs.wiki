@@ -10,5 +10,7 @@
  * PYJD - WebKit/GObject
  * PYJD - WebKit/Mac
  * PYJD - IE/COM
-* Improve unit tests and code coverage. Run all tests upon every commit using integration server.
+* Continuous integration:
+ * Improve unit tests and code coverage. Run all tests upon every commit using integration server.
+ * Consider starting automation of front-end tests (Selenium; e.g. with the help of [Sauce Labs](http://saucelabs.com/)).
 * Rewriting any non-Apache Licensed code to fix current licensing incompatibilities. Ensuring that any future contributions are Apache Licensed.
