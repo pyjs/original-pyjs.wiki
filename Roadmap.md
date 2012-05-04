@@ -1,5 +1,3 @@
-Rough sketch of what the future holds for pyjs:
-
 * Cleanup repository:
  * Drop support for deprecated browsers.
  * Organize project structure to follow standard Python project practices and other best practices.
