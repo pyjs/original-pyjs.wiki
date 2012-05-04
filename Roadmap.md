@@ -1,5 +1,3 @@
-Welcome to the pyjs.github.com wiki!
-
 Rough sketch of what the future holds for pyjs:
 
 * Cleanup repository:
