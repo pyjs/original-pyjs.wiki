@@ -1,27 +1,27 @@
-= Welcome to the Pyjamas Wiki =
+= Welcome to the Pyjs Wiki =
 
-The main pyjamas site is at: http://pyjs.org
+The main pyjs site is at: http://pyjs.org
 
 If you create a new page, please place the link in this table of contents.
 
-=== Installing pyjamas ===
+=== Installing pyjs ===
 [[Getting Started|GettingStarted]] 
 | [[on Windows (and Pyjamas Desktop)|installingpyjamasandpyjamasdesktopforwindows]] 
 | [[on Ubuntu|pyjamasubuntu]]
 | [[Pyjamas Desktop on Ubuntu with WebKit|pyjamasubuntuwebkitgtk]]
 | [[Pyjamas Desktop on Mac OS X with WebKitGTK+(work in progress)|pyjamasmaxosxwebkitgtk]]
-| Use Eclipse with Pyjamas: [[guide 1|pydev_eclipse_pyjsbuild]], [[guide 2|usingeclipsewithpyjamas]]
+| Use Eclipse with Pyjs: [[guide 1|pydev_eclipse_pyjsbuild]], [[guide 2|usingeclipsewithpyjamas]]
 
-=== Learn how to use pyjamas ===
+=== Learn how to use pyjs ===
 [[Event Handling|eventhandlinghowto]]
 | [[Adjust your python code to work in pyjamas|migrationguide]]
 
-=== Good ideas when using Pyjamas ===
+=== Good ideas when using Pyjs ===
 [[Build your UI with a Model-View-Controller structure|modelviewcontroller]]
 | [[How to reset CSS values to sane defaults|csshellandhowtodealwithit]]
 | [[Handle Cross-site XMLHttpRequest with CORS |cross-site-xmlhttprequest-with-cors]]
 
-=== Pyjamas Cookbook (Use pyjamas with) ===
+=== Pyjs Cookbook (Use pyjs with) ===
 [[bobo (web app framework)|pyjamaswithbobo]]
 | [[cherryPy (minimalist OO framework) |pyjamaswithcherrypyjsonrpc]]
 | [[cherryPy (alternative approach) |pyjamaswithcherrypyjsonrpc2]]
@@ -56,8 +56,3 @@ If you create a new page, please place the link in this table of contents.
 | [[gsoc_2011_ideas]]
 | [[gsoc_2011_interpreter]]
 | [[gsoc_application_template]]
-
-== Notes ==
-For additional help, see the [Pyjamas project on Google Code](http://code.google.com/p/pyjamas/)
-
-For test edits, please use the [[Sandbox|sandbox-only-do-not-save-me-please]] (use preview-mode only! do not save).
