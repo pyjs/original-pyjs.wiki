@@ -1,3 +1,0 @@
-= Pyjamas =
-
-This is the Pyjamas Wiki.  Main site: [http://pyjs.org](http://pyjs.org)
