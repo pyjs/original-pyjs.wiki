@@ -54,7 +54,7 @@ Checkout the ``/examples/helloworld/`` helloworld example
 
 Look at it ``/examples/helloworld/output/Hello.html`` in the browser
 
-Look at the `source code <http://pyjamas.git.sourceforge.net/git/gitweb.cgi?p=pyjamas/pyjamas;a=blob_plain;f=examples/helloworld/Hello.py;hb=HEAD>`_
+Look at the `source code <https://github.com/pyjs/pyjs/blob/master/examples/helloworld/Hello.py>`_::
 
     from pyjamas import Window
     from pyjamas.ui import RootPanel, Button
