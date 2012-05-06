@@ -10,7 +10,7 @@ Get the source either the git (preferred) or `snapshot <http://pyjamas.git.sourc
 
     git clone https://github.com/pyjs/pyjs.git
 
-Read the `README <http://pyjamas.git.sourceforge.net/git/gitweb.cgi?p=pyjamas/pyjamas;a=blob_plain;f=README;hb=HEAD>`_ and `INSTALL.txt <http://pyjamas.git.sourceforge.net/git/gitweb.cgi?p=pyjamas/pyjamas;a=blob_plain;f=INSTALL.txt;hb=HEAD`_, which comes basically down to::
+Read the `README <https://github.com/pyjs/pyjs/blob/master/README.rst>`_ and `INSTALL.txt <https://github.com/pyjs/pyjs/blob/master/INSTALL.txt`_, which comes basically down to::
 
     cd <pyjamas directory>
     python bootstrap.py
@@ -30,7 +30,7 @@ Go to the examples::
 
     cd examples
 
-Read the `README <http://pyjamas.git.sourceforge.net/git/gitweb.cgi?p=pyjamas/pyjamas;a=blob_plain;f=examples/README;hb=HEAD>`_, which will lead you to do::
+Read the `README <https://github.com/pyjs/pyjs/blob/master/README.rst>`_, which will lead you to do::
 
     python .
 
