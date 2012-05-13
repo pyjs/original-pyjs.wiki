@@ -6,7 +6,7 @@ Pyjamas is slightly different from traditional Web development: it's more like D
 Just a quick getting started with Pyjamas
 =========================================
 
-Get the source either the git (preferred) or `snapshot <http://pyjamas.git.sourceforge.net/git/gitweb.cgi?p=pyjamas/pyjamas;a=snapshot;h=HEAD;sf=tgz>`_::
+Get the source either the git (preferred) or `snapshot <https://github.com/pyjs/pyjs/zipball/0.8>`_::
 
     git clone https://github.com/pyjs/pyjs.git
 
