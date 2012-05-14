@@ -1,22 +1,22 @@
-Re-organize existing code into the following directories:
+Re-organize existing code into the following directories::
 
-/pyjs/base
-/pyjs/base/lib - python lib emulation
-/pyjs/base/bin - pyjsbuild
-/pyjs/base/runtime - supporting artifacts added to your compiled javascript
-/pyjs/base/translator - python to javascript translator
-/pyjs/gwt - current gwt implementation
-/pyjs/gwt2 - place holder for gwt2 conversion
+  /pyjs/base
+  /pyjs/base/lib - python lib emulation
+  /pyjs/base/bin - pyjsbuild
+  /pyjs/base/runtime - supporting artifacts added to your compiled javascript
+  /pyjs/base/translator - python to javascript translator
+  /pyjs/gwt - current gwt implementation
+  /pyjs/gwt2 - place holder for gwt2 conversion
 
-/native/windows
-/native/linux
-/native/mac
+  /native/windows
+  /native/linux
+  /native/mac
 
-Eventually the above will get broken out into these repos:
+Eventually the above will get broken out into these repos::
 
-pyjs-base
-pyjs-gwt
-pyjs-gwt2
-native-window
-native-linux
-native-mac
+  pyjs-base
+  pyjs-gwt
+  pyjs-gwt2
+  native-window
+  native-linux
+  native-mac
