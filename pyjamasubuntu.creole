@@ -266,8 +266,6 @@ Other examples use the UI libraries.  For these, you also need to add the `libra
 
 == The Test Suite ==
 
-Continuing the saga with setting up everything that is needed for the test suite.  If you tried this yourself, you are probably very frustrated by now.  I feel you!  Repeat after me: This sucks wet goat farts!  Now back to business.
-
 === Getting boost::python ===
 
 Ha, it could be as simple as <pre>$ sudo apt-get install libboost-python1.38-dev</pre>
