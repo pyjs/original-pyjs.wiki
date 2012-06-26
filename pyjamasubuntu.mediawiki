@@ -6,17 +6,17 @@ This page explains how to install and run Pyjamas and Pyjamas Desktop with WebKi
 
 == Getting And Building Pyjamas ==
 
-<pre>$ git clone {{{https://github.com/pyjs/pyjs.git}}}</pre>
+<pre>$ git clone <code>https://github.com/pyjs/pyjs.git</code></pre>
 
-This should create a directory {{{`pyjamas/`}}} containing the current development source code.
+This should create a directory <code>`pyjamas/`</code> containing the current development source code.
 
-Run {{{bootstrap.py}}} to create the {{{'bin/'}}} directory, containing wrapper programs necessary to compile Pyjamas applications, and also to create the file {{{'pyjd/__init__.py'}}} for pyjamas-desktop integration.
+Run <code>bootstrap.py</code> to create the <code>'bin/'</code> directory, containing wrapper programs necessary to compile Pyjamas applications, and also to create the file <code>'pyjd/__init__.py'</code> for pyjamas-desktop integration.
 <pre>
 $ cd pyjamas
 pyjamas$ python bootstrap.py 
 </pre>
 
-It is useful to add the {{{'bin/'}}} directory to your `PATH` variable (and/or to {{{~/.bashrc}}}), for example:
+It is useful to add the <code>'bin/'</code> directory to your `PATH` variable (and/or to <code>~/.bashrc</code>), for example:
 
 <pre>
 pyjamas$ export PATH=`pwd`/bin:$PATH
@@ -31,15 +31,15 @@ pyjamas$ cd examples/helloworld/
 pyjamas/examples/helloworld$ python .
 </pre>
 
-This generates a directory {{{`public/`}}} containing {{{`Hello.html`}}} and a lot of other files and directories.
+This generates a directory <code>`public/`</code> containing <code>`Hello.html`</code> and a lot of other files and directories.
 
-Now you can open {{{'public/Hello.html'}}} in firefox:
+Now you can open <code>'public/Hello.html'</code> in firefox:
 
 <pre>
 pyjamas/examples/helloworld$ firefox public/Hello.html
 </pre>
 
-Now go back to the {{{`pyjamas/`}}} root directory for the next step.
+Now go back to the <code>`pyjamas/`</code> root directory for the next step.
 
 <pre>
 pyjamas/examples/helloworld$ cd ../..
@@ -66,7 +66,7 @@ See also: [[Pyjamas Desktop on Ubuntu with WebKit|pyjamasubuntuwebkitgtk]]
 (From suzan on the mailing list)
 
 <pre>
-git clone --depth 1 {{{git://git.savannah.gnu.org/pythonwebkit.git}}}
+git clone --depth 1 <code>git://git.savannah.gnu.org/pythonwebkit.git</code>
 cd pythonwebkit
 git checkout python_codegen
 cd ..
@@ -77,7 +77,7 @@ sudo apt-get install python-dev python-ply
 .# note: you only need this if your distro has libsoup version less than 2.29.90
 .# most linux distros now have at least libsoup 2.4, now.  so if you can
 .# do e.g. "apt-get install libsoup2.4-dev" instead, you can skip ahead...
-git clone {{{git://git.gnome.org/libsoup}}}
+git clone <code>git://git.gnome.org/libsoup</code>
 cd libsoup
 git checkout LIBSOUP_2_29_90
 
@@ -129,12 +129,12 @@ python
 .# and double-check that the library can find all its runtime libs.
 
 </pre>
-Create the {{{'pyjdrc'}}} file
+Create the <code>'pyjdrc'</code> file
 <pre>
-mkdir {{{~/.pyjd}}}
-vi {{{~/.pyjd/pyjdrc}}}
+mkdir <code>~/.pyjd</code>
+vi <code>~/.pyjd/pyjdrc</code>
 </pre>
-Save the following 2 lines in {{{~/.pyjd/pyjdrc}}}
+Save the following 2 lines in <code>~/.pyjd/pyjdrc</code>
 <pre>
 [gui]
 engine:pywebkitgtk
@@ -164,7 +164,7 @@ pyjamas/examples/helloworld$ python Hello.py
 Traceback (most recent call last):
   File "Hello.py", line 1, in <module>
     import pyjd # this is dummy in pyjs.
-  File "/home/marcus/projects/pyjamas/pyjamas/pyjd/{{{__init__}}}.py", line 36, in <module>
+  File "/home/marcus/projects/pyjamas/pyjamas/pyjd/<code>__init__</code>.py", line 36, in <module>
     from hula import *
   File "/home/marcus/projects/pyjamas/pyjamas/pyjd/hula.py", line 22, in <module>
     import hulahop
@@ -185,11 +185,11 @@ pyjamas/examples/helloworld$ python Hello.py
 Traceback (most recent call last):
   File "Hello.py", line 1, in <module>
     import pyjd # this is dummy in pyjs.
-  File "/home/marcus/projects/pyjamas/pyjamas/pyjd/{{{__init__}}}.py", line 36, in <module>
+  File "/home/marcus/projects/pyjamas/pyjamas/pyjd/<code>__init__</code>.py", line 36, in <module>
     from hula import *
   File "/home/marcus/projects/pyjamas/pyjamas/pyjd/hula.py", line 22, in <module>
     import hulahop
-  File "/usr/lib/python2.6/dist-packages/hulahop/{{{__init__}}}.py", line 29, in <module>
+  File "/usr/lib/python2.6/dist-packages/hulahop/<code>__init__</code>.py", line 29, in <module>
     from hulahop._hulahop import shutdown
 ImportError: libxul.so: cannot open shared object file: No such file or directory
 </pre>
@@ -211,11 +211,11 @@ $ python Hello.py
 Traceback (most recent call last):
   File "Hello.py", line 1, in <module>
     import pyjd # this is dummy in pyjs.
-  File "/home/marcus/projects/pyjamas/pyjamas/pyjd/{{{__init__}}}.py", line 36, in <module>
+  File "/home/marcus/projects/pyjamas/pyjamas/pyjd/<code>__init__</code>.py", line 36, in <module>
     from hula import *
   File "/home/marcus/projects/pyjamas/pyjamas/pyjd/hula.py", line 26, in <module>
     hulahop.startup(gecko_path)
-  File "/usr/lib/python2.6/dist-packages/hulahop/{{{__init__}}}.py", line 56, in startup
+  File "/usr/lib/python2.6/dist-packages/hulahop/<code>__init__</code>.py", line 56, in startup
     from xpcom import components
 ImportError: No module named xpcom
 </pre>
@@ -272,7 +272,7 @@ Ha, it could be as simple as <pre>$ sudo apt-get install libboost-python1.38-dev
 
 But if you followed the above you know what's coming.  If you build V8 and PyV8 eventually this breaks with:
 <pre>
-AttributeError: 'Boost.Python.StaticProperty' object attribute '{{{__doc__}}}' is read-only
+AttributeError: 'Boost.Python.StaticProperty' object attribute '<code>__doc__</code>' is read-only
 </pre>
 
 <p><a href="https://bugs.launchpad.net/ubuntu/+source/boost1.38/+bug/457688">Bug details</a></p>
