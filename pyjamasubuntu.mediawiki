@@ -28,7 +28,7 @@ A first test can be done now:
 
 <pre>
 pyjamas$ cd examples/helloworld/
-pyjamas/examples/helloworld$ ./build.sh Hello.py
+pyjamas/examples/helloworld$ python .
 </pre>
 
 This generates a directory {{{`output/`}}} containing {{{`Hello.html`}}} and a lot of other files and directories.
