@@ -31,12 +31,12 @@ pyjamas$ cd examples/helloworld/
 pyjamas/examples/helloworld$ python .
 </pre>
 
-This generates a directory {{{`output/`}}} containing {{{`Hello.html`}}} and a lot of other files and directories.
+This generates a directory {{{`public/`}}} containing {{{`Hello.html`}}} and a lot of other files and directories.
 
-Now you can open {{{'output/Hello.html'}}} in firefox:
+Now you can open {{{'public/Hello.html'}}} in firefox:
 
 <pre>
-pyjamas/examples/helloworld$ firefox output/Hello.html
+pyjamas/examples/helloworld$ firefox public/Hello.html
 </pre>
 
 Now go back to the {{{`pyjamas/`}}} root directory for the next step.
