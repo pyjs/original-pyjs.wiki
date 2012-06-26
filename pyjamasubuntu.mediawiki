@@ -6,7 +6,7 @@ This page explains how to install and run Pyjamas and Pyjamas Desktop with WebKi
 
 == Getting And Building Pyjamas ==
 
-<pre>$ git clone <code>https://github.com/pyjs/pyjs.git</code></pre>
+<pre>$ git clone https://github.com/pyjs/pyjs.git</pre>
 
 This should create a directory <code>`pyjamas/`</code> containing the current development source code.
 
