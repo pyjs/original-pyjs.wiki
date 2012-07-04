@@ -57,11 +57,20 @@ Notes
 Alternative jQuery Use
 ======================
 
+* Use `$wnd` to access the parent window, which is the scope where external libraries such as jQuery are accessible from
+* Use `@{{{myvar}}}}` to access Python variables in JavaScript code (i.e. in a JS(...) statement)
+
 ``` Python
 def jQuery():
     """Provide jQuery from parent window ($wnd is parent of iframe)"""
     JS("return $wnd.jQuery;")
 
-def bla():
-    jQuery()(slider.getElement()).slider(sliderOpts)
+class foo:
+    def bla(self):
+        ...
+        jQuery()(self.slider.getElement()).slider(sliderOpts)
+
+    def final_setup(self, selected = '"red", "green", "blue"'):
+        myid = str(self.myid)
+        JS('''parent.jQuery(@{{myid}}).select2({tags:[@{{selected}}]});''')
 ```
