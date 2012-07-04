@@ -39,6 +39,8 @@ If you create a new page, please place the link in this table of contents.
 | [[webob (WSGI wrapper)|pyjamaswithwebopjsonrpc]]
 | [[WSGI|wsgi_json_rpcc]]
 
+=== Including External Libraries ===
+| [[Calling-a-jQuery-component-from-Pyjs]]
 
 === Troubleshoot ===
 | [[printing from pyjamas|printingfrompyjamas]]
