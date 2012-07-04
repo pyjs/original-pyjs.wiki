@@ -58,7 +58,7 @@ Alternative jQuery Use
 ======================
 
 * Use `$wnd` to access the parent window, which is the scope where external libraries such as jQuery are accessible from
-* Use `@{{{myvar}}}}` to access Python variables in JavaScript code (i.e. in a JS(...) statement)
+* Use `@{{myvar}}` to access Python variables in JavaScript code (i.e. in a JS(...) statement)
 
 ``` Python
 def jQuery():
