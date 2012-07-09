@@ -17,7 +17,7 @@ Read the `README <https://github.com/pyjs/pyjs/blob/master/README.rst>`_ and `IN
 
 Install Pyjamas::
 
-    sudo python run_bootstrap_first_then_pyjd_setup.py install
+    sudo python run_bootstrap_first_then_setup.py install
 
 Install Pyjamas-Desktop::
 
