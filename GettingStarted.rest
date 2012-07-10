@@ -88,12 +88,12 @@ Learning Resources
 
 * `Pyjs API documentation <http://pyjs.org/api/>`_ (on the website)
 * `UI Hierarchy <http://pyjs.org/UIHierarchy.html>`_ documentation (on the website)
+* `Pyjs Examples <http://pyjs.org/examples>`_ (lots of show cases!)
+* `UI controls showcase 1 <http://pyjs.org/examples/Showcase.html>`_ (Showcase example)
+* `UI controls showcase 2 <http://pyjs.org/examples/Kitchensink.html>`_ (Kitchensink example)
+* `Pyjs Book <http://pyjs.org/book/Bookreader.html>`_ (bookreader application written in Pyjs)
 * ``/controls_tutorial.html`` - Writing Controls tutorial
 * ``/controls_tutorial02.html`` - Event Handling tutorial
-* `Pyjs examples <http://pyjs.org/examples>` (show cases)
-* `UI Controls showcase I <http://pyjs.org/examples/Showcase.html>`_
-* `UI Controls showcase II <http://pyjs.org/examples/Kitchensink.html>`_
-* `Pyjs Book <http://pyjs.org/book/Bookreader.html>`_ (bookreader application written in Pyjs)
 * ``/getting_started.html`` - Getting Started with Pyjs (Tutorial)
 
 [[!tag  howto tutorial]]
