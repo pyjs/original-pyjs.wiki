@@ -77,22 +77,23 @@ Play with the code on your local machine, use the ``build.sh`` script (or ``../.
 Troubleshooting
 ===============
 
-If you run into problems installing Pyjamas (read: if you can't get the example applications running due to import errors) see the following articles:
+If you run into problems installing Pyjs (read: if you can't get the example applications running due to import errors) see the following articles:
 
 * [[PyjamasUbuntu]] (if you run Ubuntu the XULrunner/hulahop dependencies may be broken)
-* [[PyjamasAndPyjamasDesktop]] (Pyjamas and Pyjamas-Desktop)
+* [[PyjamasAndPyjamasDesktop]] (Pyjs and Pyjs Desktop)
 * [[InstallingPyjamasAndPyjamasDesktopForWindows]] (specific for Windows users)
 
 Learning Resources
 ==================
 
 * `Pyjs API documentation <http://pyjs.org/api/>`_ (on the website)
-* ``/examples/kitchensink/output/KitchenSink.html`` - UI Controls showcase
-* ``/uiHierarchy.html`` - UI Hierarchy documentation
+* `UI Hierarchy <http://pyjs.org/UIHierarchy.html>`_ documentation (on the website)
 * ``/controls_tutorial.html`` - Writing Controls tutorial
 * ``/controls_tutorial02.html`` - Event Handling tutorial
-* Pyjamas examples (show cases), ``/showcase/Showcase.html`` //(defunct)//
-* ``/book/output/Bookreader.html#Getting%20Started`` - Pyjs Book
+* `Pyjs examples <http://pyjs.org/examples>` (show cases)
+* `UI Controls showcase I <http://pyjs.org/examples/Showcase.html>`_
+* `UI Controls showcase II <http://pyjs.org/examples/Kitchensink.html>`_
+* `Pyjs Book <http://pyjs.org/book/Bookreader.html>`_ (bookreader application written in Pyjs)
 * ``/getting_started.html`` - Getting Started with Pyjs (Tutorial)
 
 [[!tag  howto tutorial]]
