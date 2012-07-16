@@ -78,13 +78,6 @@ Get the pythonwebkit code::
     git checkout python_codegen
 
 
-Currently there is a bug with pythonwebkit code and gcc 4.6.1 so you need to edit
-the file ``JavaScriptCore/wtf/ByteArray.cpp`` and add ``#include <cstddef>``
-at line 29::
-
-    vi JavaScriptCore/wtf/ByteArray.cpp -c :29
-
-
 Compile the sources::
 
     mkdir build
