@@ -1,4 +1,4 @@
-Widgets
+**Widgets**
 
 =================   ========  =========
 Name                GWT       Pyjamas
@@ -33,13 +33,10 @@ TextArea            YES       YES
 TextBox             YES       YES
 ToggleButton        YES
 Tree                YES       YES
-
-
 =================   ========  =========
 
 
-Panels
-
+**Panels**
 ====================   ========  =========
 Name                   GWT       Pyjamas
 ====================   ========  =========
