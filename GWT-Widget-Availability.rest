@@ -1,0 +1,30 @@
+Widgets
+
+=================   ========  =========
+Name                GWT       Pyjamas
+=================   ========  =========
+Button              YES       YES
+CellBrowser         YES       NO  
+CellList            YES       NO
+CellTable           YES       NO
+CellTree            YES       NO
+CheckBox            YES       YES
+
+PushButton          
+RadioButton  
+DatePicker  
+ToggleButton  
+TextBox  
+PasswordTextBox  
+TextArea  
+Hyperlink  
+ListBox  
+MenuBar  
+Tree  
+SuggestBox  
+RichTextArea  
+FlexTable  
+Grid  
+TabBar  
+DialogBox
+=================   ========  =========
