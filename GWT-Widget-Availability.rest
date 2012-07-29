@@ -12,7 +12,7 @@ CheckBox            YES       YES
 DatePicker          YES       YES  
 DialogBox           YES       YES
 FlexTable           YES       YES
-Grid                YES
+Grid                YES       YES
 Hyperlink           YES       YES
 ListBox             YES       YES
 MenuBar             YES       
@@ -34,13 +34,18 @@ Panels
 ====================   ========  =========
 Name                   GWT       Pyjamas
 ====================   ========  =========
+AbsolutePanel          NO        YES
+CaptionPanel           NO        YES
 DisclosurePanel        YES
 DockPanel              YES       YES
 DockLayoutPanel        YES
 FlowPanel              YES       YES
+FormPanel              NO        YES
+HtmlPanel              NO        YES
 HorizontalPanel        YES       YES
 HorizontalSplitPanel   YES       YES
 PopupPanel             YES       YES
+ScrollPanel            NO        YES
 StackPanel             YES       YES
 StackLayoutPanel       YES   
 SplitLayoutPanel       YES
