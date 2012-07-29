@@ -27,3 +27,25 @@ TextBox             YES       YES
 ToggleButton        YES
 Tree                YES       YES
 =================   ========  =========
+
+
+Panels
+
+====================   ========  =========
+Name                   GWT       Pyjamas
+====================   ========  =========
+DisclosurePanel        YES
+DockPanel              YES       YES
+DockLayoutPanel        YES
+FlowPanel              YES       YES
+HorizontalPanel        YES       YES
+HorizontalSplitPanel   YES       YES
+PopupPanel             YES       YES
+StackPanel             YES       YES
+StackLayoutPanel       YES   
+SplitLayoutPanel       YES
+TabPanel               YES       YES
+TabLayoutPanel         YES
+VerticalPanel          YES       YES
+VerticalSplitPanel     YES       YES
+====================   ========  =========
