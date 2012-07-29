@@ -11,21 +11,30 @@ CellTree            YES       NO
 CheckBox            YES       YES
 DatePicker          YES       YES  
 DialogBox           YES       YES
+FileUpload                    YES
 FlexTable           YES       YES
+Frame                         YES
 Grid                YES       YES
+Hidden                        YES
+Html                          YES
 Hyperlink           YES       YES
+Image                         YES
+Label                         YES
 ListBox             YES       YES
-MenuBar             YES       
+MenuBar             YES       YES
+NamedFrame                    YES
 PasswordTextBox     YES       YES
 PushButton          YES
 RadioButton         YES       YES
 RichTextArea        YES
 SuggestBox          YES
 TabBar              YES
-TextArea            YES
+TextArea            YES       YES
 TextBox             YES       YES
 ToggleButton        YES
 Tree                YES       YES
+
+
 =================   ========  =========
 
 
@@ -34,18 +43,18 @@ Panels
 ====================   ========  =========
 Name                   GWT       Pyjamas
 ====================   ========  =========
-AbsolutePanel          NO        YES
-CaptionPanel           NO        YES
+AbsolutePanel                    YES
+CaptionPanel                     YES
 DisclosurePanel        YES
 DockPanel              YES       YES
 DockLayoutPanel        YES
 FlowPanel              YES       YES
-FormPanel              NO        YES
-HtmlPanel              NO        YES
+FormPanel                        YES
+HtmlPanel                        YES
 HorizontalPanel        YES       YES
 HorizontalSplitPanel   YES       YES
 PopupPanel             YES       YES
-ScrollPanel            NO        YES
+ScrollPanel                      YES
 StackPanel             YES       YES
 StackLayoutPanel       YES   
 SplitLayoutPanel       YES
