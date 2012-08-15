@@ -1,5 +1,5 @@
-Installing Pyjamas and Pyjamas Desktop on Ubuntu 11.10
-############################################################
+Installing pyjs and pyjs Desktop on Ubuntu
+##########################################
 
 .. contents::
    :depth: 2
@@ -8,49 +8,49 @@ Installing Pyjamas and Pyjamas Desktop on Ubuntu 11.10
 Introduction
 ============
 
-This page explains how to install and run Pyjamas and Pyjamas Desktop with WebKitGTK on Ubuntu.
+This page explains how to install and run pyjs and pyjs Desktop with WebKitGTK on Ubuntu (11.10).
 
-Getting And Building Pyjamas
-============================
+Getting And Building pyjs
+=========================
 
 ::
 
     $ git clone https://github.com/pyjs/pyjs.git
 
-This should create a directory ``pyjamas/`` containing the current development source code.
+This should create a directory ``pyjs/`` containing the current development source code.
 
 Run ``bootstrap.py`` to create the ``bin/`` directory, containing wrapper programs necessary to
-compile Pyjamas applications, and also to create the file ``pyjd/__init__.py`` for pyjamas-desktop integration::
+compile pyjs applications, and also to create the file ``pyjd/__init__.py`` for pyjs Desktop integration::
 
-    $ cd pyjamas
-    pyjamas$ python bootstrap.py 
+    $ cd pyjs
+    pyjs$ python bootstrap.py 
 
 It is useful to add the ``bin/`` directory to your ``PATH`` variable (and/or to ``~/.bashrc``), for example::
 
-    pyjamas$ export PATH=`pwd`/bin:$PATH
+    pyjs$ export PATH=`pwd`/bin:$PATH
 
 
-Testing Pyjamas
-===============
+Testing pyjs
+============
 
 A first test can be done now::
 
-    pyjamas$ cd examples/helloworld/
-    pyjamas/examples/helloworld$ ./build.sh Hello.py
+    pyjs$ cd examples/helloworld/
+    pyjs/examples/helloworld$ ./build.sh Hello.py
 
 This generates a directory ``output/`` containing ``Hello.html`` and a lot of other files and directories.
 
 Now you can open ``output/Hello.html`` in firefox::
 
-    pyjamas/examples/helloworld$ firefox output/Hello.html
+    pyjs/examples/helloworld$ firefox output/Hello.html
 
-Now go back to the ``pyjamas/`` root directory for the next step::
+Now go back to the ``pyjs/`` root directory for the next step::
 
-    pyjamas/examples/helloworld$ cd ../..
+    pyjs/examples/helloworld$ cd ../..
 
 
-Setting Up Pyjamas-Desktop: Webkit
-==================================
+Setting Up pyjs Desktop: Webkit
+===============================
 
 .. note::
    pythonwebkit doesn't support Canvas applications.  If you intend to run an app that uses Canvas, instead try xulrunner.
@@ -116,14 +116,14 @@ Save the following 2 lines in ``~/.pyjd/pyjdrc``::
     [gui]
     engine:pywebkitgtk
 
-Setup Pyjamas::
+Setup pyjs::
 
-    cd pyjamas
+    cd pyjs
     python run_bootstrap_first_then_setup.py build
     sudo python run_bootstrap_first_then_setup.py install
 
 
-Finally, test the Mail application using Pyjamas Desktop::
+Finally, test the Mail application using pyjs Desktop::
 
     cd examples/mail
     ../../bin/pyjd Mail.py
@@ -133,7 +133,7 @@ Finally, test the Mail application using Pyjamas Desktop::
 Running The Test Suite
 ======================
 
-In ``pyjamas/examples/libtest``, follow the ``README``.
+In ``pyjs/examples/libtest``, follow the ``README``.
 
 See also
 ========
