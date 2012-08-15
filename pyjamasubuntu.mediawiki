@@ -59,7 +59,7 @@ NOTE: pythonwebkit doesn't support Canvas applications.  If you intend to run an
 engine:pywebkitgtk
 </pre>
 
-See also: [[Pyjamas Desktop on Ubuntu with WebKit|pyjamasubuntuwebkitgtk]]
+See also: [[pyjamasubuntuwebkitgtk|Pyjamas Desktop on Ubuntu with WebKit]]
 
 === An Example of the exact commands ===
 
