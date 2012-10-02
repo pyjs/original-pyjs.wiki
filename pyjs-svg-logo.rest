@@ -7,7 +7,7 @@
     # :license: http://creativecommons.org/licenses/by-nd/3.0/
     
     m 620,20
-    l 64,104
+    c 0,0 0,64 64,104
     c 72,0 72,0 72,176
     c 0,200 104,200 104,200
     c 0,0 -104,0 -104,200
