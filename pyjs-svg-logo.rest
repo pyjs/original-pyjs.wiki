@@ -2,8 +2,10 @@
 
     # pyjs.logo path defs
     #
+    # Heavily based on original concept by Alessandro D' Aquino
+    #
     # :author: C Anthony Risinger
-    # :date: 2012-10-1
+    # :date: 2012-10-3
     # :license: http://creativecommons.org/licenses/by-nd/3.0/
     
     m 684,20
