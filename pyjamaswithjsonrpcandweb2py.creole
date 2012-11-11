@@ -1,8 +1,11 @@
 =How to use JSONRPC in Web2Py, with Pyjamas=
 
 There is a working example in the web3py book:
+
 http://web2py.com/books/default/chapter/29/10#JSONRPC-and-Pyjamas
 
 
+
 Charles Law's blog has a full how-to walk-through complete with source code:
+
 http://clawcoder.blogspot.com/2012/11/pyjs-and-web2py.html
