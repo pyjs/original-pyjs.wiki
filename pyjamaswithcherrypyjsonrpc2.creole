@@ -258,7 +258,7 @@ if __name__ == "__main__":
   YOURDIR/Main.py
   YOURDIR/public/index.html
   YOURDIR/public/Desktop.html
-  YOURDIR/public/services/JsonRpcServer.html
+  YOURDIR/public/services/JsonRpcServer.py
 }}}
 
 ==== Build:
