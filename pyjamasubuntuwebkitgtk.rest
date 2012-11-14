@@ -75,7 +75,7 @@ Get the pythonwebkit code::
 
     git clone --depth 1 git://git.savannah.gnu.org/pythonwebkit.git
     cd pythonwebkit
-    git checkout python_codegen
+    git checkout -b python_codegen
 
 
 Compile the sources::
