@@ -1,6 +1,6 @@
 = How to use JSON-RPC with Django Forms =
 
-Obtain jsonrpc.py from <a href="http://groups.google.com/group/pyjamas-dev/files">http://groups.google.com/group/pyjamas-dev/files</a>
+Obtain jsonrpc.py from http://groups.google.com/group/pyjamas-dev/files
 place it in an appropriate location (in the root of the django app)
 
 With the following as the Model:
