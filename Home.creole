@@ -48,6 +48,7 @@ Preferred format for new Wiki pages is //reStructuredText// (http://en.wikipedia
 | [[printing from pyjamas|printingfrompyjamas]]
 | [[mouseHandler bug on firefox|firefox_and_mouseHandler]]
 | [[using pyjamas in an existing project|integratingwithexistingprojects]]
+| [[cannot read property __track_lines__|tracklinespropertyerror]]
 
 === Pyjamas Development ===
 | [[git how-to (for any and all users)|githowto]]
