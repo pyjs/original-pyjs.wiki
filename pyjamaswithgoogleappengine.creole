@@ -5,7 +5,7 @@
 Here are articles that describe how to set up Google App Engine with a Pyjamas application.  The first 2 articles focus on the tricky/scary/oo-er aspects of deploying static HTML files on GAE.  If you are completely new to GAE, start with Charles Law's (clawcoder) blog post which gives a quick overview of how GAE works.  The last article, Amund's, focuses on setting up GAE to do JSONRPC.  JSONRPC is an important part of the pyjamas mindset, as it is the primary method of communication.
 
 
-http://clawcoder.blogspot.com/2011/03/pyjamas-applications-on-google-app.html
+https://blogs-pyjeon.rhcloud.com/?p=365
 
 http://www.dotnetmafia.com/blogs/jamesashley/archive/2009/01/22/Pyjamas-and-GAE.aspx
 
