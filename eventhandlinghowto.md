@@ -17,4 +17,5 @@ This useful tip should help you make your event listeners easily and painlessly 
 
 See Also
 ----
- - <a href="/controls_tutorial02.html">Event Handling Tutorial</a>
+
+<a href="https://github.com/simbha/pyjamas/tree/master/doc/controls02">Event Handling Tutorial</a>
