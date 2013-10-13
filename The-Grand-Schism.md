@@ -3,6 +3,7 @@ Re-organize existing code into the following projects::
 ```
 pyjs/           <-- root/repo
   pyjs/
+    native/     <-- wrappers for running apps natively (MSIE, Webkit)
     runtime/    <-- JS code/templates
       lib/      <-- python standard lib in JS
     bin/        <-- command line wrapper over translator
@@ -14,7 +15,4 @@ pyjs/           <-- root/repo
 pyjs-pyjamas/ <-- root/repo
   pyjamas/
   setup.py
-
-pyjs-native/ <-- root/repo
-  pyjsm, pyv8, etc
 ```
