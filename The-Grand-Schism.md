@@ -5,8 +5,7 @@ pyjs/           <-- root/repo
   pyjs/
     run/     <-- wrappers for running apps natively (MSIE, Webkit)
     translate/  <-- Python->JavaScript translator
-      runtime/  <-- JS code/templates
-        stdlib/ <-- python standard lib in JS
+      stdlib/ <-- python standard lib in JS
     test/       <-- unit test base class, test runner
   tests/        <-- unit tests for pyjs
   setup.py
