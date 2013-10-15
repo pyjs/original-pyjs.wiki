@@ -1,4 +1,4 @@
-Re-organize existing code into the following projects::
+Re-organize existing code into the following projects:
 
 ```
 pyjs/           <-- root/repo
@@ -11,7 +11,7 @@ pyjs/           <-- root/repo
   tests/        <-- unit tests for pyjs
   setup.py
 
-pyjs-pyjamas/ <-- root/repo
-  pyjamas/
+pyjs-gwt/ <-- root/repo
+  gwt/
   setup.py
 ```
