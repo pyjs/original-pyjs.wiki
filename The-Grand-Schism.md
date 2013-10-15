@@ -3,7 +3,7 @@ Re-organize existing code into the following projects:
 ```
 pyjs/           <-- root/repo
   pyjs/
-    core/
+    _core/
       run/      <-- wrappers for running apps natively (MSIE, Webkit)
       translate/<-- Python->JavaScript translator
         stdlib/ <-- python standard lib in JS
