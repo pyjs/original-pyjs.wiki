@@ -7,5 +7,5 @@ https://wiki.ubuntu.com/txJSON-RPC
 = Twisted Matrix Examples =
 
 pyjamas lib jsonrpc for twisted matrix web with examples has been
-updated to manage cancelled connections properly
-take it at: http://www.twsengine.com/files 
+submitted to github
+take it at: https://github.com/ldjebran/twswebrpc 
