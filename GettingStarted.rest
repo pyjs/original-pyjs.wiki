@@ -3,34 +3,52 @@ Getting Started
 
 Pyjs is slightly different from traditional Web development: it's more like Desktop application development. This guide should help you to get started quickly in developing your first application. You'll find references to API documentation, more tutorials and other guides in the **Resources** section below.
 
-Just a quick getting started with Pyjs
-======================================
+Installing dependencies
+=======================
 
-Get the source either the git (preferred) or `snapshot <https://github.com/pyjs/pyjs/zipball/0.8>`_::
+Before you continue, be sure that you have these tools installed on your machine:
+
+1. python
+2. virtualenv - a python toolset that allows multiple python sandox installations
+3. pip - an alternative to the standard python installation tools
+
+Downloading and installing
+==========================
+
+1. Get the source either the git (preferred) or `snapshot <https://github.com/pyjs/pyjs/zipball/0.8>`_::
 
     git clone https://github.com/pyjs/pyjs.git
 
-Read the `README <https://github.com/pyjs/pyjs/blob/master/README.rst>`_ and `INSTALL.txt <https://github.com/pyjs/pyjs/blob/master/INSTALL.txt>`_, which comes basically down to::
+2. Change into the pyjs root directory
 
-    cd <pyjs directory>
-    python bootstrap.py
+    cd <pyjs dir>
 
-Install Pyjs::
+3. Optional step to create your own virtual python sandbox for development purposes
 
-    sudo python run_bootstrap_first_then_setup.py install
+    virtualenv mypython
 
-Install Pyjs Desktop::
+    This will create a mypython directory and install sandboxed virtual python installation at
 
-    sudo python run_bootstrap_first_then_pyjd_setup.py install
+    <pyjs root>/mypython
 
-.. note::
-    The latter scripts will create the ``pyjs`` and ``pyjd`` folders in ``/usr/local/lib/python2.6/dist-packages/`` (system-wide installation) hence the need for running as root.
+4. Install Pyjs-Tools, Pyjs-Pyjamas and all dependencies
 
-Go to the examples::
+    <pyjs root>/mypython/bin/pip install <pyjs root>
+
+OR the following if you want to develop and modify Pyjs-Compiler or Pyjs-Widgets themselves
+
+    <pyjs root>/mypython/bin/pip install -e <pyjs root>
+
+You are now ready to use Pyjs. Scripts for compiling python code to Javascript as well as compiling applications will be installed into the mypython sandbox
+    <pyjs root>/mypython/bin/pyjscompile
+    <pyjs root>/mypython/bin/pyjsbuild
+    <pyjs root>/mypython/bin/pyjampiler
+
+5. Go to the examples::
 
     cd examples
 
-Read the `README <https://github.com/pyjs/pyjs/blob/master/README.rst>`_, which will lead you to do::
+Set examples modules::
 
     python .
 
