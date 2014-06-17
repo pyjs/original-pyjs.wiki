@@ -55,8 +55,8 @@ Set examples modules::
 
 If you've got apache running, add this to your default site config::
 
-    Alias /examples "REPLACE THIS/pyjamas/examples/"
-    <Directory "REPLACE THIS/pyjamas/examples/">
+    Alias /examples "REPLACE THIS/pyjs/examples/"
+    <Directory "REPLACE THIS/pyjs/examples/">
         Options Indexes MultiViews FollowSymLinks +ExecCGI
         AllowOverride None
         Order deny,allow
@@ -84,7 +84,7 @@ Look at the `source code <https://github.com/pyjs/pyjs/blob/master/examples/hell
             b = Button("Click me", greet)
             RootPanel().add(b)
 
-Play with the code on your local machine, use the ``build.sh`` script (or ``<pyjs root>/mypython/bin/pyjsbuild <ModuleName>``) to compile your python code to HTML and JavaScript, see what happens.
+Play with the code on your local machine, use ``<pyjs root>/mypython/bin/pyjsbuild <ModuleName>`` to compile your python code to HTML and JavaScript, and see what happens.
 
 * Look at some more examples, in the ``/examples/`` directory
 * Look at some more examples
@@ -96,8 +96,8 @@ Troubleshooting
 
 If you run into problems installing Pyjs (read: if you can't get the example applications running due to import errors) see the following articles:
 
-* [[PyjamasUbuntu]] (if you run Ubuntu the XULrunner/hulahop dependencies may be broken)
 * [[PyjamasAndPyjamasDesktop]] (Pyjs and Pyjs Desktop)
+* [[PyjamasUbuntu]] (if you run Ubuntu the XULrunner/hulahop dependencies may be broken)
 * [[InstallingPyjamasAndPyjamasDesktopForWindows]] (specific for Windows users)
 
 Learning Resources
