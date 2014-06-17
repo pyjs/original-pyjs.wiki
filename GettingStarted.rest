@@ -53,12 +53,12 @@ You are now ready to use Pyjs. Scripts for compiling python code to Javascript a
 Running examples
 ================
 
-Build `helloworld` example (it is in repository folder)::
+Build ``helloworld`` example (it is in repository folder)::
 
     cd examples/helloworld
     pyjsbuild hello.py
 
-This will generate a plain JavaScript application: pyjs creates an ./output folder containing all files you need to move to your webspace later. Of course you can test locally, too.
+This will generate a plain JavaScript application: pyjs creates an ``./output`` folder containing all files you need to move to your webspace later. Of course you can test locally, too.
 
 If you've got apache running, add this to your default site config::
 
