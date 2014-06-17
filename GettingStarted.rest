@@ -60,7 +60,20 @@ Checkout and build the ``helloworld`` example (it is in repository folder)::
 
 This will generate a plain JavaScript application: pyjs creates an ``./output`` folder containing all files you need to move to your webspace later. Of course you can test locally, too.
 
-For test locally, just look ``/examples/helloworld/output/Hello.html`` in the browser
+For test locally, just look ``/examples/helloworld/output/Hello.html`` in the browser.
+
+Look at the `source code <https://github.com/pyjs/pyjs/blob/master/examples/helloworld/Hello.py>`_::
+
+    from pyjamas import Window
+    from pyjamas.ui import RootPanel, Button
+
+    def greet(sender):
+        Window.alert("Hello, AJAX!")
+
+    class Hello:
+        def onModuleLoad(self):
+            b = Button("Click me", greet)
+            RootPanel().add(b)
 
 If you've got apache running, add this to your default site config::
 
@@ -75,19 +88,6 @@ If you've got apache running, add this to your default site config::
     </Directory>
 
 and point your browser to http://localhost/examples/
-
-Look at the `source code <https://github.com/pyjs/pyjs/blob/master/examples/helloworld/Hello.py>`_::
-
-    from pyjamas import Window
-    from pyjamas.ui import RootPanel, Button
-
-    def greet(sender):
-        Window.alert("Hello, AJAX!")
-
-    class Hello:
-        def onModuleLoad(self):
-            b = Button("Click me", greet)
-            RootPanel().add(b)
 
 Play with other examples on your local machine, use ``pyjsbuild <ModuleName>`` to compile your python code to HTML and JavaScript, and see what happens.
 
