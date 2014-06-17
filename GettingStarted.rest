@@ -40,6 +40,7 @@ OR the following if you want to develop and modify Pyjs-Compiler or Pyjs-Widgets
     <pyjs root>/mypython/bin/pip install -e <pyjs root>
 
 You are now ready to use Pyjs. Scripts for compiling python code to Javascript as well as compiling applications will be installed into the mypython sandbox::
+
     <pyjs root>/mypython/bin/pyjscompile
     <pyjs root>/mypython/bin/pyjsbuild
     <pyjs root>/mypython/bin/pyjampiler
