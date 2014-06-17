@@ -1,15 +1,18 @@
-# Getting Started
+Getting Started
+###############
 
 Pyjs is slightly different from traditional Web development: it's more like Desktop application development. This guide should help you to get started quickly in developing your first application. You'll find references to API documentation, more tutorials and other guides in the **Resources** section below.
 
-## Dependencies
+Dependencies
+============
 
 Before you continue, be sure that you have these tools installed on your machine::
 
     python (http://www.python.org/)
     pip (https://pypi.python.org/pypi)
 
-## Install
+Install
+============
 
 ### User instructions
 
