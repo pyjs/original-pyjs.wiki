@@ -6,7 +6,7 @@ Pyjs is slightly different from traditional Web development: it's more like Desk
 Installing dependencies
 =======================
 
-Before you continue, be sure that you have these tools installed on your machine:
+Before you continue, be sure that you have these tools installed on your machine::
 
 1. python
 2. virtualenv - a python toolset that allows multiple python sandox installations
@@ -19,37 +19,37 @@ Downloading and installing
 
     git clone https://github.com/pyjs/pyjs.git
 
-2. Change into the pyjs root directory
+2. Change into the pyjs root directory::
 
     cd <pyjs dir>
 
-3. Optional step to create your own virtual python sandbox for development purposes
+3. Optional step to create your own virtual python sandbox for development purposes::
 
     virtualenv mypython
 
-    This will create a mypython directory and install sandboxed virtual python installation at
+This will create a mypython directory and install sandboxed virtual python installation at::
 
     <pyjs root>/mypython
 
-4. Install Pyjs-Tools, Pyjs-Pyjamas and all dependencies
+4. Install Pyjs-Tools, Pyjs-Pyjamas and all dependencies::
 
     <pyjs root>/mypython/bin/pip install <pyjs root>
 
-OR the following if you want to develop and modify Pyjs-Compiler or Pyjs-Widgets themselves
+OR the following if you want to develop and modify Pyjs-Compiler or Pyjs-Widgets themselves::
 
     <pyjs root>/mypython/bin/pip install -e <pyjs root>
 
-You are now ready to use Pyjs. Scripts for compiling python code to Javascript as well as compiling applications will be installed into the mypython sandbox
+You are now ready to use Pyjs. Scripts for compiling python code to Javascript as well as compiling applications will be installed into the mypython sandbox::
     <pyjs root>/mypython/bin/pyjscompile
     <pyjs root>/mypython/bin/pyjsbuild
     <pyjs root>/mypython/bin/pyjampiler
 
-5. Go to the examples::
-
-    cd examples
+Running examples
+================
 
 Set examples modules::
 
+    cd examples
     python .
 
 (or ``python __main__.py`` if you have python 2.5 or earlier)
@@ -85,7 +85,7 @@ Look at the `source code <https://github.com/pyjs/pyjs/blob/master/examples/hell
             b = Button("Click me", greet)
             RootPanel().add(b)
 
-Play with the code on your local machine, use the ``build.sh`` script (or ``../../bin/pyjsbuild <ModuleName>``) to compile your python code to HTML and JavaScript, see what happens.
+Play with the code on your local machine, use the ``build.sh`` script (or ``<pyjs root>/mypython/bin/pyjsbuild <ModuleName>``) to compile your python code to HTML and JavaScript, see what happens.
 
 * Look at some more examples, in the ``/examples/`` directory
 * Look at some more examples
