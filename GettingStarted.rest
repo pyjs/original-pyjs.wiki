@@ -16,7 +16,7 @@ Install
 
 **User instructions:**
 
-If you want Pyjs only for your apps use it, simply do this:
+If you want Pyjs only for your apps use it, simply do this::
 
     pip install git+https://github.com/pyjs/pyjs.git#egg=pyjs
 
@@ -24,7 +24,7 @@ This will install Pjs, Pyjs-Tools and all dependencies.
 
 _Note_: If you get a "permission denied" error when using this, you may add the --user flag to install to a location in your home directory, which should resolve any permissions issues. Doing this, you may need to add this location to your PATH and PYTHONPATH. Alternatively, you can run this with 'sudo'.
 
-Once it is installed, you can import Pyjs to your python script using:
+Once it is installed, you can import Pyjs to your python script using::
 
     import pyjs
 
