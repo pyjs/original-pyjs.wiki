@@ -8,30 +8,30 @@ Installing dependencies
 
 Before you continue, be sure that you have these tools installed on your machine::
 
-1. python
-2. virtualenv - a python toolset that allows multiple python sandox installations
-3. pip - an alternative to the standard python installation tools
+    python
+    virtualenv - a python toolset that allows multiple python sandox installations
+    pip - an alternative to the standard python installation tools
 
 Downloading and installing
 ==========================
 
-1. Get the source either the git (preferred) or `snapshot <https://github.com/pyjs/pyjs/zipball/0.8>`_::
+Get the source either the git (preferred) or `snapshot <https://github.com/pyjs/pyjs/zipball/0.8>`_::
 
     git clone https://github.com/pyjs/pyjs.git
 
-2. Change into the pyjs root directory::
+Change into the pyjs root directory::
 
     cd <pyjs dir>
 
-3. Optional step to create your own virtual python sandbox for development purposes::
+Create your own virtual python sandbox for development purposes::
 
     virtualenv mypython
 
-This will create a mypython directory and install sandboxed virtual python installation at::
+This will create a `mypython` directory and install sandboxed virtual python installation at::
 
     <pyjs root>/mypython
 
-4. Install Pyjs-Tools, Pyjs-Pyjamas and all dependencies::
+Install Pyjs-Tools, Pyjs-Pyjamas and all dependencies::
 
     <pyjs root>/mypython/bin/pip install <pyjs root>
 
