@@ -8,9 +8,9 @@ Installing dependencies
 
 Before you continue, be sure that you have these tools installed on your machine::
 
-    python
-    virtualenv - a python toolset that allows multiple python sandox installations
-    pip - an alternative to the standard python installation tools
+    python (http://www.python.org/)
+    pip (https://pypi.python.org/pypi)
+    virtualenv (http://docs.python-guide.org/en/latest/dev/virtualenvs/)
 
 Downloading and installing
 ==========================
@@ -51,9 +51,7 @@ Running examples
 Set examples modules::
 
     cd examples
-    python .
-
-(or ``python __main__.py`` if you have python 2.5 or earlier)
+    python __main__.py
 
 If you've got apache running, add this to your default site config::
 
