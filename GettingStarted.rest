@@ -21,7 +21,7 @@ Get the source either the git (preferred) or `snapshot <https://github.com/pyjs/
 
 Change into the pyjs root directory::
 
-    cd <pyjs dir>
+    cd <pyjs root>
 
 Create your own virtual python sandbox for development purposes::
 
