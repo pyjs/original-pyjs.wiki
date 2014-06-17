@@ -24,10 +24,6 @@ If you want Pyjs only for your apps use it, simply do this::
 
 This will install Pjs, Pyjs-Tools and all dependencies.
 
-Once it is installed, you can import Pyjs to your python script using::
-
-    import pyjs
-
 **Developer instructions:**
 
 Get the source from the git::
@@ -44,7 +40,11 @@ Install Pyjs, Pyjs-Tools, and all dependencies::
 
 **Post-install:**
 
-You are now ready to use Pyjs. Scripts for compiling python code to Javascript as well as compiling applications will be installed into the system default location. The most important ones are::
+You are now ready to use Pyjs. Once it is installed, you can import Pyjs to your python script using::
+
+    import pyjs
+
+Scripts for compiling python code to Javascript as well as compiling applications will be installed into the system default location. The most important ones are::
 
     pyjscompile
     pyjsbuild
