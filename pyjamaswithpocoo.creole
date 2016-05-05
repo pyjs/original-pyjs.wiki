@@ -2,12 +2,12 @@
 
 = Pyjamas + Flask
 
-//This example assumes that you already have <a href=" http://flask.pocoo.org/">Flask</a> installed
+//This example assumes that you already have [[Flask|flask.pocoo.org]] installed
           and working on your system (pip install flask).//
 
 == Introduction
 <p>
-The goal is to have <a href=" http://flask.pocoo.org/">Flask</a> and <a href=" http://pyjs.org/">Pyjamas</a> working together and make it
+The goal is to have [[Flask|flask.pocoo.org]] and <a href=" http://pyjs.org/">Pyjamas</a> working together and make it
 somewhat easier to develop interactive applications that have a
 heavy computational load.  The Flask application runs on the webserver,
 the Pyjamas application can run in a web browser (pyjs) or as a desktop
@@ -19,10 +19,10 @@ This document assumes that you know enough (or how to find it) with respect
 to configuring the web server of your choice to host the pyjs
 application and flask server code.
 Also, it expects that you understand the asynchronous nature of
-Pyjamas programs, and are familiar with the basics of building <a href=" http://flask.pocoo.org/">Flask</a>
+Pyjamas programs, and are familiar with the basics of building [[Flask|flask.pocoo.org]]
 applications.
 Before getting started you may wish to first understand some of the components
-separately by looking at the examples/jsonrpc directory, <a href=" http://flask.pocoo.org/">Flask</a>'s
+separately by looking at the examples/jsonrpc directory, [[Flask|flask.pocoo.org]]'s
 documentation, etc.
 </p>
 == Cross-Origin Resource Sharing Between a Webserver and Flask's Development Server
@@ -76,7 +76,7 @@ The Flask server can be started by going to the public/services/flask_example/di
   python run_flask_server.py
 </pre>
 This will start the flask server on localhost:5000.  You may now send JSON-RPC
-echo commands to the <a href=" http://flask.pocoo.org/">Flask</a> application via the pyjamas application running in
+echo commands to the [[Flask|flask.pocoo.org]] application via the pyjamas application running in
 your browser.  If you look carefully at the Flask server's output, you will
 notice that the first time you send a JSON-RPC command to the server it
 should receive and respond to an OPTIONS method.
@@ -88,16 +88,16 @@ If you wish to understand/extend the example, please look at:
 * flaskcors/Flask_JSONRPC_CORS.py for the pyjamas code
 * The directory flaskcors/public/services/flask_example for:
 
-** views.py: The <a href=" http://flask.pocoo.org/">Flask</a> view function to handle OPTIONS and POST
-** requests.py: Subclassing the default <a href=" http://flask.pocoo.org/">Flask</a> Request to support
+** views.py: The [[Flask|flask.pocoo.org]] view function to handle OPTIONS and POST
+** requests.py: Subclassing the default [[Flask|flask.pocoo.org]] Request to support
     parsing the mimetype 'application/json-rpc'
-** FlaskEchoApp.py: Setting/creating the <a href=" http://flask.pocoo.org/">Flask</a> application
-** run_flask_server.py: Running the <a href=" http://flask.pocoo.org/">Flask</a> server
+** FlaskEchoApp.py: Setting/creating the [[Flask|flask.pocoo.org]] application
+** run_flask_server.py: Running the [[Flask|flask.pocoo.org]] server
 </p>
 
 = Pyjamas + Flask + Celery
 
-//This example assumes that you already have <a href=" http://flask.pocoo.org/">Flask</a> installed
+//This example assumes that you already have [[Flask|flask.pocoo.org]] installed
           and working on your system (pip install flask), **and**
           you are willing to install **and** configure
           <a href=" http://www.rabbitmq.com/">RabbitMQ</a> and <a href=" http://celeryproject.org/">Celery</a>.//
@@ -236,13 +236,13 @@ If you wish to understand/extend the example, please look at:
 * flaskcelery/FLASKCELERYExample.py for the pyjamas code
 * The directory flaskcelery/flask_source for:
 
-** views.py: The <a href=" http://flask.pocoo.org/">Flask</a> view function to handle OPTIONS and POST
-** method_views.py: The <a href=" http://flask.pocoo.org/">Flask</a> view classes for JSON-RPC echo
-** requests.py: Subclassing the default <a href=" http://flask.pocoo.org/">Flask</a> Request to support
+** views.py: The [[Flask|flask.pocoo.org]] view function to handle OPTIONS and POST
+** method_views.py: The [[Flask|flask.pocoo.org]] view classes for JSON-RPC echo
+** requests.py: Subclassing the default [[Flask|flask.pocoo.org]] Request to support
     parsing the mimetype 'application/json-rpc'
-** FlaskEchoApp.py: Setting/creating the <a href=" http://flask.pocoo.org/">Flask</a> application
-** celery_views.py: The <a href=" http://flask.pocoo.org/">Flask</a> view class for Celery JSON-RPC echo
+** FlaskEchoApp.py: Setting/creating the [[Flask|flask.pocoo.org]] application
+** celery_views.py: The [[Flask|flask.pocoo.org]] view class for Celery JSON-RPC echo
 ** celery_tasks.py: The <a href=" http://celeryproject.org/">Celery</a> tasks for workers to perform
-** celeryconfig.py: <a href=" http://flask.pocoo.org/">Flask</a> and <a href=" http://celeryproject.org/">Celery</a> config variables
-** manage_celery.py: Running the <a href=" http://flask.pocoo.org/">Flask</a> server and <a href=" http://celeryproject.org/">Celery</a> worker
+** celeryconfig.py: [[Flask|flask.pocoo.org]] and <a href=" http://celeryproject.org/">Celery</a> config variables
+** manage_celery.py: Running the [[Flask|flask.pocoo.org]] server and <a href=" http://celeryproject.org/">Celery</a> worker
 </p>
